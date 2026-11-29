@@ -58,6 +58,7 @@
   "27f7a293a72555ec": "2026-11-10",
   "28101c6a3c570cf0": "2026-11-09",
   "28825a567c8e2355": "2026-11-12",
+  "28f96d2756c33fad": "2026-11-29",
   "291bdcc83b6af9d7": "2026-11-03",
   "29a62b990aed57d6": "2026-11-04",
   "2a000ff73bb6f7ac": "2026-10-27",
@@ -131,6 +132,7 @@
   "5310a060d71adf62": "2026-11-21",
   "531efb27f6159372": "2026-11-03",
   "5519b00d17063a99": "2026-11-16",
+  "555772c6624e3ea3": "2026-11-29",
   "58c11ae1ff85094d": "2026-10-21",
   "594d0ea4475e799a": "2026-10-22",
   "5a4d1c63e61dd391": "2026-11-09",
@@ -326,6 +328,7 @@
   "dbd63f3f484e39d8": "2026-10-27",
   "ddbf1ba441ad947a": "2026-11-09",
   "dde7ec1efeee8be1": "2026-11-27",
+  "de0e1f1d89e66acf": "2026-11-29",
   "de30d2ce6557a445": "2026-10-23",
   "de617b151a9ebaf1": "2026-11-25",
   "dea8933201de5391": "2026-11-03",
@@ -441,14 +444,6 @@
    "2026-11-26",
    "Remus malware steals Gmail messages via fake Google Sheets extension"
   ],
-  "08c18890b2a452fd": [
-   "2026-11-21",
-   "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge"
-  ],
-  "118737cff62bf256": [
-   "2026-11-21",
-   "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access"
-  ],
   "1575490f097dcf8c": [
    "2026-11-27",
    "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware"
@@ -472,6 +467,10 @@
   "23d0dcc123caccef": [
    "2026-11-24",
    "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day"
+  ],
+  "28f96d2756c33fad": [
+   "2026-11-29",
+   "Webz.io launches self-service dark web APIs with free monthly credits"
   ],
   "2a05d88537599d61": [
    "2026-11-28",
@@ -497,17 +496,9 @@
    "2026-11-25",
    "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation"
   ],
-  "4158b0ba6f233728": [
-   "2026-11-21",
-   "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud"
-  ],
   "424f7b3d92660cd3": [
    "2026-11-25",
    "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion"
-  ],
-  "44b2a0c7412388f2": [
-   "2026-11-21",
-   "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys"
   ],
   "48b3e301f687a9d4": [
    "2026-11-27",
@@ -533,9 +524,9 @@
    "2026-11-24",
    "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation"
   ],
-  "5310a060d71adf62": [
-   "2026-11-21",
-   "Alerta de Vulnerabilidade - Broadcom VMware vCenter"
+  "555772c6624e3ea3": [
+   "2026-11-29",
+   "College Board confirms data breach after unauthorized password changes"
   ],
   "5edbf5bef3585b1f": [
    "2026-11-26",
@@ -645,25 +636,13 @@
    "2026-11-25",
    "InfraTrust warns of exploited supply chain flaws in network appliances"
   ],
-  "b15c24dad03d99b1": [
-   "2026-11-21",
-   "Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS"
-  ],
   "b1ca625e963205c7": [
    "2026-11-23",
    "GlobeTopper loses $2.5 million after hackers steal $70k in gift cards"
   ],
-  "b601ff3a21bb6b8c": [
-   "2026-11-21",
-   "Bell Canada says 'agentic' hacker stole enterprise customer data"
-  ],
   "b946b9ddc55d0ace": [
    "2026-11-26",
    "1Password customer data stolen after employee GitHub account breach"
-  ],
-  "bb363a0ed3654b53": [
-   "2026-11-21",
-   "Vendor data breach exposes Chase, Visa, Mastercard customer info"
   ],
   "bc79b8c5022d3148": [
    "2026-11-23",
@@ -672,10 +651,6 @@
   "c7b7a6ada50a3023": [
    "2026-11-27",
    "Drupal warns of new site takeover flaw exploited in attacks"
-  ],
-  "c800980ef7a9375e": [
-   "2026-11-21",
-   "FBI reportedly hacked again, this time targeting nationwide police database"
   ],
   "cb18963f7b7c4045": [
    "2026-11-27",
@@ -693,10 +668,6 @@
    "2026-11-24",
    "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns"
   ],
-  "d5f0b1981d5c649a": [
-   "2026-11-21",
-   "Hackers use autonomous AI tool Cairn to find zero-day, take over server"
-  ],
   "db9a8d50388afdbf": [
    "2026-11-22",
    "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps"
@@ -705,13 +676,13 @@
    "2026-11-27",
    "Unpatched Cacti zero-day with public PoC gives remote code execution"
   ],
+  "de0e1f1d89e66acf": [
+   "2026-11-29",
+   "New Balance Japan suffers breach exposing 3.7 million customer records"
+  ],
   "de617b151a9ebaf1": [
    "2026-11-25",
    "Credential Remediation Is Slow When You Don’t Know What Will Break"
-  ],
-  "e039bdf7aff2603b": [
-   "2026-11-21",
-   "A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats"
   ],
   "e6b9ead62bcfd856": [
    "2026-11-28",
@@ -745,10 +716,6 @@
    "2026-11-26",
    "CVE-2025-41450: Danfoss AK-SM 800A Series Improper Authentication Vulnerability"
   ],
-  "kev:CVE-2025-42884": [
-   "2026-11-21",
-   "CVE-2025-42884: SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability"
-  ],
   "kev:CVE-2026-103406": [
    "2026-11-25",
    "CVE-2026-103406: Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability"
@@ -757,17 +724,9 @@
    "2026-11-28",
    "CVE-2026-120705: OSGeo GeoServer XML Injection Vulnerability"
   ],
-  "kev:CVE-2026-123890": [
-   "2026-11-21",
-   "CVE-2026-123890: VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability"
-  ],
   "kev:CVE-2026-129243": [
    "2026-11-28",
    "CVE-2026-129243: OSGeo GeoServer Incorrect Authorization Vulnerability"
-  ],
-  "kev:CVE-2026-129448": [
-   "2026-11-21",
-   "CVE-2026-129448: Apache Roller Deserialization of Untrusted Data Vulnerability"
   ],
   "kev:CVE-2026-131914": [
    "2026-11-24",
@@ -812,10 +771,6 @@
   "kev:CVE-2026-136716": [
    "2026-11-28",
    "CVE-2026-136716: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability"
-  ],
-  "kev:CVE-2026-76466": [
-   "2026-11-21",
-   "CVE-2026-76466: Cisco Expressway Series Use of Hard-coded Credentials Vulnerability"
   ]
  }
 }
