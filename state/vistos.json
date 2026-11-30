@@ -3,6 +3,7 @@
  "vistos": {
   "008b5e9ce7999a09": "2026-11-24",
   "0131084012e5632c": "2026-10-27",
+  "0353b00230211e25": "2026-11-30",
   "04057c8d489e0045": "2026-11-02",
   "05324fe81587751b": "2026-10-30",
   "0539d07ef28f9ef3": "2026-11-03",
@@ -27,6 +28,7 @@
   "118737cff62bf256": "2026-11-21",
   "11e2d419eed360ba": "2026-10-30",
   "1262c685909e8526": "2026-11-18",
+  "135a7fdf7c86f586": "2026-11-30",
   "147e205edeec7f3b": "2026-10-30",
   "1575490f097dcf8c": "2026-11-27",
   "16375a64e6446de6": "2026-11-27",
@@ -68,6 +70,7 @@
   "2b83e3830b432881": "2026-11-01",
   "2c129bf8a7fbc0c5": "2026-10-22",
   "2c614b999eb78eb4": "2026-10-27",
+  "2d9a7893fb600e16": "2026-11-30",
   "2db6b3321c4adad3": "2026-11-26",
   "2e08fa4fc3620dce": "2026-10-22",
   "307b0a3b0a435904": "2026-10-31",
@@ -93,6 +96,7 @@
   "3be6679a06880577": "2026-11-12",
   "3cff7520904e9c06": "2026-10-29",
   "3e00daf15035c27c": "2026-11-14",
+  "3efbba3174bea1af": "2026-11-30",
   "3f25203e8a3b16f0": "2026-10-21",
   "3f9541b99a134679": "2026-11-11",
   "401c132c974373b0": "2026-11-06",
@@ -124,6 +128,7 @@
   "4eca8ae0baa679c8": "2026-11-27",
   "4fe0b9695dfe5a22": "2026-11-18",
   "4ff14f41af02dbe5": "2026-11-05",
+  "5014c7d3a16d0922": "2026-11-30",
   "5060525796dadc15": "2026-10-28",
   "5100b55f7332b4b3": "2026-11-28",
   "5158c17ef38b6f4a": "2026-11-11",
@@ -245,6 +250,7 @@
   "9fddd76c49d6e729": "2026-11-24",
   "a0c575edf98590dc": "2026-11-25",
   "a16b2754a6c591fd": "2026-10-26",
+  "a1dfadb530573d3d": "2026-11-30",
   "a212e990851bb9aa": "2026-10-31",
   "a3909c151391b42a": "2026-11-26",
   "a3aa588af9f78bea": "2026-11-28",
@@ -255,6 +261,7 @@
   "a8e87db82c158675": "2026-11-08",
   "a8e8e24e097c89fb": "2026-11-25",
   "aa00a83e706f1432": "2026-11-03",
+  "aad3248183bffc25": "2026-11-30",
   "ab020fdbb671b250": "2026-11-10",
   "ac329967081b8278": "2026-11-20",
   "ac722bf831f5322b": "2026-11-20",
@@ -287,6 +294,7 @@
   "be72867527b132f3": "2026-11-03",
   "bee8dba76ec7f227": "2026-11-20",
   "bf34b5eb6312f9e1": "2026-10-24",
+  "c0522ab1f5b8536d": "2026-11-30",
   "c2100084b3a6d42d": "2026-11-08",
   "c2a75f5a10e194f7": "2026-11-12",
   "c300c92ac3fd3798": "2026-11-20",
@@ -298,6 +306,7 @@
   "c800980ef7a9375e": "2026-11-21",
   "cb18963f7b7c4045": "2026-11-27",
   "cb38ad7fb2850261": "2026-11-20",
+  "cb81ac0b2369fad2": "2026-11-30",
   "cbe0f0da91da9d83": "2026-11-17",
   "cc1c23ce200849b7": "2026-11-10",
   "ccf3e44e7f67cd8e": "2026-10-30",
@@ -360,6 +369,7 @@
   "ed6ee569a372207d": "2026-11-16",
   "ed78be2cd2f83ce3": "2026-11-23",
   "ee23cc992c42202f": "2026-11-05",
+  "f232f345f2e33b26": "2026-11-30",
   "f44f79890a66cae0": "2026-11-10",
   "f46872103dd8d250": "2026-10-23",
   "f4f71b36046b35fb": "2026-11-07",
@@ -440,9 +450,17 @@
    "2026-11-24",
    "South Korea’s power giant KEPCO confirms data breach impacting 1.5 million"
   ],
+  "0353b00230211e25": [
+   "2026-11-30",
+   "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps"
+  ],
   "084338550ffaca34": [
    "2026-11-26",
    "Remus malware steals Gmail messages via fake Google Sheets extension"
+  ],
+  "135a7fdf7c86f586": [
+   "2026-11-30",
+   "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle"
   ],
   "1575490f097dcf8c": [
    "2026-11-27",
@@ -476,6 +494,10 @@
    "2026-11-28",
    "Microsoft pushes emergency hotpatch to fix Windows Server crashes"
   ],
+  "2d9a7893fb600e16": [
+   "2026-11-30",
+   "Hackers exploit critical WordPress WP Rocket flaw to breach sites"
+  ],
   "2db6b3321c4adad3": [
    "2026-11-26",
    "Italy and Switzerland warn of autonomous AI-driven cyberattacks"
@@ -491,6 +513,10 @@
   "39c383ec9ee6097e": [
    "2026-11-28",
    "How to Keep Your Security Picture Current When Attackers Move at AI Speed"
+  ],
+  "3efbba3174bea1af": [
+   "2026-11-30",
+   "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported"
   ],
   "40e30568d02aa3fc": [
    "2026-11-25",
@@ -511,6 +537,10 @@
   "4eca8ae0baa679c8": [
    "2026-11-27",
    "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access"
+  ],
+  "5014c7d3a16d0922": [
+   "2026-11-30",
+   "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic"
   ],
   "5100b55f7332b4b3": [
    "2026-11-28",
@@ -544,10 +574,6 @@
    "2026-11-25",
    "CISA warns of critical unpatched flaw in Danfoss refrigeration controllers"
   ],
-  "76657277c4d711ae": [
-   "2026-11-22",
-   "Microsoft Entra Connect Health flaw exploited to steal tenant data"
-  ],
   "78d086ece7b1b58e": [
    "2026-11-26",
    "SYS010 malware abuses browser management to spy on Gmail, Outlook"
@@ -555,10 +581,6 @@
   "7b0ba413699d5146": [
    "2026-11-23",
    "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning"
-  ],
-  "8130f014b86660fe": [
-   "2026-11-22",
-   "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms"
   ],
   "81c1d1db7774591f": [
    "2026-11-24",
@@ -616,6 +638,10 @@
    "2026-11-25",
    "Microsoft confirms authentication issues after November updates"
   ],
+  "a1dfadb530573d3d": [
+   "2026-11-30",
+   "easyDNS data breach exposes customer personal info, AWS keys"
+  ],
   "a3909c151391b42a": [
    "2026-11-26",
    "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach"
@@ -628,13 +654,13 @@
    "2026-11-25",
    "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains"
   ],
-  "a80c0f6e050f5726": [
-   "2026-11-22",
-   "Rackspace Spot breach let hackers access customer Kubernetes secrets"
-  ],
   "a8e8e24e097c89fb": [
    "2026-11-25",
    "InfraTrust warns of exploited supply chain flaws in network appliances"
+  ],
+  "aad3248183bffc25": [
+   "2026-11-30",
+   "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials"
   ],
   "b1ca625e963205c7": [
    "2026-11-23",
@@ -648,6 +674,10 @@
    "2026-11-23",
    "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation"
   ],
+  "c0522ab1f5b8536d": [
+   "2026-11-30",
+   "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry"
+  ],
   "c7b7a6ada50a3023": [
    "2026-11-27",
    "Drupal warns of new site takeover flaw exploited in attacks"
@@ -656,9 +686,9 @@
    "2026-11-27",
    "US Air Force cloud platform reportedly hacked in latest federal breach"
   ],
-  "ceebcf60085d1c68": [
-   "2026-11-22",
-   "BADBOX botnet returns with record-breaking 40 billion daily ad requests"
+  "cb81ac0b2369fad2": [
+   "2026-11-30",
+   "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware"
   ],
   "cf84035141f50530": [
    "2026-11-27",
@@ -667,10 +697,6 @@
   "d0d24808f86d0e79": [
    "2026-11-24",
    "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns"
-  ],
-  "db9a8d50388afdbf": [
-   "2026-11-22",
-   "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps"
   ],
   "dde7ec1efeee8be1": [
    "2026-11-27",
@@ -695,6 +721,10 @@
   "ed78be2cd2f83ce3": [
    "2026-11-23",
    "Spanish LaLiga confirms hackers stole soccer fans’ personal data"
+  ],
+  "f232f345f2e33b26": [
+   "2026-11-30",
+   "AI agents can cut security corners—and you wouldn’t even notice"
   ],
   "fa3e0f60c75f7839": [
    "2026-11-23",
