@@ -17,7 +17,9 @@
   "0921eff2d4015698": "2026-11-13",
   "09a2e93a8419d548": "2026-11-17",
   "0aeb9484726119ee": "2026-11-11",
+  "0b2f507608545469": "2026-12-02",
   "0c4cb52f67a4b751": "2026-10-23",
+  "0ce8ff4f0cc333f3": "2026-12-02",
   "0d1dd88c3dfef7df": "2026-10-24",
   "0ef1ad50a6b00f8d": "2026-11-07",
   "0efd66dabd596d1b": "2026-11-18",
@@ -48,6 +50,7 @@
   "1ff80951fd06075f": "2026-10-22",
   "205bf9fa3f0d5194": "2026-11-14",
   "223c462a3bee5d9a": "2026-10-25",
+  "224429cbb8286a14": "2026-12-02",
   "2317a10c8ae199b9": "2026-10-28",
   "235a55b1b1f97ee8": "2026-11-07",
   "236a880aa08ed0f7": "2026-11-02",
@@ -84,6 +87,7 @@
   "33a9096f1329449b": "2026-10-27",
   "342f053ed7e61040": "2026-11-07",
   "351b5b8a0160f9e5": "2026-11-27",
+  "35b39193e3dc6c9e": "2026-12-02",
   "35bed86130fbe803": "2026-10-31",
   "360f703803c359f9": "2026-10-21",
   "389c290448f68056": "2026-11-17",
@@ -94,6 +98,7 @@
   "3b11f73a0131f915": "2026-10-28",
   "3b7b06199f66a875": "2026-11-05",
   "3be6679a06880577": "2026-11-12",
+  "3c4f943793a10d26": "2026-12-02",
   "3cff7520904e9c06": "2026-10-29",
   "3e00daf15035c27c": "2026-11-14",
   "3efbba3174bea1af": "2026-11-30",
@@ -141,6 +146,7 @@
   "58c11ae1ff85094d": "2026-10-21",
   "594d0ea4475e799a": "2026-10-22",
   "5a4d1c63e61dd391": "2026-11-09",
+  "5b0a8462d3450b0d": "2026-12-02",
   "5b83a33e8a1a6f8f": "2026-10-26",
   "5b9c56a374491fc0": "2026-11-17",
   "5e5d7bd79d9a90d4": "2026-10-21",
@@ -173,6 +179,7 @@
   "729081d59794c645": "2026-11-12",
   "72c909b1603842c4": "2026-11-12",
   "72f0ec645c06997c": "2026-10-29",
+  "7343e67e25338b41": "2026-12-02",
   "73ff89d9e54d94e9": "2026-10-24",
   "754b65033cb71061": "2026-11-13",
   "765815c2a1b9990c": "2026-11-17",
@@ -234,6 +241,7 @@
   "96c8d7eae4a8313e": "2026-11-26",
   "97ae72ec6d5bf887": "2026-10-22",
   "983ab8b5d4b16718": "2026-11-03",
+  "999cde8931123242": "2026-12-02",
   "9a9c7ae127735754": "2026-11-01",
   "9bb9f09dc3ac9075": "2026-11-01",
   "9c35ae2ba72e0066": "2026-11-14",
@@ -255,6 +263,7 @@
   "a3909c151391b42a": "2026-11-26",
   "a3aa588af9f78bea": "2026-11-28",
   "a5ce66b5295eda36": "2026-11-16",
+  "a603c4b69b241f9b": "2026-12-02",
   "a6336c2331f333a5": "2026-11-25",
   "a706922feef76cbb": "2026-11-06",
   "a80c0f6e050f5726": "2026-11-22",
@@ -302,6 +311,7 @@
   "c448be233b4677e5": "2026-10-24",
   "c4cb48d228e6eeef": "2026-11-20",
   "c5120161a306d6fc": "2026-10-29",
+  "c70cd6e7c3a6b696": "2026-12-02",
   "c7b7a6ada50a3023": "2026-11-27",
   "c800980ef7a9375e": "2026-11-21",
   "cb18963f7b7c4045": "2026-11-27",
@@ -416,6 +426,7 @@
   "kev:CVE-2026-123218": "2026-11-10",
   "kev:CVE-2026-123890": "2026-11-21",
   "kev:CVE-2026-124194": "2026-11-11",
+  "kev:CVE-2026-125160": "2026-12-02",
   "kev:CVE-2026-125350": "2026-11-11",
   "kev:CVE-2026-129243": "2026-11-28",
   "kev:CVE-2026-129448": "2026-11-21",
@@ -436,6 +447,7 @@
   "kev:CVE-2026-41709": "2026-10-29",
   "kev:CVE-2026-46300": "2026-10-29",
   "kev:CVE-2026-48356": "2026-10-28",
+  "kev:CVE-2026-61500": "2026-12-02",
   "kev:CVE-2026-76418": "2026-10-30",
   "kev:CVE-2026-76466": "2026-11-21",
   "kev:CVE-2026-90436": "2026-11-19",
@@ -446,10 +458,6 @@
   "kev:CVE-2026-97229": "2026-10-30"
  },
  "titulos": {
-  "008b5e9ce7999a09": [
-   "2026-11-24",
-   "South Korea’s power giant KEPCO confirms data breach impacting 1.5 million"
-  ],
   "0353b00230211e25": [
    "2026-11-30",
    "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps"
@@ -457,6 +465,14 @@
   "084338550ffaca34": [
    "2026-11-26",
    "Remus malware steals Gmail messages via fake Google Sheets extension"
+  ],
+  "0b2f507608545469": [
+   "2026-12-02",
+   "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners"
+  ],
+  "0ce8ff4f0cc333f3": [
+   "2026-12-02",
+   "CISA orders federal agencies to patch HFS servers by Thursday"
   ],
   "135a7fdf7c86f586": [
    "2026-11-30",
@@ -470,10 +486,6 @@
    "2026-11-27",
    "Malwarebytes Antivirus: Get 50% off during Black Friday 2026"
   ],
-  "1cb4cf5835fd5dc7": [
-   "2026-11-24",
-   "European Commission confirms data theft in EU Academy breach"
-  ],
   "1e318f7bbe32793b": [
    "2026-11-26",
    "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware"
@@ -482,9 +494,9 @@
    "2026-11-26",
    "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls"
   ],
-  "23d0dcc123caccef": [
-   "2026-11-24",
-   "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day"
+  "224429cbb8286a14": [
+   "2026-12-02",
+   "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws"
   ],
   "28f96d2756c33fad": [
    "2026-11-29",
@@ -502,17 +514,21 @@
    "2026-11-26",
    "Italy and Switzerland warn of autonomous AI-driven cyberattacks"
   ],
-  "30cc53b683374fed": [
-   "2026-11-23",
-   "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach"
-  ],
   "351b5b8a0160f9e5": [
    "2026-11-27",
    "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs"
   ],
+  "35b39193e3dc6c9e": [
+   "2026-12-02",
+   "Docker Sandboxes bug could leak AI API keys via malicious updates"
+  ],
   "39c383ec9ee6097e": [
    "2026-11-28",
    "How to Keep Your Security Picture Current When Attackers Move at AI Speed"
+  ],
+  "3c4f943793a10d26": [
+   "2026-12-02",
+   "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures"
   ],
   "3efbba3174bea1af": [
    "2026-11-30",
@@ -530,10 +546,6 @@
    "2026-11-27",
    "New NFS2ROOT Linux flaw can let attackers gain root privileges"
   ],
-  "4ddbdd08cfee5824": [
-   "2026-11-24",
-   "McDonald's Japan data breach exposes customer location information"
-  ],
   "4eca8ae0baa679c8": [
    "2026-11-27",
    "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access"
@@ -550,13 +562,13 @@
    "2026-11-28",
    "New Boston Scientific data breach exposes personal, medical info"
   ],
-  "529a7333254447a4": [
-   "2026-11-24",
-   "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation"
-  ],
   "555772c6624e3ea3": [
    "2026-11-29",
    "College Board confirms data breach after unauthorized password changes"
+  ],
+  "5b0a8462d3450b0d": [
+   "2026-12-02",
+   "Japan's largest power company JERA hacked, operations unaffected"
   ],
   "5edbf5bef3585b1f": [
    "2026-11-26",
@@ -566,25 +578,17 @@
    "2026-11-25",
    "Hackers now exploit critical Drupal RCE flaw to hijack sites"
   ],
-  "67950d6e7b41a482": [
-   "2026-11-23",
-   "CISA flags critical Cisco RCE flaw as actively exploited in attacks"
-  ],
   "6a80ec2960bafa3e": [
    "2026-11-25",
    "CISA warns of critical unpatched flaw in Danfoss refrigeration controllers"
   ],
+  "7343e67e25338b41": [
+   "2026-12-02",
+   "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot"
+  ],
   "78d086ece7b1b58e": [
    "2026-11-26",
    "SYS010 malware abuses browser management to spy on Gmail, Outlook"
-  ],
-  "7b0ba413699d5146": [
-   "2026-11-23",
-   "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning"
-  ],
-  "81c1d1db7774591f": [
-   "2026-11-24",
-   "Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site"
   ],
   "822832e72b4a1bb1": [
    "2026-11-25",
@@ -594,10 +598,6 @@
    "2026-11-25",
    "More Pentests Without More Pentesters: Where AI Safely Helps"
   ],
-  "87a3752a5368cf13": [
-   "2026-11-24",
-   "Hackers compromise Check Point Servers in 22 organizations"
-  ],
   "8c0a28070e55b649": [
    "2026-11-28",
    "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts"
@@ -606,33 +606,17 @@
    "2026-11-26",
    "Fake paid expert interviews impersonate brands to steal Google logins"
   ],
-  "9173d0522d12fa0e": [
-   "2026-11-23",
-   "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE"
-  ],
-  "927c21bd5d12658e": [
-   "2026-11-24",
-   "Radware discloses breach exposing customer cloud access keys"
-  ],
-  "950f823bd179d6ca": [
-   "2026-11-23",
-   "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access"
-  ],
   "96c8d7eae4a8313e": [
    "2026-11-26",
    "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation"
   ],
+  "999cde8931123242": [
+   "2026-12-02",
+   "German drugstore dm discloses Bazaarvoice customer data breach"
+  ],
   "9c7fdeaf3b4ceabc": [
    "2026-11-28",
    "SAP confirms security incident after suspicious GitHub activity"
-  ],
-  "9f0e5059bb42b404": [
-   "2026-11-23",
-   "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble"
-  ],
-  "9fddd76c49d6e729": [
-   "2026-11-24",
-   "ShinyHunters claims to return after FBI arrests, uses old PGP keys as proof"
   ],
   "a0c575edf98590dc": [
    "2026-11-25",
@@ -650,6 +634,10 @@
    "2026-11-28",
    "pCloud confirms password manager hack after suspicious login alerts"
   ],
+  "a603c4b69b241f9b": [
+   "2026-12-02",
+   "Fake 2FA and AI apps on Microsoft Store hide backdoors"
+  ],
   "a6336c2331f333a5": [
    "2026-11-25",
    "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains"
@@ -662,21 +650,17 @@
    "2026-11-30",
    "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials"
   ],
-  "b1ca625e963205c7": [
-   "2026-11-23",
-   "GlobeTopper loses $2.5 million after hackers steal $70k in gift cards"
-  ],
   "b946b9ddc55d0ace": [
    "2026-11-26",
    "1Password customer data stolen after employee GitHub account breach"
   ],
-  "bc79b8c5022d3148": [
-   "2026-11-23",
-   "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation"
-  ],
   "c0522ab1f5b8536d": [
    "2026-11-30",
    "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry"
+  ],
+  "c70cd6e7c3a6b696": [
+   "2026-12-02",
+   "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution"
   ],
   "c7b7a6ada50a3023": [
    "2026-11-27",
@@ -693,10 +677,6 @@
   "cf84035141f50530": [
    "2026-11-27",
    "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators"
-  ],
-  "d0d24808f86d0e79": [
-   "2026-11-24",
-   "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns"
   ],
   "dde7ec1efeee8be1": [
    "2026-11-27",
@@ -718,17 +698,9 @@
    "2026-11-27",
    "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign"
   ],
-  "ed78be2cd2f83ce3": [
-   "2026-11-23",
-   "Spanish LaLiga confirms hackers stole soccer fans’ personal data"
-  ],
   "f232f345f2e33b26": [
    "2026-11-30",
    "AI agents can cut security corners—and you wouldn’t even notice"
-  ],
-  "fa3e0f60c75f7839": [
-   "2026-11-23",
-   "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions"
   ],
   "faa444e2cead4761": [
    "2026-11-28",
@@ -754,21 +726,13 @@
    "2026-11-28",
    "CVE-2026-120705: OSGeo GeoServer XML Injection Vulnerability"
   ],
+  "kev:CVE-2026-125160": [
+   "2026-12-02",
+   "CVE-2026-125160: TYPO3 CMS Information Disclosure Vulnerability"
+  ],
   "kev:CVE-2026-129243": [
    "2026-11-28",
    "CVE-2026-129243: OSGeo GeoServer Incorrect Authorization Vulnerability"
-  ],
-  "kev:CVE-2026-131914": [
-   "2026-11-24",
-   "CVE-2026-131914: Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability"
-  ],
-  "kev:CVE-2026-132165": [
-   "2026-11-24",
-   "CVE-2026-132165: Drupal Core Remote Code Execution Vulnerability"
-  ],
-  "kev:CVE-2026-132224": [
-   "2026-11-24",
-   "CVE-2026-132224: Optimizely Web Experimentation External Control of Critical State Data Vulnerability"
   ],
   "kev:CVE-2026-133275": [
    "2026-11-26",
@@ -790,17 +754,13 @@
    "2026-11-26",
    "CVE-2026-133469: Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability"
   ],
-  "kev:CVE-2026-133968": [
-   "2026-11-24",
-   "CVE-2026-133968: Project MONAI MONAI Label Path Traversal Vulnerability"
-  ],
-  "kev:CVE-2026-134624": [
-   "2026-11-24",
-   "CVE-2026-134624: N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability"
-  ],
   "kev:CVE-2026-136716": [
    "2026-11-28",
    "CVE-2026-136716: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability"
+  ],
+  "kev:CVE-2026-61500": [
+   "2026-12-02",
+   "CVE-2026-61500: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability"
   ]
  }
 }
