@@ -3,6 +3,7 @@
  "vistos": {
   "008b5e9ce7999a09": "2026-11-24",
   "0131084012e5632c": "2026-10-27",
+  "01851563d90e715b": "2026-12-03",
   "0353b00230211e25": "2026-11-30",
   "04057c8d489e0045": "2026-11-02",
   "05324fe81587751b": "2026-10-30",
@@ -34,6 +35,7 @@
   "147e205edeec7f3b": "2026-10-30",
   "1575490f097dcf8c": "2026-11-27",
   "16375a64e6446de6": "2026-11-27",
+  "172a316af183831e": "2026-12-03",
   "1779f457631c9925": "2026-11-02",
   "17badb5b86f5b831": "2026-10-22",
   "187f0ea815623945": "2026-10-26",
@@ -107,6 +109,7 @@
   "401c132c974373b0": "2026-11-06",
   "40e30568d02aa3fc": "2026-11-25",
   "412bbcc50c0cc7e0": "2026-11-04",
+  "413a4cec3b66051c": "2026-12-03",
   "4158b0ba6f233728": "2026-11-21",
   "41674b4ed2c9b5b3": "2026-11-17",
   "424f7b3d92660cd3": "2026-11-25",
@@ -114,6 +117,7 @@
   "431cf39547d883d3": "2026-11-17",
   "43a45abe0c3f3e56": "2026-11-02",
   "44b2a0c7412388f2": "2026-11-21",
+  "463333f518ca3cb2": "2026-12-03",
   "4676b7cb174c9d54": "2026-11-20",
   "47209968a5bd49e4": "2026-10-31",
   "475c39df4ec690c2": "2026-11-01",
@@ -124,6 +128,7 @@
   "4a36dea4db8df076": "2026-10-27",
   "4bcffaacca7953f7": "2026-11-17",
   "4c298dc8c56b18e7": "2026-11-11",
+  "4c6e679bd0f6cb9f": "2026-12-03",
   "4c7ac59e25565bd3": "2026-10-23",
   "4cf6d8665d7bdcac": "2026-10-24",
   "4ddbdd08cfee5824": "2026-11-24",
@@ -243,6 +248,7 @@
   "983ab8b5d4b16718": "2026-11-03",
   "999cde8931123242": "2026-12-02",
   "9a9c7ae127735754": "2026-11-01",
+  "9b4ff999f1be9798": "2026-12-03",
   "9bb9f09dc3ac9075": "2026-11-01",
   "9c35ae2ba72e0066": "2026-11-14",
   "9c457dbe4b186890": "2026-11-14",
@@ -257,6 +263,7 @@
   "9f751b46e5666032": "2026-11-13",
   "9fddd76c49d6e729": "2026-11-24",
   "a0c575edf98590dc": "2026-11-25",
+  "a1159e1360bb206e": "2026-12-03",
   "a16b2754a6c591fd": "2026-10-26",
   "a1dfadb530573d3d": "2026-11-30",
   "a212e990851bb9aa": "2026-10-31",
@@ -282,6 +289,7 @@
   "aec67dfe8af99f84": "2026-11-16",
   "af97a1baa7e30536": "2026-10-27",
   "b0383981ded0f688": "2026-11-20",
+  "b0c962d31e639b76": "2026-12-03",
   "b15c24dad03d99b1": "2026-11-21",
   "b18cc5e9f3ba64ec": "2026-10-27",
   "b1ca625e963205c7": "2026-11-23",
@@ -329,6 +337,7 @@
   "cf7bf66c31737ed8": "2026-11-01",
   "cf84035141f50530": "2026-11-27",
   "d07395780116bc34": "2026-11-17",
+  "d0a628ba53f87283": "2026-12-03",
   "d0d24808f86d0e79": "2026-11-24",
   "d191d928d07e9e10": "2026-11-13",
   "d1ec5e3e407810cd": "2026-10-31",
@@ -392,6 +401,7 @@
   "fa6478a9df14d955": "2026-10-29",
   "faa444e2cead4761": "2026-11-28",
   "fb0c164b0656aa65": "2026-10-26",
+  "fb125dfbf57c6a20": "2026-12-03",
   "fe01a99f0fcd80fe": "2026-11-19",
   "fe9941e75ee77835": "2026-11-16",
   "ff4fa7f7f457c5af": "2026-11-04",
@@ -458,6 +468,10 @@
   "kev:CVE-2026-97229": "2026-10-30"
  },
  "titulos": {
+  "01851563d90e715b": [
+   "2026-12-03",
+   "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems"
+  ],
   "0353b00230211e25": [
    "2026-11-30",
    "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps"
@@ -485,6 +499,10 @@
   "16375a64e6446de6": [
    "2026-11-27",
    "Malwarebytes Antivirus: Get 50% off during Black Friday 2026"
+  ],
+  "172a316af183831e": [
+   "2026-12-03",
+   "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries"
   ],
   "1e318f7bbe32793b": [
    "2026-11-26",
@@ -534,17 +552,21 @@
    "2026-11-30",
    "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported"
   ],
-  "40e30568d02aa3fc": [
-   "2026-11-25",
-   "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation"
+  "413a4cec3b66051c": [
+   "2026-12-03",
+   "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation"
   ],
-  "424f7b3d92660cd3": [
-   "2026-11-25",
-   "U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion"
+  "463333f518ca3cb2": [
+   "2026-12-03",
+   "Osaic Wealth data breach impacts personal info of 3.3 million people"
   ],
   "48b3e301f687a9d4": [
    "2026-11-27",
    "New NFS2ROOT Linux flaw can let attackers gain root privileges"
+  ],
+  "4c6e679bd0f6cb9f": [
+   "2026-12-03",
+   "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication"
   ],
   "4eca8ae0baa679c8": [
    "2026-11-27",
@@ -574,14 +596,6 @@
    "2026-11-26",
    "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products"
   ],
-  "615cfb43db4be193": [
-   "2026-11-25",
-   "Hackers now exploit critical Drupal RCE flaw to hijack sites"
-  ],
-  "6a80ec2960bafa3e": [
-   "2026-11-25",
-   "CISA warns of critical unpatched flaw in Danfoss refrigeration controllers"
-  ],
   "7343e67e25338b41": [
    "2026-12-02",
    "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot"
@@ -589,14 +603,6 @@
   "78d086ece7b1b58e": [
    "2026-11-26",
    "SYS010 malware abuses browser management to spy on Gmail, Outlook"
-  ],
-  "822832e72b4a1bb1": [
-   "2026-11-25",
-   "Microsoft fixes Microsoft 365 bug blocking access to Office apps"
-  ],
-  "82a816cde2e534ea": [
-   "2026-11-25",
-   "More Pentests Without More Pentesters: Where AI Safely Helps"
   ],
   "8c0a28070e55b649": [
    "2026-11-28",
@@ -614,13 +620,17 @@
    "2026-12-02",
    "German drugstore dm discloses Bazaarvoice customer data breach"
   ],
+  "9b4ff999f1be9798": [
+   "2026-12-03",
+   "New TZRat Android malware silently livestreams victims’ screens"
+  ],
   "9c7fdeaf3b4ceabc": [
    "2026-11-28",
    "SAP confirms security incident after suspicious GitHub activity"
   ],
-  "a0c575edf98590dc": [
-   "2026-11-25",
-   "Microsoft confirms authentication issues after November updates"
+  "a1159e1360bb206e": [
+   "2026-12-03",
+   "Lawmakers Probe Data Security at ID Verification Firms"
   ],
   "a1dfadb530573d3d": [
    "2026-11-30",
@@ -638,17 +648,13 @@
    "2026-12-02",
    "Fake 2FA and AI apps on Microsoft Store hide backdoors"
   ],
-  "a6336c2331f333a5": [
-   "2026-11-25",
-   "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains"
-  ],
-  "a8e8e24e097c89fb": [
-   "2026-11-25",
-   "InfraTrust warns of exploited supply chain flaws in network appliances"
-  ],
   "aad3248183bffc25": [
    "2026-11-30",
    "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials"
+  ],
+  "b0c962d31e639b76": [
+   "2026-12-03",
+   "Microsoft: Recent Windows updates cause boot issues on some PCs"
   ],
   "b946b9ddc55d0ace": [
    "2026-11-26",
@@ -678,6 +684,10 @@
    "2026-11-27",
    "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators"
   ],
+  "d0a628ba53f87283": [
+   "2026-12-03",
+   "Autonomous AI attack targeted Perplexity to steal cloud credentials"
+  ],
   "dde7ec1efeee8be1": [
    "2026-11-27",
    "Unpatched Cacti zero-day with public PoC gives remote code execution"
@@ -685,10 +695,6 @@
   "de0e1f1d89e66acf": [
    "2026-11-29",
    "New Balance Japan suffers breach exposing 3.7 million customer records"
-  ],
-  "de617b151a9ebaf1": [
-   "2026-11-25",
-   "Credential Remediation Is Slow When You Don’t Know What Will Break"
   ],
   "e6b9ead62bcfd856": [
    "2026-11-28",
@@ -706,6 +712,10 @@
    "2026-11-28",
    "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control"
   ],
+  "fb125dfbf57c6a20": [
+   "2026-12-03",
+   "AI pentest tool used to breach ISP’s Linux servers, steal customer data"
+  ],
   "kev:CVE-2023-25914": [
    "2026-11-26",
    "CVE-2023-25914: Danfoss AK-SM 800A Series Path Traversal Vulnerability"
@@ -717,10 +727,6 @@
   "kev:CVE-2025-41450": [
    "2026-11-26",
    "CVE-2025-41450: Danfoss AK-SM 800A Series Improper Authentication Vulnerability"
-  ],
-  "kev:CVE-2026-103406": [
-   "2026-11-25",
-   "CVE-2026-103406: Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability"
   ],
   "kev:CVE-2026-120705": [
    "2026-11-28",
