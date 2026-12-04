@@ -4,6 +4,7 @@
   "008b5e9ce7999a09": "2026-11-24",
   "0131084012e5632c": "2026-10-27",
   "01851563d90e715b": "2026-12-03",
+  "029416215ecadb19": "2026-12-04",
   "0353b00230211e25": "2026-11-30",
   "04057c8d489e0045": "2026-11-02",
   "05324fe81587751b": "2026-10-30",
@@ -19,6 +20,7 @@
   "09a2e93a8419d548": "2026-11-17",
   "0aeb9484726119ee": "2026-11-11",
   "0b2f507608545469": "2026-12-02",
+  "0b3ed5f2c5b4d8dc": "2026-12-04",
   "0c4cb52f67a4b751": "2026-10-23",
   "0ce8ff4f0cc333f3": "2026-12-02",
   "0d1dd88c3dfef7df": "2026-10-24",
@@ -40,6 +42,7 @@
   "17badb5b86f5b831": "2026-10-22",
   "187f0ea815623945": "2026-10-26",
   "1b52ce14888974c1": "2026-11-01",
+  "1c37f671ab16a5a8": "2026-12-04",
   "1cb4cf5835fd5dc7": "2026-11-24",
   "1d9dfaf86dbd4e7b": "2026-10-21",
   "1deae186887a7f2a": "2026-11-17",
@@ -78,6 +81,7 @@
   "2d9a7893fb600e16": "2026-11-30",
   "2db6b3321c4adad3": "2026-11-26",
   "2e08fa4fc3620dce": "2026-10-22",
+  "2e0c924d524dc809": "2026-12-04",
   "307b0a3b0a435904": "2026-10-31",
   "30cc53b683374fed": "2026-11-23",
   "30dfb98cd1b9df64": "2026-10-29",
@@ -187,6 +191,7 @@
   "7343e67e25338b41": "2026-12-02",
   "73ff89d9e54d94e9": "2026-10-24",
   "754b65033cb71061": "2026-11-13",
+  "7602857aa87900fb": "2026-12-04",
   "765815c2a1b9990c": "2026-11-17",
   "76657277c4d711ae": "2026-11-22",
   "77867c1a3e93bbaf": "2026-11-01",
@@ -216,6 +221,7 @@
   "82a816cde2e534ea": "2026-11-25",
   "82e0032b3a0a1f7a": "2026-11-07",
   "8312b7e4bcf8250d": "2026-10-29",
+  "83e20ac1a8db5b74": "2026-12-04",
   "8408112e1c830387": "2026-11-14",
   "8493208604e5f691": "2026-11-06",
   "84c33bee635a4d3c": "2026-10-22",
@@ -298,6 +304,7 @@
   "b601ff3a21bb6b8c": "2026-11-21",
   "b64a141a0615f5d6": "2026-11-05",
   "b65441b6fb2b5a93": "2026-11-01",
+  "b7a93bcc800cd37e": "2026-12-04",
   "b82fb8aafed9023c": "2026-10-27",
   "b8354cf6ee2773d2": "2026-10-22",
   "b9320386714a6a95": "2026-11-20",
@@ -322,6 +329,7 @@
   "c70cd6e7c3a6b696": "2026-12-02",
   "c7b7a6ada50a3023": "2026-11-27",
   "c800980ef7a9375e": "2026-11-21",
+  "c810bc633db1a039": "2026-12-04",
   "cb18963f7b7c4045": "2026-11-27",
   "cb38ad7fb2850261": "2026-11-20",
   "cb81ac0b2369fad2": "2026-11-30",
@@ -351,6 +359,7 @@
   "da00ff3ce8e95e36": "2026-10-22",
   "da3d205db86b9086": "2026-10-26",
   "da5af132b6ecf517": "2026-10-24",
+  "db46922dec730091": "2026-12-04",
   "db53400872d72a0d": "2026-10-21",
   "db9a8d50388afdbf": "2026-11-22",
   "dbd63f3f484e39d8": "2026-10-27",
@@ -379,6 +388,7 @@
   "e70de9158af98971": "2026-11-14",
   "e72ed61136a9deca": "2026-11-19",
   "e8c9ad44f915c99d": "2026-10-28",
+  "e9088dc24348e625": "2026-12-04",
   "e99fb38de9d42b5b": "2026-10-21",
   "e9e2c3dfb8e8ac32": "2026-11-16",
   "eb24adb962d6b1dd": "2026-11-27",
@@ -460,6 +470,7 @@
   "kev:CVE-2026-61500": "2026-12-02",
   "kev:CVE-2026-76418": "2026-10-30",
   "kev:CVE-2026-76466": "2026-11-21",
+  "kev:CVE-2026-87887": "2026-12-04",
   "kev:CVE-2026-90436": "2026-11-19",
   "kev:CVE-2026-90817": "2026-11-19",
   "kev:CVE-2026-96654": "2026-10-21",
@@ -472,17 +483,21 @@
    "2026-12-03",
    "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems"
   ],
+  "029416215ecadb19": [
+   "2026-12-04",
+   "Hackers now exploiting critical Veeam flaws patched in August"
+  ],
   "0353b00230211e25": [
    "2026-11-30",
    "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps"
   ],
-  "084338550ffaca34": [
-   "2026-11-26",
-   "Remus malware steals Gmail messages via fake Google Sheets extension"
-  ],
   "0b2f507608545469": [
    "2026-12-02",
    "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners"
+  ],
+  "0b3ed5f2c5b4d8dc": [
+   "2026-12-04",
+   "Patches Take Weeks, Here's What to Do Until Then"
   ],
   "0ce8ff4f0cc333f3": [
    "2026-12-02",
@@ -504,13 +519,9 @@
    "2026-12-03",
    "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries"
   ],
-  "1e318f7bbe32793b": [
-   "2026-11-26",
-   "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware"
-  ],
-  "1e5dc85a47d9f065": [
-   "2026-11-26",
-   "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls"
+  "1c37f671ab16a5a8": [
+   "2026-12-04",
+   "Woolworths discloses data breach affecting up to 14 million Australians"
   ],
   "224429cbb8286a14": [
    "2026-12-02",
@@ -528,9 +539,9 @@
    "2026-11-30",
    "Hackers exploit critical WordPress WP Rocket flaw to breach sites"
   ],
-  "2db6b3321c4adad3": [
-   "2026-11-26",
-   "Italy and Switzerland warn of autonomous AI-driven cyberattacks"
+  "2e0c924d524dc809": [
+   "2026-12-04",
+   "Critical vBulletin flaw lets attackers run commands without logging in"
   ],
   "351b5b8a0160f9e5": [
    "2026-11-27",
@@ -592,29 +603,21 @@
    "2026-12-02",
    "Japan's largest power company JERA hacked, operations unaffected"
   ],
-  "5edbf5bef3585b1f": [
-   "2026-11-26",
-   "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products"
-  ],
   "7343e67e25338b41": [
    "2026-12-02",
    "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot"
   ],
-  "78d086ece7b1b58e": [
-   "2026-11-26",
-   "SYS010 malware abuses browser management to spy on Gmail, Outlook"
+  "7602857aa87900fb": [
+   "2026-12-04",
+   "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution"
+  ],
+  "83e20ac1a8db5b74": [
+   "2026-12-04",
+   "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs"
   ],
   "8c0a28070e55b649": [
    "2026-11-28",
    "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts"
-  ],
-  "9006aa48e0f5b716": [
-   "2026-11-26",
-   "Fake paid expert interviews impersonate brands to steal Google logins"
-  ],
-  "96c8d7eae4a8313e": [
-   "2026-11-26",
-   "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation"
   ],
   "999cde8931123242": [
    "2026-12-02",
@@ -636,10 +639,6 @@
    "2026-11-30",
    "easyDNS data breach exposes customer personal info, AWS keys"
   ],
-  "a3909c151391b42a": [
-   "2026-11-26",
-   "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach"
-  ],
   "a3aa588af9f78bea": [
    "2026-11-28",
    "pCloud confirms password manager hack after suspicious login alerts"
@@ -656,9 +655,9 @@
    "2026-12-03",
    "Microsoft: Recent Windows updates cause boot issues on some PCs"
   ],
-  "b946b9ddc55d0ace": [
-   "2026-11-26",
-   "1Password customer data stolen after employee GitHub account breach"
+  "b7a93bcc800cd37e": [
+   "2026-12-04",
+   "DoorDash discloses data breach caused by AI-powered cyberattack"
   ],
   "c0522ab1f5b8536d": [
    "2026-11-30",
@@ -671,6 +670,10 @@
   "c7b7a6ada50a3023": [
    "2026-11-27",
    "Drupal warns of new site takeover flaw exploited in attacks"
+  ],
+  "c810bc633db1a039": [
+   "2026-12-04",
+   "Hackers exploit new Acronis Backup vulnerability in the wild"
   ],
   "cb18963f7b7c4045": [
    "2026-11-27",
@@ -688,6 +691,10 @@
    "2026-12-03",
    "Autonomous AI attack targeted Perplexity to steal cloud credentials"
   ],
+  "db46922dec730091": [
+   "2026-12-04",
+   "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign"
+  ],
   "dde7ec1efeee8be1": [
    "2026-11-27",
    "Unpatched Cacti zero-day with public PoC gives remote code execution"
@@ -699,6 +706,10 @@
   "e6b9ead62bcfd856": [
    "2026-11-28",
    "Microsoft removes WSUS server role in Windows Server 2028"
+  ],
+  "e9088dc24348e625": [
+   "2026-12-04",
+   "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules"
   ],
   "eb24adb962d6b1dd": [
    "2026-11-27",
@@ -716,18 +727,6 @@
    "2026-12-03",
    "AI pentest tool used to breach ISP’s Linux servers, steal customer data"
   ],
-  "kev:CVE-2023-25914": [
-   "2026-11-26",
-   "CVE-2023-25914: Danfoss AK-SM 800A Series Path Traversal Vulnerability"
-  ],
-  "kev:CVE-2023-25915": [
-   "2026-11-26",
-   "CVE-2023-25915: Danfoss AK-SM 800A Series Improper Input Validation Vulnerability"
-  ],
-  "kev:CVE-2025-41450": [
-   "2026-11-26",
-   "CVE-2025-41450: Danfoss AK-SM 800A Series Improper Authentication Vulnerability"
-  ],
   "kev:CVE-2026-120705": [
    "2026-11-28",
    "CVE-2026-120705: OSGeo GeoServer XML Injection Vulnerability"
@@ -740,26 +739,6 @@
    "2026-11-28",
    "CVE-2026-129243: OSGeo GeoServer Incorrect Authorization Vulnerability"
   ],
-  "kev:CVE-2026-133275": [
-   "2026-11-26",
-   "CVE-2026-133275: Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability"
-  ],
-  "kev:CVE-2026-133303": [
-   "2026-11-26",
-   "CVE-2026-133303: Mitel MiCollab XML Injection Vulnerability"
-  ],
-  "kev:CVE-2026-133311": [
-   "2026-11-26",
-   "CVE-2026-133311: Mitel MiCollab Weak Authentication Vulnerability"
-  ],
-  "kev:CVE-2026-133324": [
-   "2026-11-26",
-   "CVE-2026-133324: Mitel MiCollab Not Failing Securely Vulnerability"
-  ],
-  "kev:CVE-2026-133469": [
-   "2026-11-26",
-   "CVE-2026-133469: Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability"
-  ],
   "kev:CVE-2026-136716": [
    "2026-11-28",
    "CVE-2026-136716: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability"
@@ -767,6 +746,10 @@
   "kev:CVE-2026-61500": [
    "2026-12-02",
    "CVE-2026-61500: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability"
+  ],
+  "kev:CVE-2026-87887": [
+   "2026-12-04",
+   "CVE-2026-87887: Acronis Acronis Backup Incorrect Authorization Vulnerability"
   ]
  }
 }
