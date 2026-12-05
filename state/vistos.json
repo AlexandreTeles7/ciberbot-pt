@@ -1,11 +1,13 @@
 {
  "versao": 1,
  "vistos": {
+  "008485b600979c23": "2026-12-05",
   "008b5e9ce7999a09": "2026-11-24",
   "0131084012e5632c": "2026-10-27",
   "01851563d90e715b": "2026-12-03",
   "029416215ecadb19": "2026-12-04",
   "0353b00230211e25": "2026-11-30",
+  "0367f5f8c4511990": "2026-12-05",
   "04057c8d489e0045": "2026-11-02",
   "05324fe81587751b": "2026-10-30",
   "0539d07ef28f9ef3": "2026-11-03",
@@ -78,6 +80,7 @@
   "2b83e3830b432881": "2026-11-01",
   "2c129bf8a7fbc0c5": "2026-10-22",
   "2c614b999eb78eb4": "2026-10-27",
+  "2cfd968f022708f2": "2026-12-05",
   "2d9a7893fb600e16": "2026-11-30",
   "2db6b3321c4adad3": "2026-11-26",
   "2e08fa4fc3620dce": "2026-10-22",
@@ -104,6 +107,7 @@
   "3b11f73a0131f915": "2026-10-28",
   "3b7b06199f66a875": "2026-11-05",
   "3be6679a06880577": "2026-11-12",
+  "3c45ecd1ff2c9542": "2026-12-05",
   "3c4f943793a10d26": "2026-12-02",
   "3cff7520904e9c06": "2026-10-29",
   "3e00daf15035c27c": "2026-11-14",
@@ -155,6 +159,7 @@
   "58c11ae1ff85094d": "2026-10-21",
   "594d0ea4475e799a": "2026-10-22",
   "5a4d1c63e61dd391": "2026-11-09",
+  "5a839c32a8d0d71c": "2026-12-05",
   "5b0a8462d3450b0d": "2026-12-02",
   "5b83a33e8a1a6f8f": "2026-10-26",
   "5b9c56a374491fc0": "2026-11-17",
@@ -315,6 +320,7 @@
   "bc79b8c5022d3148": "2026-11-23",
   "bd0fe0e079e67b7a": "2026-10-28",
   "bd905359b02d86f9": "2026-11-13",
+  "be2b676019e3b0b5": "2026-12-05",
   "be72867527b132f3": "2026-11-03",
   "bee8dba76ec7f227": "2026-11-20",
   "bf34b5eb6312f9e1": "2026-10-24",
@@ -363,6 +369,7 @@
   "db53400872d72a0d": "2026-10-21",
   "db9a8d50388afdbf": "2026-11-22",
   "dbd63f3f484e39d8": "2026-10-27",
+  "dd3616e5841d9904": "2026-12-05",
   "ddbf1ba441ad947a": "2026-11-09",
   "dde7ec1efeee8be1": "2026-11-27",
   "de0e1f1d89e66acf": "2026-11-29",
@@ -398,14 +405,17 @@
   "ed6ee569a372207d": "2026-11-16",
   "ed78be2cd2f83ce3": "2026-11-23",
   "ee23cc992c42202f": "2026-11-05",
+  "ef9eb7f68252fa9d": "2026-12-05",
   "f232f345f2e33b26": "2026-11-30",
   "f44f79890a66cae0": "2026-11-10",
   "f46872103dd8d250": "2026-10-23",
+  "f4d35cf946affefd": "2026-12-05",
   "f4f71b36046b35fb": "2026-11-07",
   "f5144a60a401d507": "2026-11-13",
   "f712928c8ed41532": "2026-11-04",
   "f7a301bf16bfa63a": "2026-11-02",
   "f7bf9df273ff8097": "2026-11-19",
+  "f94b64d7792b8ff7": "2026-12-05",
   "fa33c3084eb89ae1": "2026-11-14",
   "fa3e0f60c75f7839": "2026-11-23",
   "fa6478a9df14d955": "2026-10-29",
@@ -461,6 +471,7 @@
   "kev:CVE-2026-133968": "2026-11-24",
   "kev:CVE-2026-134624": "2026-11-24",
   "kev:CVE-2026-136716": "2026-11-28",
+  "kev:CVE-2026-139934": "2026-12-05",
   "kev:CVE-2026-19868": "2026-11-07",
   "kev:CVE-2026-20320": "2026-11-11",
   "kev:CVE-2026-40217": "2026-11-19",
@@ -470,6 +481,8 @@
   "kev:CVE-2026-61500": "2026-12-02",
   "kev:CVE-2026-76418": "2026-10-30",
   "kev:CVE-2026-76466": "2026-11-21",
+  "kev:CVE-2026-80325": "2026-12-05",
+  "kev:CVE-2026-80326": "2026-12-05",
   "kev:CVE-2026-87887": "2026-12-04",
   "kev:CVE-2026-90436": "2026-11-19",
   "kev:CVE-2026-90817": "2026-11-19",
@@ -479,6 +492,10 @@
   "kev:CVE-2026-97229": "2026-10-30"
  },
  "titulos": {
+  "008485b600979c23": [
+   "2026-12-05",
+   "The State of Cybersecurity in the Age of AI"
+  ],
   "01851563d90e715b": [
    "2026-12-03",
    "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems"
@@ -490,6 +507,10 @@
   "0353b00230211e25": [
    "2026-11-30",
    "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps"
+  ],
+  "0367f5f8c4511990": [
+   "2026-12-05",
+   "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation"
   ],
   "0b2f507608545469": [
    "2026-12-02",
@@ -506,14 +527,6 @@
   "135a7fdf7c86f586": [
    "2026-11-30",
    "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle"
-  ],
-  "1575490f097dcf8c": [
-   "2026-11-27",
-   "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware"
-  ],
-  "16375a64e6446de6": [
-   "2026-11-27",
-   "Malwarebytes Antivirus: Get 50% off during Black Friday 2026"
   ],
   "172a316af183831e": [
    "2026-12-03",
@@ -535,6 +548,10 @@
    "2026-11-28",
    "Microsoft pushes emergency hotpatch to fix Windows Server crashes"
   ],
+  "2cfd968f022708f2": [
+   "2026-12-05",
+   "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin"
+  ],
   "2d9a7893fb600e16": [
    "2026-11-30",
    "Hackers exploit critical WordPress WP Rocket flaw to breach sites"
@@ -543,10 +560,6 @@
    "2026-12-04",
    "Critical vBulletin flaw lets attackers run commands without logging in"
   ],
-  "351b5b8a0160f9e5": [
-   "2026-11-27",
-   "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs"
-  ],
   "35b39193e3dc6c9e": [
    "2026-12-02",
    "Docker Sandboxes bug could leak AI API keys via malicious updates"
@@ -554,6 +567,10 @@
   "39c383ec9ee6097e": [
    "2026-11-28",
    "How to Keep Your Security Picture Current When Attackers Move at AI Speed"
+  ],
+  "3c45ecd1ff2c9542": [
+   "2026-12-05",
+   "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns"
   ],
   "3c4f943793a10d26": [
    "2026-12-02",
@@ -571,17 +588,9 @@
    "2026-12-03",
    "Osaic Wealth data breach impacts personal info of 3.3 million people"
   ],
-  "48b3e301f687a9d4": [
-   "2026-11-27",
-   "New NFS2ROOT Linux flaw can let attackers gain root privileges"
-  ],
   "4c6e679bd0f6cb9f": [
    "2026-12-03",
    "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication"
-  ],
-  "4eca8ae0baa679c8": [
-   "2026-11-27",
-   "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access"
   ],
   "5014c7d3a16d0922": [
    "2026-11-30",
@@ -598,6 +607,10 @@
   "555772c6624e3ea3": [
    "2026-11-29",
    "College Board confirms data breach after unauthorized password changes"
+  ],
+  "5a839c32a8d0d71c": [
+   "2026-12-05",
+   "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months"
   ],
   "5b0a8462d3450b0d": [
    "2026-12-02",
@@ -659,6 +672,10 @@
    "2026-12-04",
    "DoorDash discloses data breach caused by AI-powered cyberattack"
   ],
+  "be2b676019e3b0b5": [
+   "2026-12-05",
+   "GL.iNet admits using reverse shells on routers during breach response"
+  ],
   "c0522ab1f5b8536d": [
    "2026-11-30",
    "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry"
@@ -667,25 +684,13 @@
    "2026-12-02",
    "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution"
   ],
-  "c7b7a6ada50a3023": [
-   "2026-11-27",
-   "Drupal warns of new site takeover flaw exploited in attacks"
-  ],
   "c810bc633db1a039": [
    "2026-12-04",
    "Hackers exploit new Acronis Backup vulnerability in the wild"
   ],
-  "cb18963f7b7c4045": [
-   "2026-11-27",
-   "US Air Force cloud platform reportedly hacked in latest federal breach"
-  ],
   "cb81ac0b2369fad2": [
    "2026-11-30",
    "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware"
-  ],
-  "cf84035141f50530": [
-   "2026-11-27",
-   "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators"
   ],
   "d0a628ba53f87283": [
    "2026-12-03",
@@ -695,9 +700,9 @@
    "2026-12-04",
    "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign"
   ],
-  "dde7ec1efeee8be1": [
-   "2026-11-27",
-   "Unpatched Cacti zero-day with public PoC gives remote code execution"
+  "dd3616e5841d9904": [
+   "2026-12-05",
+   "CTM360: Fake Google Play and App Store pages push casino scams"
   ],
   "de0e1f1d89e66acf": [
    "2026-11-29",
@@ -711,13 +716,21 @@
    "2026-12-04",
    "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules"
   ],
-  "eb24adb962d6b1dd": [
-   "2026-11-27",
-   "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign"
+  "ef9eb7f68252fa9d": [
+   "2026-12-05",
+   "G.SKILL website hacked to distribute malware in software downloads"
   ],
   "f232f345f2e33b26": [
    "2026-11-30",
    "AI agents can cut security corners—and you wouldn’t even notice"
+  ],
+  "f4d35cf946affefd": [
+   "2026-12-05",
+   "Critical JetBrains TeamCity flaw exploited to hijack build agents"
+  ],
+  "f94b64d7792b8ff7": [
+   "2026-12-05",
+   "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks"
   ],
   "faa444e2cead4761": [
    "2026-11-28",
@@ -743,9 +756,21 @@
    "2026-11-28",
    "CVE-2026-136716: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability"
   ],
+  "kev:CVE-2026-139934": [
+   "2026-12-05",
+   "CVE-2026-139934: Microsoft Azure API Management Incorrect Authorization Vulnerability"
+  ],
   "kev:CVE-2026-61500": [
    "2026-12-02",
    "CVE-2026-61500: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability"
+  ],
+  "kev:CVE-2026-80325": [
+   "2026-12-05",
+   "CVE-2026-80325: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability"
+  ],
+  "kev:CVE-2026-80326": [
+   "2026-12-05",
+   "CVE-2026-80326: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability"
   ],
   "kev:CVE-2026-87887": [
    "2026-12-04",
