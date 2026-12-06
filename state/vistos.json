@@ -35,9 +35,11 @@
   "118737cff62bf256": "2026-11-21",
   "11e2d419eed360ba": "2026-10-30",
   "1262c685909e8526": "2026-11-18",
+  "12dd0f05fa1d5d9d": "2026-12-06",
   "135a7fdf7c86f586": "2026-11-30",
   "147e205edeec7f3b": "2026-10-30",
   "1575490f097dcf8c": "2026-11-27",
+  "15d0f1b5fd95c202": "2026-12-06",
   "16375a64e6446de6": "2026-11-27",
   "172a316af183831e": "2026-12-03",
   "1779f457631c9925": "2026-11-02",
@@ -85,6 +87,7 @@
   "2db6b3321c4adad3": "2026-11-26",
   "2e08fa4fc3620dce": "2026-10-22",
   "2e0c924d524dc809": "2026-12-04",
+  "3027ce02534cbfda": "2026-12-06",
   "307b0a3b0a435904": "2026-10-31",
   "30cc53b683374fed": "2026-11-23",
   "30dfb98cd1b9df64": "2026-10-29",
@@ -125,6 +128,7 @@
   "431cf39547d883d3": "2026-11-17",
   "43a45abe0c3f3e56": "2026-11-02",
   "44b2a0c7412388f2": "2026-11-21",
+  "4507139596610344": "2026-12-06",
   "463333f518ca3cb2": "2026-12-03",
   "4676b7cb174c9d54": "2026-11-20",
   "47209968a5bd49e4": "2026-10-31",
@@ -220,6 +224,7 @@
   "7ff8a46d80fca6af": "2026-10-28",
   "80ea3f790938b473": "2026-10-31",
   "8130f014b86660fe": "2026-11-22",
+  "814b5f1db16090c5": "2026-12-06",
   "816b0cc9bcf37f15": "2026-11-05",
   "81c1d1db7774591f": "2026-11-24",
   "822832e72b4a1bb1": "2026-11-25",
@@ -524,9 +529,17 @@
    "2026-12-02",
    "CISA orders federal agencies to patch HFS servers by Thursday"
   ],
+  "12dd0f05fa1d5d9d": [
+   "2026-12-06",
+   "Anthropic, OpenAI confirm flaws in cryptography securing the internet"
+  ],
   "135a7fdf7c86f586": [
    "2026-11-30",
    "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle"
+  ],
+  "15d0f1b5fd95c202": [
+   "2026-12-06",
+   "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure"
   ],
   "172a316af183831e": [
    "2026-12-03",
@@ -544,10 +557,6 @@
    "2026-11-29",
    "Webz.io launches self-service dark web APIs with free monthly credits"
   ],
-  "2a05d88537599d61": [
-   "2026-11-28",
-   "Microsoft pushes emergency hotpatch to fix Windows Server crashes"
-  ],
   "2cfd968f022708f2": [
    "2026-12-05",
    "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin"
@@ -560,13 +569,13 @@
    "2026-12-04",
    "Critical vBulletin flaw lets attackers run commands without logging in"
   ],
+  "3027ce02534cbfda": [
+   "2026-12-06",
+   "Monash IVF data breach exposes fertility, patient data"
+  ],
   "35b39193e3dc6c9e": [
    "2026-12-02",
    "Docker Sandboxes bug could leak AI API keys via malicious updates"
-  ],
-  "39c383ec9ee6097e": [
-   "2026-11-28",
-   "How to Keep Your Security Picture Current When Attackers Move at AI Speed"
   ],
   "3c45ecd1ff2c9542": [
    "2026-12-05",
@@ -584,6 +593,10 @@
    "2026-12-03",
    "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation"
   ],
+  "4507139596610344": [
+   "2026-12-06",
+   "Mixpanel discloses new security breach impacting customers"
+  ],
   "463333f518ca3cb2": [
    "2026-12-03",
    "Osaic Wealth data breach impacts personal info of 3.3 million people"
@@ -595,14 +608,6 @@
   "5014c7d3a16d0922": [
    "2026-11-30",
    "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic"
-  ],
-  "5100b55f7332b4b3": [
-   "2026-11-28",
-   "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT"
-  ],
-  "5160caee55ecacfd": [
-   "2026-11-28",
-   "New Boston Scientific data breach exposes personal, medical info"
   ],
   "555772c6624e3ea3": [
    "2026-11-29",
@@ -624,13 +629,13 @@
    "2026-12-04",
    "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution"
   ],
+  "814b5f1db16090c5": [
+   "2026-12-06",
+   "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing"
+  ],
   "83e20ac1a8db5b74": [
    "2026-12-04",
    "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs"
-  ],
-  "8c0a28070e55b649": [
-   "2026-11-28",
-   "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts"
   ],
   "999cde8931123242": [
    "2026-12-02",
@@ -640,10 +645,6 @@
    "2026-12-03",
    "New TZRat Android malware silently livestreams victims’ screens"
   ],
-  "9c7fdeaf3b4ceabc": [
-   "2026-11-28",
-   "SAP confirms security incident after suspicious GitHub activity"
-  ],
   "a1159e1360bb206e": [
    "2026-12-03",
    "Lawmakers Probe Data Security at ID Verification Firms"
@@ -651,10 +652,6 @@
   "a1dfadb530573d3d": [
    "2026-11-30",
    "easyDNS data breach exposes customer personal info, AWS keys"
-  ],
-  "a3aa588af9f78bea": [
-   "2026-11-28",
-   "pCloud confirms password manager hack after suspicious login alerts"
   ],
   "a603c4b69b241f9b": [
    "2026-12-02",
@@ -708,10 +705,6 @@
    "2026-11-29",
    "New Balance Japan suffers breach exposing 3.7 million customer records"
   ],
-  "e6b9ead62bcfd856": [
-   "2026-11-28",
-   "Microsoft removes WSUS server role in Windows Server 2028"
-  ],
   "e9088dc24348e625": [
    "2026-12-04",
    "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules"
@@ -732,29 +725,13 @@
    "2026-12-05",
    "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks"
   ],
-  "faa444e2cead4761": [
-   "2026-11-28",
-   "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control"
-  ],
   "fb125dfbf57c6a20": [
    "2026-12-03",
    "AI pentest tool used to breach ISP’s Linux servers, steal customer data"
   ],
-  "kev:CVE-2026-120705": [
-   "2026-11-28",
-   "CVE-2026-120705: OSGeo GeoServer XML Injection Vulnerability"
-  ],
   "kev:CVE-2026-125160": [
    "2026-12-02",
    "CVE-2026-125160: TYPO3 CMS Information Disclosure Vulnerability"
-  ],
-  "kev:CVE-2026-129243": [
-   "2026-11-28",
-   "CVE-2026-129243: OSGeo GeoServer Incorrect Authorization Vulnerability"
-  ],
-  "kev:CVE-2026-136716": [
-   "2026-11-28",
-   "CVE-2026-136716: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability"
   ],
   "kev:CVE-2026-139934": [
    "2026-12-05",
