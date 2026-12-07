@@ -44,6 +44,7 @@
   "172a316af183831e": "2026-12-03",
   "1779f457631c9925": "2026-11-02",
   "17badb5b86f5b831": "2026-10-22",
+  "1834fdfc135f7fc3": "2026-12-07",
   "187f0ea815623945": "2026-10-26",
   "1b52ce14888974c1": "2026-11-01",
   "1c37f671ab16a5a8": "2026-12-04",
@@ -156,10 +157,12 @@
   "5158c17ef38b6f4a": "2026-11-11",
   "5160caee55ecacfd": "2026-11-28",
   "529a7333254447a4": "2026-11-24",
+  "52d77d4d9f447ca6": "2026-12-07",
   "5310a060d71adf62": "2026-11-21",
   "531efb27f6159372": "2026-11-03",
   "5519b00d17063a99": "2026-11-16",
   "555772c6624e3ea3": "2026-11-29",
+  "58a0bf09148ef285": "2026-12-07",
   "58c11ae1ff85094d": "2026-10-21",
   "594d0ea4475e799a": "2026-10-22",
   "5a4d1c63e61dd391": "2026-11-09",
@@ -197,6 +200,7 @@
   "729081d59794c645": "2026-11-12",
   "72c909b1603842c4": "2026-11-12",
   "72f0ec645c06997c": "2026-10-29",
+  "7319bbb3fb2a5f4a": "2026-12-07",
   "7343e67e25338b41": "2026-12-02",
   "73ff89d9e54d94e9": "2026-10-24",
   "754b65033cb71061": "2026-11-13",
@@ -242,6 +246,7 @@
   "89ce79781f943927": "2026-11-15",
   "8b118518e6871598": "2026-11-13",
   "8b6e4a5d7233b306": "2026-11-20",
+  "8b9591a4fdaf1dc4": "2026-12-07",
   "8c0a28070e55b649": "2026-11-28",
   "8c6a3be34f9e6140": "2026-11-02",
   "8c6e20208c035ba2": "2026-10-29",
@@ -258,11 +263,13 @@
   "931d1d1fb61725d1": "2026-10-30",
   "93e9c76800069225": "2026-11-07",
   "941e277ba15aa99e": "2026-11-06",
+  "94fcbe2d6210c750": "2026-12-07",
   "950f823bd179d6ca": "2026-11-23",
   "96c8d7eae4a8313e": "2026-11-26",
   "97ae72ec6d5bf887": "2026-10-22",
   "983ab8b5d4b16718": "2026-11-03",
   "999cde8931123242": "2026-12-02",
+  "9a8f1ecdffc2c358": "2026-12-07",
   "9a9c7ae127735754": "2026-11-01",
   "9b4ff999f1be9798": "2026-12-03",
   "9bb9f09dc3ac9075": "2026-11-01",
@@ -297,6 +304,7 @@
   "ab020fdbb671b250": "2026-11-10",
   "ac329967081b8278": "2026-11-20",
   "ac722bf831f5322b": "2026-11-20",
+  "acd8701e9356ea28": "2026-12-07",
   "ad2441413f27e2cb": "2026-11-09",
   "ad4ab055d32c0e10": "2026-10-30",
   "ad5759c70e6325dd": "2026-11-10",
@@ -324,6 +332,7 @@
   "bb363a0ed3654b53": "2026-11-21",
   "bc79b8c5022d3148": "2026-11-23",
   "bd0fe0e079e67b7a": "2026-10-28",
+  "bd5f2885c5cc0515": "2026-12-07",
   "bd905359b02d86f9": "2026-11-13",
   "be2b676019e3b0b5": "2026-12-05",
   "be72867527b132f3": "2026-11-03",
@@ -358,6 +367,7 @@
   "d07395780116bc34": "2026-11-17",
   "d0a628ba53f87283": "2026-12-03",
   "d0d24808f86d0e79": "2026-11-24",
+  "d1058bafed7719eb": "2026-12-07",
   "d191d928d07e9e10": "2026-11-13",
   "d1ec5e3e407810cd": "2026-10-31",
   "d5e03f0a593720fc": "2026-11-18",
@@ -477,6 +487,7 @@
   "kev:CVE-2026-134624": "2026-11-24",
   "kev:CVE-2026-136716": "2026-11-28",
   "kev:CVE-2026-139934": "2026-12-05",
+  "kev:CVE-2026-145693": "2026-12-07",
   "kev:CVE-2026-19868": "2026-11-07",
   "kev:CVE-2026-20320": "2026-11-11",
   "kev:CVE-2026-40217": "2026-11-19",
@@ -545,6 +556,10 @@
    "2026-12-03",
    "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries"
   ],
+  "1834fdfc135f7fc3": [
+   "2026-12-07",
+   "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor"
+  ],
   "1c37f671ab16a5a8": [
    "2026-12-04",
    "Woolworths discloses data breach affecting up to 14 million Australians"
@@ -552,10 +567,6 @@
   "224429cbb8286a14": [
    "2026-12-02",
    "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws"
-  ],
-  "28f96d2756c33fad": [
-   "2026-11-29",
-   "Webz.io launches self-service dark web APIs with free monthly credits"
   ],
   "2cfd968f022708f2": [
    "2026-12-05",
@@ -609,9 +620,13 @@
    "2026-11-30",
    "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic"
   ],
-  "555772c6624e3ea3": [
-   "2026-11-29",
-   "College Board confirms data breach after unauthorized password changes"
+  "52d77d4d9f447ca6": [
+   "2026-12-07",
+   "LG Energy Solution cyberattack disrupts global production"
+  ],
+  "58a0bf09148ef285": [
+   "2026-12-07",
+   "Microsoft warns of Exchange Server zero-day exploited in attacks"
   ],
   "5a839c32a8d0d71c": [
    "2026-12-05",
@@ -620,6 +635,10 @@
   "5b0a8462d3450b0d": [
    "2026-12-02",
    "Japan's largest power company JERA hacked, operations unaffected"
+  ],
+  "7319bbb3fb2a5f4a": [
+   "2026-12-07",
+   "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More"
   ],
   "7343e67e25338b41": [
    "2026-12-02",
@@ -637,9 +656,21 @@
    "2026-12-04",
    "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs"
   ],
+  "8b9591a4fdaf1dc4": [
+   "2026-12-07",
+   "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available"
+  ],
+  "94fcbe2d6210c750": [
+   "2026-12-07",
+   "HashiCorp GitHub breach exposes keys used to publish software"
+  ],
   "999cde8931123242": [
    "2026-12-02",
    "German drugstore dm discloses Bazaarvoice customer data breach"
+  ],
+  "9a8f1ecdffc2c358": [
+   "2026-12-07",
+   "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned"
   ],
   "9b4ff999f1be9798": [
    "2026-12-03",
@@ -661,6 +692,10 @@
    "2026-11-30",
    "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials"
   ],
+  "acd8701e9356ea28": [
+   "2026-12-07",
+   "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution"
+  ],
   "b0c962d31e639b76": [
    "2026-12-03",
    "Microsoft: Recent Windows updates cause boot issues on some PCs"
@@ -668,6 +703,10 @@
   "b7a93bcc800cd37e": [
    "2026-12-04",
    "DoorDash discloses data breach caused by AI-powered cyberattack"
+  ],
+  "bd5f2885c5cc0515": [
+   "2026-12-07",
+   "NRG Energy discloses data breach exposing customer information"
   ],
   "be2b676019e3b0b5": [
    "2026-12-05",
@@ -693,6 +732,10 @@
    "2026-12-03",
    "Autonomous AI attack targeted Perplexity to steal cloud credentials"
   ],
+  "d1058bafed7719eb": [
+   "2026-12-07",
+   "Liberty Mutual investigates data breach after hackers email customers"
+  ],
   "db46922dec730091": [
    "2026-12-04",
    "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign"
@@ -700,10 +743,6 @@
   "dd3616e5841d9904": [
    "2026-12-05",
    "CTM360: Fake Google Play and App Store pages push casino scams"
-  ],
-  "de0e1f1d89e66acf": [
-   "2026-11-29",
-   "New Balance Japan suffers breach exposing 3.7 million customer records"
   ],
   "e9088dc24348e625": [
    "2026-12-04",
@@ -736,6 +775,10 @@
   "kev:CVE-2026-139934": [
    "2026-12-05",
    "CVE-2026-139934: Microsoft Azure API Management Incorrect Authorization Vulnerability"
+  ],
+  "kev:CVE-2026-145693": [
+   "2026-12-07",
+   "CVE-2026-145693: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability"
   ],
   "kev:CVE-2026-61500": [
    "2026-12-02",
