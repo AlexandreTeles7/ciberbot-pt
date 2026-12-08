@@ -6,6 +6,7 @@
   "0131084012e5632c": "2026-10-27",
   "01851563d90e715b": "2026-12-03",
   "029416215ecadb19": "2026-12-04",
+  "02b93256c299c551": "2026-12-08",
   "0353b00230211e25": "2026-11-30",
   "0367f5f8c4511990": "2026-12-05",
   "04057c8d489e0045": "2026-11-02",
@@ -114,6 +115,7 @@
   "3c45ecd1ff2c9542": "2026-12-05",
   "3c4f943793a10d26": "2026-12-02",
   "3cff7520904e9c06": "2026-10-29",
+  "3d7350ca9f722351": "2026-12-08",
   "3e00daf15035c27c": "2026-11-14",
   "3efbba3174bea1af": "2026-11-30",
   "3f25203e8a3b16f0": "2026-10-21",
@@ -131,6 +133,7 @@
   "44b2a0c7412388f2": "2026-11-21",
   "4507139596610344": "2026-12-06",
   "463333f518ca3cb2": "2026-12-03",
+  "46668a62ac766d49": "2026-12-08",
   "4676b7cb174c9d54": "2026-11-20",
   "47209968a5bd49e4": "2026-10-31",
   "475c39df4ec690c2": "2026-11-01",
@@ -175,6 +178,7 @@
   "615cfb43db4be193": "2026-11-25",
   "622754d280c91bdf": "2026-10-21",
   "626a9341f83dc60b": "2026-11-05",
+  "62ad6e9c5aa1943a": "2026-12-08",
   "62c79980de8e0e24": "2026-11-11",
   "632806c1fd7aa399": "2026-11-18",
   "63beded5cc42307c": "2026-11-13",
@@ -189,6 +193,7 @@
   "6ae82e51041b3fbb": "2026-11-15",
   "6b3ec8a8c1c3d948": "2026-11-13",
   "6b60799be66ee77f": "2026-11-09",
+  "6d02825c3e96feb7": "2026-12-08",
   "6dc0db6d78c9894d": "2026-11-20",
   "6e34794bc0b4e365": "2026-11-07",
   "6f9df96c2dc64d49": "2026-11-13",
@@ -237,6 +242,7 @@
   "8312b7e4bcf8250d": "2026-10-29",
   "83e20ac1a8db5b74": "2026-12-04",
   "8408112e1c830387": "2026-11-14",
+  "840c18b3d96ad5d0": "2026-12-08",
   "8493208604e5f691": "2026-11-06",
   "84c33bee635a4d3c": "2026-10-22",
   "86fc80d7d9005f72": "2026-10-29",
@@ -316,6 +322,7 @@
   "b0c962d31e639b76": "2026-12-03",
   "b15c24dad03d99b1": "2026-11-21",
   "b18cc5e9f3ba64ec": "2026-10-27",
+  "b1a3eb939eab3568": "2026-12-08",
   "b1ca625e963205c7": "2026-11-23",
   "b2dcbde111d3bc6c": "2026-11-16",
   "b2f670a6b52ee680": "2026-11-11",
@@ -328,6 +335,7 @@
   "b9320386714a6a95": "2026-11-20",
   "b946b9ddc55d0ace": "2026-11-26",
   "b94ba5597b835da7": "2026-10-23",
+  "ba1fae144cfcbcd3": "2026-12-08",
   "bac13cede4006688": "2026-11-16",
   "bb363a0ed3654b53": "2026-11-21",
   "bc79b8c5022d3148": "2026-11-23",
@@ -375,6 +383,7 @@
   "d6ad234eaf6da46c": "2026-10-31",
   "d6f8afa900d7b7f3": "2026-11-18",
   "d7d0b1ca37bb0612": "2026-10-30",
+  "d8bf21c684574d91": "2026-12-08",
   "d9406a657ec1d3c5": "2026-10-23",
   "d9f13916fd1a2c31": "2026-11-11",
   "da00ff3ce8e95e36": "2026-10-22",
@@ -431,6 +440,7 @@
   "f7a301bf16bfa63a": "2026-11-02",
   "f7bf9df273ff8097": "2026-11-19",
   "f94b64d7792b8ff7": "2026-12-05",
+  "fa1f19aafef35257": "2026-12-08",
   "fa33c3084eb89ae1": "2026-11-14",
   "fa3e0f60c75f7839": "2026-11-23",
   "fa6478a9df14d955": "2026-10-29",
@@ -520,9 +530,9 @@
    "2026-12-04",
    "Hackers now exploiting critical Veeam flaws patched in August"
   ],
-  "0353b00230211e25": [
-   "2026-11-30",
-   "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps"
+  "02b93256c299c551": [
+   "2026-12-08",
+   "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days"
   ],
   "0367f5f8c4511990": [
    "2026-12-05",
@@ -543,10 +553,6 @@
   "12dd0f05fa1d5d9d": [
    "2026-12-06",
    "Anthropic, OpenAI confirm flaws in cryptography securing the internet"
-  ],
-  "135a7fdf7c86f586": [
-   "2026-11-30",
-   "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle"
   ],
   "15d0f1b5fd95c202": [
    "2026-12-06",
@@ -572,10 +578,6 @@
    "2026-12-05",
    "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin"
   ],
-  "2d9a7893fb600e16": [
-   "2026-11-30",
-   "Hackers exploit critical WordPress WP Rocket flaw to breach sites"
-  ],
   "2e0c924d524dc809": [
    "2026-12-04",
    "Critical vBulletin flaw lets attackers run commands without logging in"
@@ -596,9 +598,9 @@
    "2026-12-02",
    "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures"
   ],
-  "3efbba3174bea1af": [
-   "2026-11-30",
-   "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported"
+  "3d7350ca9f722351": [
+   "2026-12-08",
+   "Windows 11 KB5135566 & KB5131087 cumulative updates released"
   ],
   "413a4cec3b66051c": [
    "2026-12-03",
@@ -612,13 +614,13 @@
    "2026-12-03",
    "Osaic Wealth data breach impacts personal info of 3.3 million people"
   ],
+  "46668a62ac766d49": [
+   "2026-12-08",
+   "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack"
+  ],
   "4c6e679bd0f6cb9f": [
    "2026-12-03",
    "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication"
-  ],
-  "5014c7d3a16d0922": [
-   "2026-11-30",
-   "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic"
   ],
   "52d77d4d9f447ca6": [
    "2026-12-07",
@@ -635,6 +637,14 @@
   "5b0a8462d3450b0d": [
    "2026-12-02",
    "Japan's largest power company JERA hacked, operations unaffected"
+  ],
+  "62ad6e9c5aa1943a": [
+   "2026-12-08",
+   "New macOS malware hides remote access behind virtual display"
+  ],
+  "6d02825c3e96feb7": [
+   "2026-12-08",
+   "Nestlé investigates cyberattack claimed by two hacking groups"
   ],
   "7319bbb3fb2a5f4a": [
    "2026-12-07",
@@ -655,6 +665,10 @@
   "83e20ac1a8db5b74": [
    "2026-12-04",
    "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs"
+  ],
+  "840c18b3d96ad5d0": [
+   "2026-12-08",
+   "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories"
   ],
   "8b9591a4fdaf1dc4": [
    "2026-12-07",
@@ -680,17 +694,9 @@
    "2026-12-03",
    "Lawmakers Probe Data Security at ID Verification Firms"
   ],
-  "a1dfadb530573d3d": [
-   "2026-11-30",
-   "easyDNS data breach exposes customer personal info, AWS keys"
-  ],
   "a603c4b69b241f9b": [
    "2026-12-02",
    "Fake 2FA and AI apps on Microsoft Store hide backdoors"
-  ],
-  "aad3248183bffc25": [
-   "2026-11-30",
-   "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials"
   ],
   "acd8701e9356ea28": [
    "2026-12-07",
@@ -700,9 +706,17 @@
    "2026-12-03",
    "Microsoft: Recent Windows updates cause boot issues on some PCs"
   ],
+  "b1a3eb939eab3568": [
+   "2026-12-08",
+   "CISA orders feds to mitigate exploited Exchange flaw by Thursday"
+  ],
   "b7a93bcc800cd37e": [
    "2026-12-04",
    "DoorDash discloses data breach caused by AI-powered cyberattack"
+  ],
+  "ba1fae144cfcbcd3": [
+   "2026-12-08",
+   "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks"
   ],
   "bd5f2885c5cc0515": [
    "2026-12-07",
@@ -712,10 +726,6 @@
    "2026-12-05",
    "GL.iNet admits using reverse shells on routers during breach response"
   ],
-  "c0522ab1f5b8536d": [
-   "2026-11-30",
-   "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry"
-  ],
   "c70cd6e7c3a6b696": [
    "2026-12-02",
    "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution"
@@ -724,10 +734,6 @@
    "2026-12-04",
    "Hackers exploit new Acronis Backup vulnerability in the wild"
   ],
-  "cb81ac0b2369fad2": [
-   "2026-11-30",
-   "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware"
-  ],
   "d0a628ba53f87283": [
    "2026-12-03",
    "Autonomous AI attack targeted Perplexity to steal cloud credentials"
@@ -735,6 +741,10 @@
   "d1058bafed7719eb": [
    "2026-12-07",
    "Liberty Mutual investigates data breach after hackers email customers"
+  ],
+  "d8bf21c684574d91": [
+   "2026-12-08",
+   "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts"
   ],
   "db46922dec730091": [
    "2026-12-04",
@@ -752,10 +762,6 @@
    "2026-12-05",
    "G.SKILL website hacked to distribute malware in software downloads"
   ],
-  "f232f345f2e33b26": [
-   "2026-11-30",
-   "AI agents can cut security corners—and you wouldn’t even notice"
-  ],
   "f4d35cf946affefd": [
    "2026-12-05",
    "Critical JetBrains TeamCity flaw exploited to hijack build agents"
@@ -763,6 +769,10 @@
   "f94b64d7792b8ff7": [
    "2026-12-05",
    "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks"
+  ],
+  "fa1f19aafef35257": [
+   "2026-12-08",
+   "Australia Post discloses data breach affecting 5 million customers"
   ],
   "fb125dfbf57c6a20": [
    "2026-12-03",
