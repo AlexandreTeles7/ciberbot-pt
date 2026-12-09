@@ -1,0 +1,342 @@
+{
+ "data": "2026-12-09",
+ "gerado_em": "2026-12-09T22:11:04.748447+00:00",
+ "itens": [
+  {
+   "id": "35fed1ac088c6566",
+   "titulo": "Alerta de Vulnerabilidade - Microsoft .NET Framework",
+   "resumo": "<div style=\"width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;\"> <table style=\"width: 100%; min-width: 700px; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px; border-radius: 8px; overflow: hidden;\"> <thead> <tr> <th style=\"padding: 0; border: none;\" colspan=\"3\"> <div style=\"display: flex; justify-content: space-between; align-items: center; gap: 16px; background-color: #1f4e79; color: white; padding: 12px 16px;\"><span style=\"font-weight: bold; font-size: 14px;\">CVSS v3.1 - Resumo T&eacute;cnico</span> <span style=\"background-color: #c0392b; color…",
+   "url": "https://dyn.cncs.gov.pt/pt/alerta-detalhe/art/136162/alerta-de-vulnerabilidade-microsoft-net-framework",
+   "fonte": "CNCS — Alertas de Segurança",
+   "idioma": "pt",
+   "categoria": "portugal",
+   "publicado": "2026-12-09T00:00:00+00:00",
+   "pontuacao": 43.8,
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "fb57baf84a2b9098",
+   "titulo": "Alerta de Vulnerabilidade - Microsoft Azure API Management",
+   "resumo": "<div style=\"width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;\"> <table style=\"width: 100%; min-width: 700px; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px; border-radius: 8px; overflow: hidden;\"> <thead> <tr> <th style=\"padding: 0; border: none;\" colspan=\"3\"> <div style=\"display: flex; justify-content: space-between; align-items: center; gap: 16px; background-color: #1f4e79; color: white; padding: 12px 16px;\"><span style=\"font-weight: bold; font-size: 14px;\">CVSS v3.1 - Resumo T&eacute;cnico</span> <span style=\"background-color: #c0392b; color…",
+   "url": "https://dyn.cncs.gov.pt/pt/alerta-detalhe/art/136163/alerta-de-vulnerabilidade-microsoft-azure-api-management",
+   "fonte": "CNCS — Alertas de Segurança",
+   "idioma": "pt",
+   "categoria": "portugal",
+   "publicado": "2026-12-09T00:00:00+00:00",
+   "pontuacao": 43.8,
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "kev:CVE-2026-23871",
+   "titulo": "CVE-2026-23871: Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+   "resumo": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+   "fonte": "CISA — Vulnerabilidades exploradas (KEV)",
+   "idioma": "en",
+   "categoria": "exploradas",
+   "publicado": "2026-12-09T12:00:00+00:00",
+   "pontuacao": 67.2,
+   "cves": [
+    "CVE-2026-23871"
+   ],
+   "etiquetas": [
+    "Explorada ativamente",
+    "Prazo CISA: 23/12/2026"
+   ],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "kev:CVE-2026-52910",
+   "titulo": "CVE-2026-52910: Linux Kernel BPF Reuseport Race Condition Vulnerability",
+   "resumo": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+   "fonte": "CISA — Vulnerabilidades exploradas (KEV)",
+   "idioma": "en",
+   "categoria": "exploradas",
+   "publicado": "2026-12-09T12:00:00+00:00",
+   "pontuacao": 67.2,
+   "cves": [
+    "CVE-2026-52910"
+   ],
+   "etiquetas": [
+    "Explorada ativamente",
+    "Prazo CISA: 12/12/2026"
+   ],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "kev:CVE-2026-142748",
+   "titulo": "CVE-2026-142748: Microsoft .NET Framework Code Injection Vulnerability",
+   "resumo": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+   "fonte": "CISA — Vulnerabilidades exploradas (KEV)",
+   "idioma": "en",
+   "categoria": "exploradas",
+   "publicado": "2026-12-09T12:00:00+00:00",
+   "pontuacao": 67.2,
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "etiquetas": [
+    "Explorada ativamente",
+    "Prazo CISA: 12/12/2026"
+   ],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "kev:CVE-2026-145717",
+   "titulo": "CVE-2026-145717: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "resumo": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+   "fonte": "CISA — Vulnerabilidades exploradas (KEV)",
+   "idioma": "en",
+   "categoria": "exploradas",
+   "publicado": "2026-12-09T12:00:00+00:00",
+   "pontuacao": 67.2,
+   "cves": [
+    "CVE-2026-145717"
+   ],
+   "etiquetas": [
+    "Explorada ativamente",
+    "Prazo CISA: 12/12/2026"
+   ],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "kev:CVE-2026-144435",
+   "titulo": "CVE-2026-144435: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "resumo": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+   "fonte": "CISA — Vulnerabilidades exploradas (KEV)",
+   "idioma": "en",
+   "categoria": "exploradas",
+   "publicado": "2026-12-09T12:00:00+00:00",
+   "pontuacao": 67.2,
+   "cves": [
+    "CVE-2026-144435"
+   ],
+   "etiquetas": [
+    "Explorada ativamente",
+    "Prazo CISA: 23/12/2026"
+   ],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "kev:CVE-2026-131530",
+   "titulo": "CVE-2026-131530: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "resumo": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+   "fonte": "CISA — Vulnerabilidades exploradas (KEV)",
+   "idioma": "en",
+   "categoria": "exploradas",
+   "publicado": "2026-12-09T12:00:00+00:00",
+   "pontuacao": 67.2,
+   "cves": [
+    "CVE-2026-131530"
+   ],
+   "etiquetas": [
+    "Explorada ativamente",
+    "Prazo CISA: 12/12/2026"
+   ],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "5ee327e87004ad6d",
+   "titulo": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+   "resumo": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
+   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+   "fonte": "The Hacker News",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-09T11:26:24+00:00",
+   "pontuacao": 65.0,
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "etiquetas": [
+    "Na lista KEV da CISA"
+   ],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "3e164af8fe903c2e",
+   "titulo": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "resumo": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "fonte": "Krebs on Security",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-09T00:42:14+00:00",
+   "pontuacao": 60.0,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "a6e796da5c715917",
+   "titulo": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+   "resumo": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-09T09:00:37+00:00",
+   "pontuacao": 52.3,
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "etiquetas": [
+    "Na lista KEV da CISA"
+   ],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "7aa9a96574dc5072",
+   "titulo": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+   "resumo": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
+   "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+   "fonte": "The Hacker News",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-09T06:42:54+00:00",
+   "pontuacao": 51.7,
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "etiquetas": [
+    "Na lista KEV da CISA"
+   ],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "0a4172f6928c7fae",
+   "titulo": "Emperador ransomware uses new SystemKiller tool to disable security",
+   "resumo": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-09T11:00:00+00:00",
+   "pontuacao": 46.9,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "1ff0decd1e09e0a4",
+   "titulo": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+   "resumo": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-09T15:52:58+00:00",
+   "pontuacao": 45.2,
+   "cves": [
+    "CVE-2026-145705"
+   ],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "d64251b7715a95c1",
+   "titulo": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+   "resumo": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+   "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+   "fonte": "The Hacker News",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-09T11:07:42+00:00",
+   "pontuacao": 43.9,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "e0f65d4ecac86194",
+   "titulo": "Ivanti warns of max-severity ITSM remote code execution flaw",
+   "resumo": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-09T10:50:25+00:00",
+   "pontuacao": 43.8,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "e620af2244ea58f3",
+   "titulo": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "resumo": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-08T20:55:48+00:00",
+   "pontuacao": 40.0,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "504bcd3bc7125e69",
+   "titulo": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+   "resumo": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
+   "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+   "fonte": "The Hacker News",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-09T06:22:09+00:00",
+   "pontuacao": 36.6,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  }
+ ]
+}
