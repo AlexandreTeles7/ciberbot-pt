@@ -5,6 +5,7 @@
   "008b5e9ce7999a09": "2026-11-24",
   "0131084012e5632c": "2026-10-27",
   "01851563d90e715b": "2026-12-03",
+  "02198efed4fdbfe0": "2026-12-10",
   "029416215ecadb19": "2026-12-04",
   "02b93256c299c551": "2026-12-08",
   "0353b00230211e25": "2026-11-30",
@@ -103,6 +104,7 @@
   "33a9096f1329449b": "2026-10-27",
   "342f053ed7e61040": "2026-11-07",
   "351b5b8a0160f9e5": "2026-11-27",
+  "35aa305423a52578": "2026-12-10",
   "35b39193e3dc6c9e": "2026-12-02",
   "35bed86130fbe803": "2026-10-31",
   "35fed1ac088c6566": "2026-12-09",
@@ -146,6 +148,7 @@
   "49540df35d1fc1f9": "2026-11-05",
   "4a089a98f70264d2": "2026-11-18",
   "4a36dea4db8df076": "2026-10-27",
+  "4ad870ec5bca2604": "2026-12-10",
   "4bcffaacca7953f7": "2026-11-17",
   "4c298dc8c56b18e7": "2026-11-11",
   "4c6e679bd0f6cb9f": "2026-12-03",
@@ -170,6 +173,7 @@
   "531efb27f6159372": "2026-11-03",
   "5519b00d17063a99": "2026-11-16",
   "555772c6624e3ea3": "2026-11-29",
+  "55f0421ade5f07de": "2026-12-10",
   "58a0bf09148ef285": "2026-12-07",
   "58c11ae1ff85094d": "2026-10-21",
   "594d0ea4475e799a": "2026-10-22",
@@ -192,6 +196,7 @@
   "647ce94048879b72": "2026-10-24",
   "6483914e8552b14f": "2026-11-04",
   "64f10897699a8adb": "2026-11-04",
+  "65477464eb8da823": "2026-12-10",
   "65516a06ab6385eb": "2026-11-02",
   "671ffa83eaa022ec": "2026-11-13",
   "67950d6e7b41a482": "2026-11-23",
@@ -199,6 +204,7 @@
   "6ae82e51041b3fbb": "2026-11-15",
   "6b3ec8a8c1c3d948": "2026-11-13",
   "6b60799be66ee77f": "2026-11-09",
+  "6ca509ae80c580a9": "2026-12-10",
   "6d02825c3e96feb7": "2026-12-08",
   "6dc0db6d78c9894d": "2026-11-20",
   "6e34794bc0b4e365": "2026-11-07",
@@ -257,6 +263,7 @@
   "87a3752a5368cf13": "2026-11-24",
   "893508bab2b3a700": "2026-11-09",
   "89ce79781f943927": "2026-11-15",
+  "8a962c7e1cdbfb43": "2026-12-10",
   "8b118518e6871598": "2026-11-13",
   "8b6e4a5d7233b306": "2026-11-20",
   "8b9591a4fdaf1dc4": "2026-12-07",
@@ -377,6 +384,7 @@
   "ce86d2165d2f82bf": "2026-11-06",
   "cee221b001326df3": "2026-11-20",
   "ceebcf60085d1c68": "2026-11-22",
+  "cf4f784579c9e325": "2026-12-10",
   "cf695e392515d9e9": "2026-10-22",
   "cf7bf66c31737ed8": "2026-11-01",
   "cf84035141f50530": "2026-11-27",
@@ -455,12 +463,14 @@
   "fa33c3084eb89ae1": "2026-11-14",
   "fa3e0f60c75f7839": "2026-11-23",
   "fa6478a9df14d955": "2026-10-29",
+  "fa8b763755d66281": "2026-12-10",
   "faa444e2cead4761": "2026-11-28",
   "fb0c164b0656aa65": "2026-10-26",
   "fb125dfbf57c6a20": "2026-12-03",
   "fb57baf84a2b9098": "2026-12-09",
   "fe01a99f0fcd80fe": "2026-11-19",
   "fe9941e75ee77835": "2026-11-16",
+  "fef824bd413a9c57": "2026-12-10",
   "ff4fa7f7f457c5af": "2026-11-04",
   "ff9c149833f56962": "2026-11-14",
   "kev:CVE-2023-25914": "2026-11-26",
@@ -469,8 +479,10 @@
   "kev:CVE-2024-27834": "2026-11-05",
   "kev:CVE-2025-41450": "2026-11-26",
   "kev:CVE-2025-42884": "2026-11-21",
+  "kev:CVE-2026-0342": "2026-12-10",
   "kev:CVE-2026-102895": "2026-11-09",
   "kev:CVE-2026-103406": "2026-11-25",
+  "kev:CVE-2026-105519": "2026-12-10",
   "kev:CVE-2026-106931": "2026-10-21",
   "kev:CVE-2026-109618": "2026-10-27",
   "kev:CVE-2026-109619": "2026-10-27",
@@ -509,11 +521,13 @@
   "kev:CVE-2026-133968": "2026-11-24",
   "kev:CVE-2026-134624": "2026-11-24",
   "kev:CVE-2026-136716": "2026-11-28",
+  "kev:CVE-2026-136858": "2026-12-10",
   "kev:CVE-2026-139934": "2026-12-05",
   "kev:CVE-2026-142748": "2026-12-09",
   "kev:CVE-2026-144435": "2026-12-09",
   "kev:CVE-2026-145693": "2026-12-07",
   "kev:CVE-2026-145717": "2026-12-09",
+  "kev:CVE-2026-147577": "2026-12-10",
   "kev:CVE-2026-19868": "2026-11-07",
   "kev:CVE-2026-20320": "2026-11-11",
   "kev:CVE-2026-23871": "2026-12-09",
@@ -544,6 +558,10 @@
    "2026-12-03",
    "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems"
   ],
+  "02198efed4fdbfe0": [
+   "2026-12-10",
+   "Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
+  ],
   "029416215ecadb19": [
    "2026-12-04",
    "Hackers now exploiting critical Veeam flaws patched in August"
@@ -560,17 +578,9 @@
    "2026-12-09",
    "Emperador ransomware uses new SystemKiller tool to disable security"
   ],
-  "0b2f507608545469": [
-   "2026-12-02",
-   "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners"
-  ],
   "0b3ed5f2c5b4d8dc": [
    "2026-12-04",
    "Patches Take Weeks, Here's What to Do Until Then"
-  ],
-  "0ce8ff4f0cc333f3": [
-   "2026-12-02",
-   "CISA orders federal agencies to patch HFS servers by Thursday"
   ],
   "12dd0f05fa1d5d9d": [
    "2026-12-06",
@@ -596,10 +606,6 @@
    "2026-12-09",
    "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE"
   ],
-  "224429cbb8286a14": [
-   "2026-12-02",
-   "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws"
-  ],
   "2cfd968f022708f2": [
    "2026-12-05",
    "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin"
@@ -612,9 +618,9 @@
    "2026-12-06",
    "Monash IVF data breach exposes fertility, patient data"
   ],
-  "35b39193e3dc6c9e": [
-   "2026-12-02",
-   "Docker Sandboxes bug could leak AI API keys via malicious updates"
+  "35aa305423a52578": [
+   "2026-12-10",
+   "Cisco warns of new Secure Email Gateway zero-day exploited in attacks"
   ],
   "35fed1ac088c6566": [
    "2026-12-09",
@@ -623,10 +629,6 @@
   "3c45ecd1ff2c9542": [
    "2026-12-05",
    "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns"
-  ],
-  "3c4f943793a10d26": [
-   "2026-12-02",
-   "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures"
   ],
   "3d7350ca9f722351": [
    "2026-12-08",
@@ -652,6 +654,10 @@
    "2026-12-08",
    "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack"
   ],
+  "4ad870ec5bca2604": [
+   "2026-12-10",
+   "Exposed ransomware server reveals 238 compromised FortiGate firewalls"
+  ],
   "4c6e679bd0f6cb9f": [
    "2026-12-03",
    "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication"
@@ -664,6 +670,10 @@
    "2026-12-07",
    "LG Energy Solution cyberattack disrupts global production"
   ],
+  "55f0421ade5f07de": [
+   "2026-12-10",
+   "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls"
+  ],
   "58a0bf09148ef285": [
    "2026-12-07",
    "Microsoft warns of Exchange Server zero-day exploited in attacks"
@@ -671,10 +681,6 @@
   "5a839c32a8d0d71c": [
    "2026-12-05",
    "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months"
-  ],
-  "5b0a8462d3450b0d": [
-   "2026-12-02",
-   "Japan's largest power company JERA hacked, operations unaffected"
   ],
   "5ee327e87004ad6d": [
    "2026-12-09",
@@ -684,6 +690,14 @@
    "2026-12-08",
    "New macOS malware hides remote access behind virtual display"
   ],
+  "65477464eb8da823": [
+   "2026-12-10",
+   "Fortinet warns of critical FortiManager flaw exploited in attacks"
+  ],
+  "6ca509ae80c580a9": [
+   "2026-12-10",
+   "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups"
+  ],
   "6d02825c3e96feb7": [
    "2026-12-08",
    "Nestlé investigates cyberattack claimed by two hacking groups"
@@ -691,10 +705,6 @@
   "7319bbb3fb2a5f4a": [
    "2026-12-07",
    "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More"
-  ],
-  "7343e67e25338b41": [
-   "2026-12-02",
-   "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot"
   ],
   "7602857aa87900fb": [
    "2026-12-04",
@@ -716,6 +726,10 @@
    "2026-12-08",
    "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories"
   ],
+  "8a962c7e1cdbfb43": [
+   "2026-12-10",
+   "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation"
+  ],
   "8b9591a4fdaf1dc4": [
    "2026-12-07",
    "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available"
@@ -723,10 +737,6 @@
   "94fcbe2d6210c750": [
    "2026-12-07",
    "HashiCorp GitHub breach exposes keys used to publish software"
-  ],
-  "999cde8931123242": [
-   "2026-12-02",
-   "German drugstore dm discloses Bazaarvoice customer data breach"
   ],
   "9a8f1ecdffc2c358": [
    "2026-12-07",
@@ -739,10 +749,6 @@
   "a1159e1360bb206e": [
    "2026-12-03",
    "Lawmakers Probe Data Security at ID Verification Firms"
-  ],
-  "a603c4b69b241f9b": [
-   "2026-12-02",
-   "Fake 2FA and AI apps on Microsoft Store hide backdoors"
   ],
   "a6e796da5c715917": [
    "2026-12-09",
@@ -776,13 +782,13 @@
    "2026-12-05",
    "GL.iNet admits using reverse shells on routers during breach response"
   ],
-  "c70cd6e7c3a6b696": [
-   "2026-12-02",
-   "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution"
-  ],
   "c810bc633db1a039": [
    "2026-12-04",
    "Hackers exploit new Acronis Backup vulnerability in the wild"
+  ],
+  "cf4f784579c9e325": [
+   "2026-12-10",
+   "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access"
   ],
   "d0a628ba53f87283": [
    "2026-12-03",
@@ -836,6 +842,10 @@
    "2026-12-08",
    "Australia Post discloses data breach affecting 5 million customers"
   ],
+  "fa8b763755d66281": [
+   "2026-12-10",
+   "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts"
+  ],
   "fb125dfbf57c6a20": [
    "2026-12-03",
    "AI pentest tool used to breach ISP’s Linux servers, steal customer data"
@@ -844,13 +854,25 @@
    "2026-12-09",
    "Alerta de Vulnerabilidade - Microsoft Azure API Management"
   ],
-  "kev:CVE-2026-125160": [
-   "2026-12-02",
-   "CVE-2026-125160: TYPO3 CMS Information Disclosure Vulnerability"
+  "fef824bd413a9c57": [
+   "2026-12-10",
+   "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability"
+  ],
+  "kev:CVE-2026-0342": [
+   "2026-12-10",
+   "CVE-2026-0342: Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability"
+  ],
+  "kev:CVE-2026-105519": [
+   "2026-12-10",
+   "CVE-2026-105519: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
   ],
   "kev:CVE-2026-131530": [
    "2026-12-09",
    "CVE-2026-131530: Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability"
+  ],
+  "kev:CVE-2026-136858": [
+   "2026-12-10",
+   "CVE-2026-136858: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability"
   ],
   "kev:CVE-2026-139934": [
    "2026-12-05",
@@ -872,6 +894,10 @@
    "2026-12-09",
    "CVE-2026-145717: F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability"
   ],
+  "kev:CVE-2026-147577": [
+   "2026-12-10",
+   "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability"
+  ],
   "kev:CVE-2026-23871": [
    "2026-12-09",
    "CVE-2026-23871: Meta Platforms WhatsApp Improper Input Validation Vulnerability"
@@ -879,10 +905,6 @@
   "kev:CVE-2026-52910": [
    "2026-12-09",
    "CVE-2026-52910: Linux Kernel BPF Reuseport Race Condition Vulnerability"
-  ],
-  "kev:CVE-2026-61500": [
-   "2026-12-02",
-   "CVE-2026-61500: Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability"
   ],
   "kev:CVE-2026-80325": [
    "2026-12-05",
