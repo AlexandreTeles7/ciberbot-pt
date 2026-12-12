@@ -1,0 +1,303 @@
+{
+ "data": "2026-12-12",
+ "gerado_em": "2026-12-12T00:16:26.446096+00:00",
+ "itens": [
+  {
+   "id": "69e6e69dbb6ac3e2",
+   "titulo": "Alerta de Vulnerabilidade - Microsoft Windows BitLocker",
+   "resumo": "<div style=\"width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;\"> <table style=\"width: 100%; min-width: 700px; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px; border-radius: 8px; overflow: hidden;\"> <thead> <tr> <th style=\"padding: 0; border: none;\" colspan=\"3\"> <div style=\"display: flex; justify-content: space-between; align-items: center; gap: 16px; background-color: #1f4e79; color: white; padding: 12px 16px;\"><span style=\"font-weight: bold; font-size: 14px;\">CVSS v3.1 - Resumo T&eacute;cnico</span> <span style=\"background-color: #e67e22; color…",
+   "url": "https://dyn.cncs.gov.pt/pt/alerta-detalhe/art/136169/alerta-de-vulnerabilidade-microsoft-windows-bitlocker",
+   "fonte": "CNCS — Alertas de Segurança",
+   "idioma": "pt",
+   "categoria": "portugal",
+   "publicado": "2026-12-11T00:00:00+00:00",
+   "pontuacao": 43.3,
+   "cves": [
+    "CVE-2026-124157"
+   ],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "9f50905cc90c1341",
+   "titulo": "Alerta de Vulnerabilidade - GNU C Library (glibc)",
+   "resumo": "<div style=\"width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;\"> <table style=\"width: 100%; min-width: 700px; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px; border-radius: 8px; overflow: hidden;\"> <thead> <tr> <th style=\"padding: 0; border: none;\" colspan=\"3\"> <div style=\"display: flex; justify-content: space-between; align-items: center; gap: 16px; background-color: #1f4e79; color: white; padding: 12px 16px;\"><span style=\"font-weight: bold; font-size: 14px;\">CVSS v3.1 - Resumo T&eacute;cnico</span> <span style=\"background-color: #e67e22; color…",
+   "url": "https://dyn.cncs.gov.pt/pt/alerta-detalhe/art/136170/alerta-de-vulnerabilidade-gnu-c-library-glibc",
+   "fonte": "CNCS — Alertas de Segurança",
+   "idioma": "pt",
+   "categoria": "portugal",
+   "publicado": "2026-12-11T00:00:00+00:00",
+   "pontuacao": 43.3,
+   "cves": [
+    "CVE-2026-136270"
+   ],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "234a3740ac1b43af",
+   "titulo": "Alerta de Vulnerabilidade - Ping Identity PingIDM",
+   "resumo": "<div style=\"width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;\"> <table style=\"width: 100%; min-width: 700px; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px; border-radius: 8px; overflow: hidden;\"> <thead> <tr> <th style=\"padding: 0; border: none;\" colspan=\"3\"> <div style=\"display: flex; justify-content: space-between; align-items: center; gap: 16px; background-color: #1f4e79; color: white; padding: 12px 16px;\"><span style=\"font-weight: bold; font-size: 14px;\">CVSS v4.0 - Resumo T&eacute;cnico</span> <span style=\"background-color: #ff4d4d; color…",
+   "url": "https://dyn.cncs.gov.pt/pt/alerta-detalhe/art/136168/alerta-de-vulnerabilidade-ping-identity-pingidm",
+   "fonte": "CNCS — Alertas de Segurança",
+   "idioma": "pt",
+   "categoria": "portugal",
+   "publicado": "2026-12-11T00:00:00+00:00",
+   "pontuacao": 43.3,
+   "cves": [
+    "CVE-2026-80325"
+   ],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "6846726129d9734b",
+   "titulo": "Alerta de Vulnerabilidade - Apache HTTP Server",
+   "resumo": "<div style=\"width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;\"> <table style=\"width: 100%; min-width: 700px; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px; border-radius: 8px; overflow: hidden;\"> <thead> <tr> <th style=\"padding: 0; border: none;\" colspan=\"3\"> <div style=\"display: flex; justify-content: space-between; align-items: center; gap: 16px; background-color: #1f4e79; color: white; padding: 12px 16px;\"><span style=\"font-weight: bold; font-size: 14px;\">CVSS v3.1 - Resumo T&eacute;cnico</span> <span style=\"background-color: #ff4d4d; color…",
+   "url": "https://dyn.cncs.gov.pt/pt/alerta-detalhe/art/136167/alerta-de-vulnerabilidade-apache-http-server",
+   "fonte": "CNCS — Alertas de Segurança",
+   "idioma": "pt",
+   "categoria": "portugal",
+   "publicado": "2026-12-11T00:00:00+00:00",
+   "pontuacao": 43.3,
+   "cves": [
+    "CVE-2026-137827"
+   ],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "7cc065f3e52380e5",
+   "titulo": "Alerta de Vulnerabilidade - Palo Alto Networks PAN-OS",
+   "resumo": "<div style=\"width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;\"> <table style=\"width: 100%; min-width: 700px; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px; border-radius: 8px; overflow: hidden;\"> <thead> <tr> <th style=\"padding: 0; border: none;\" colspan=\"3\"> <div style=\"display: flex; justify-content: space-between; align-items: center; gap: 16px; background-color: #1f4e79; color: white; padding: 12px 16px;\"><span style=\"font-weight: bold; font-size: 14px;\">CVSS v4.0 - Resumo T&eacute;cnico</span> <span style=\"background-color: #e67e22; color…",
+   "url": "https://dyn.cncs.gov.pt/pt/alerta-detalhe/art/136166/alerta-de-vulnerabilidade-palo-alto-networks-pan-os",
+   "fonte": "CNCS — Alertas de Segurança",
+   "idioma": "pt",
+   "categoria": "portugal",
+   "publicado": "2026-12-11T00:00:00+00:00",
+   "pontuacao": 43.3,
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "d230bd519e5b9403",
+   "titulo": "Alerta de Vulnerabilidade - Cisco Secure Email Gateway",
+   "resumo": "<div style=\"width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;\"> <table style=\"width: 100%; min-width: 700px; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px; border-radius: 8px; overflow: hidden;\"> <thead> <tr> <th style=\"padding: 0; border: none;\" colspan=\"3\"> <div style=\"display: flex; justify-content: space-between; align-items: center; gap: 16px; background-color: #1f4e79; color: white; padding: 12px 16px;\"><span style=\"font-weight: bold; font-size: 14px;\">CVSS v3.1 - Resumo T&eacute;cnico</span> <span style=\"background-color: #f1c40f; color…",
+   "url": "https://dyn.cncs.gov.pt/pt/alerta-detalhe/art/136165/alerta-de-vulnerabilidade-cisco-secure-email-gateway",
+   "fonte": "CNCS — Alertas de Segurança",
+   "idioma": "pt",
+   "categoria": "portugal",
+   "publicado": "2026-12-11T00:00:00+00:00",
+   "pontuacao": 43.3,
+   "cves": [
+    "CVE-2026-131530"
+   ],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "kev:CVE-2026-140097",
+   "titulo": "CVE-2026-140097: Vite Improper Encoding or Escaping of Output Vulnerability",
+   "resumo": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+   "fonte": "CISA — Vulnerabilidades exploradas (KEV)",
+   "idioma": "en",
+   "categoria": "exploradas",
+   "publicado": "2026-12-11T12:00:00+00:00",
+   "pontuacao": 66.6,
+   "cves": [
+    "CVE-2026-140097"
+   ],
+   "etiquetas": [
+    "Explorada ativamente",
+    "Prazo CISA: 14/12/2026"
+   ],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "911ce88e000fddcf",
+   "titulo": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+   "resumo": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
+   "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+   "fonte": "The Hacker News",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-11T05:03:54+00:00",
+   "pontuacao": 102.7,
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "etiquetas": [
+    "Na lista KEV da CISA"
+   ],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "cad803141b1ce59f",
+   "titulo": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "resumo": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
+   "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+   "fonte": "The Hacker News",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-11T09:19:37+00:00",
+   "pontuacao": 80.8,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "b4f2e6151ff83543",
+   "titulo": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+   "resumo": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-11T09:34:17+00:00",
+   "pontuacao": 55.9,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "69291fa01ea4aa36",
+   "titulo": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "resumo": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "fonte": "The Hacker News",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-11T16:41:37+00:00",
+   "pontuacao": 53.9,
+   "cves": [
+    "CVE-2026-140097"
+   ],
+   "etiquetas": [
+    "Na lista KEV da CISA"
+   ],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "c49edece8152a263",
+   "titulo": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "resumo": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-11T17:09:20+00:00",
+   "pontuacao": 48.0,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "e8a2b82b9aacf83b",
+   "titulo": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "resumo": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-11T20:16:48+00:00",
+   "pontuacao": 43.9,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "e8e7bc9871d44a1e",
+   "titulo": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+   "resumo": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
+   "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+   "fonte": "The Hacker News",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-11T12:00:03+00:00",
+   "pontuacao": 43.6,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "ace894aa04055617",
+   "titulo": "Unpatched critical orjson Python library flaws allow code execution",
+   "resumo": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-11T17:48:35+00:00",
+   "pontuacao": 39.2,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "46a31f32bc4a8d7c",
+   "titulo": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+   "resumo": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-11T15:01:11+00:00",
+   "pontuacao": 38.4,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "266cb486b6d479ff",
+   "titulo": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+   "resumo": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
+   "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+   "fonte": "The Hacker News",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-11T07:06:30+00:00",
+   "pontuacao": 36.2,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  }
+ ]
+}
