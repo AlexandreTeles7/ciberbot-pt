@@ -31,12 +31,14 @@
   "0d1dd88c3dfef7df": "2026-10-24",
   "0ef1ad50a6b00f8d": "2026-11-07",
   "0efd66dabd596d1b": "2026-11-18",
+  "0f2ea6da674b9b48": "2026-12-12",
   "0fc545917cf25e50": "2026-11-06",
   "10b635c0c5610166": "2026-10-26",
   "10ea65771ed6ab64": "2026-10-23",
   "113fa37db14f13b5": "2026-11-16",
   "118737cff62bf256": "2026-11-21",
   "11e2d419eed360ba": "2026-10-30",
+  "1208f0d6057936c2": "2026-12-12",
   "1262c685909e8526": "2026-11-18",
   "12dd0f05fa1d5d9d": "2026-12-06",
   "135a7fdf7c86f586": "2026-11-30",
@@ -45,6 +47,7 @@
   "15d0f1b5fd95c202": "2026-12-06",
   "16375a64e6446de6": "2026-11-27",
   "172a316af183831e": "2026-12-03",
+  "17643fe20700dd0f": "2026-12-12",
   "1779f457631c9925": "2026-11-02",
   "17badb5b86f5b831": "2026-10-22",
   "1834fdfc135f7fc3": "2026-12-07",
@@ -74,6 +77,7 @@
   "247e49d809980bd7": "2026-10-29",
   "25da1999d2877f85": "2026-11-19",
   "25e1980b6cd9663c": "2026-10-26",
+  "2612f68ada095a8a": "2026-12-12",
   "266cb486b6d479ff": "2026-12-12",
   "26b5cde7ab423073": "2026-10-26",
   "27f7a293a72555ec": "2026-11-10",
@@ -119,6 +123,7 @@
   "3b11f73a0131f915": "2026-10-28",
   "3b7b06199f66a875": "2026-11-05",
   "3be6679a06880577": "2026-11-12",
+  "3c0ee159456d2910": "2026-12-12",
   "3c45ecd1ff2c9542": "2026-12-05",
   "3c4f943793a10d26": "2026-12-02",
   "3cff7520904e9c06": "2026-10-29",
@@ -161,6 +166,7 @@
   "4e197ce9171682ba": "2026-11-02",
   "4e2637192f058b54": "2026-11-14",
   "4e3da46766d5496a": "2026-11-13",
+  "4e9cb227117e9547": "2026-12-12",
   "4eca8ae0baa679c8": "2026-11-27",
   "4fe0b9695dfe5a22": "2026-11-18",
   "4ff14f41af02dbe5": "2026-11-05",
@@ -181,6 +187,7 @@
   "58c11ae1ff85094d": "2026-10-21",
   "594d0ea4475e799a": "2026-10-22",
   "5a4d1c63e61dd391": "2026-11-09",
+  "5a671c7317ceb6d2": "2026-12-12",
   "5a839c32a8d0d71c": "2026-12-05",
   "5b0a8462d3450b0d": "2026-12-02",
   "5b83a33e8a1a6f8f": "2026-10-26",
@@ -211,6 +218,7 @@
   "6b3ec8a8c1c3d948": "2026-11-13",
   "6b60799be66ee77f": "2026-11-09",
   "6ca509ae80c580a9": "2026-12-10",
+  "6cc150bef7e97676": "2026-12-12",
   "6d02825c3e96feb7": "2026-12-08",
   "6dc0db6d78c9894d": "2026-11-20",
   "6e34794bc0b4e365": "2026-11-07",
@@ -220,6 +228,7 @@
   "71938c4cf24632a1": "2026-11-20",
   "71fc018d64212e1a": "2026-11-10",
   "721f00e4f68d41c4": "2026-11-11",
+  "727e6352e46388de": "2026-12-12",
   "729081d59794c645": "2026-11-12",
   "72c909b1603842c4": "2026-11-12",
   "72f0ec645c06997c": "2026-10-29",
@@ -300,7 +309,9 @@
   "9a8f1ecdffc2c358": "2026-12-07",
   "9a9c7ae127735754": "2026-11-01",
   "9b4ff999f1be9798": "2026-12-03",
+  "9b89a3803f9e3fc9": "2026-12-12",
   "9bb9f09dc3ac9075": "2026-11-01",
+  "9bf930aab7e36969": "2026-12-12",
   "9c35ae2ba72e0066": "2026-11-14",
   "9c457dbe4b186890": "2026-11-14",
   "9c7dbd668911c763": "2026-10-27",
@@ -489,6 +500,7 @@
   "fef824bd413a9c57": "2026-12-10",
   "ff4fa7f7f457c5af": "2026-11-04",
   "ff9c149833f56962": "2026-11-14",
+  "ffe7d6d32494636e": "2026-12-12",
   "kev:CVE-2023-25914": "2026-11-26",
   "kev:CVE-2023-25915": "2026-11-26",
   "kev:CVE-2024-10441": "2026-11-19",
@@ -587,6 +599,14 @@
    "2026-12-09",
    "Emperador ransomware uses new SystemKiller tool to disable security"
   ],
+  "0f2ea6da674b9b48": [
+   "2026-12-12",
+   "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline"
+  ],
+  "1208f0d6057936c2": [
+   "2026-12-12",
+   "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory"
+  ],
   "12dd0f05fa1d5d9d": [
    "2026-12-06",
    "Anthropic, OpenAI confirm flaws in cryptography securing the internet"
@@ -594,6 +614,10 @@
   "15d0f1b5fd95c202": [
    "2026-12-06",
    "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure"
+  ],
+  "17643fe20700dd0f": [
+   "2026-12-12",
+   "Alerta de Vulnerabilidade - Fortinet FortiManager e FortiAnalyzer"
   ],
   "1834fdfc135f7fc3": [
    "2026-12-07",
@@ -606,6 +630,10 @@
   "234a3740ac1b43af": [
    "2026-12-12",
    "Alerta de Vulnerabilidade - Ping Identity PingIDM"
+  ],
+  "2612f68ada095a8a": [
+   "2026-12-12",
+   "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps"
   ],
   "266cb486b6d479ff": [
    "2026-12-12",
@@ -626,6 +654,10 @@
   "35fed1ac088c6566": [
    "2026-12-09",
    "Alerta de Vulnerabilidade - Microsoft .NET Framework"
+  ],
+  "3c0ee159456d2910": [
+   "2026-12-12",
+   "Logitech Harmony cloud outage leaves TV remotes unusable for days"
   ],
   "3c45ecd1ff2c9542": [
    "2026-12-05",
@@ -655,6 +687,10 @@
    "2026-12-10",
    "Exposed ransomware server reveals 238 compromised FortiGate firewalls"
   ],
+  "4e9cb227117e9547": [
+   "2026-12-12",
+   "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access"
+  ],
   "504bcd3bc7125e69": [
    "2026-12-09",
    "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login"
@@ -670,6 +706,10 @@
   "58a0bf09148ef285": [
    "2026-12-07",
    "Microsoft warns of Exchange Server zero-day exploited in attacks"
+  ],
+  "5a671c7317ceb6d2": [
+   "2026-12-12",
+   "FL Studio tells users 'please update' to fix code execution flaw"
   ],
   "5a839c32a8d0d71c": [
    "2026-12-05",
@@ -703,9 +743,17 @@
    "2026-12-10",
    "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups"
   ],
+  "6cc150bef7e97676": [
+   "2026-12-12",
+   "EVE Online data breach exposes players' real-world identities"
+  ],
   "6d02825c3e96feb7": [
    "2026-12-08",
    "Nestlé investigates cyberattack claimed by two hacking groups"
+  ],
+  "727e6352e46388de": [
+   "2026-12-12",
+   "Alerta de Vulnerabilidade - Citrix NetScaler ADC, NetScaler Gateway e NetScaler SVM"
   ],
   "7319bbb3fb2a5f4a": [
    "2026-12-07",
@@ -746,6 +794,14 @@
   "9a8f1ecdffc2c358": [
    "2026-12-07",
    "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned"
+  ],
+  "9b89a3803f9e3fc9": [
+   "2026-12-12",
+   "AI-powered cyberattacks can be disrupted by Tetris, Breakout"
+  ],
+  "9bf930aab7e36969": [
+   "2026-12-12",
+   "Mobile Apps Are on the Front Line of Financial Cybercrime"
   ],
   "9f50905cc90c1341": [
    "2026-12-12",
@@ -858,6 +914,10 @@
   "fef824bd413a9c57": [
    "2026-12-10",
    "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability"
+  ],
+  "ffe7d6d32494636e": [
+   "2026-12-12",
+   "Czech government shuts down IT systems to contain cyberattack"
   ],
   "kev:CVE-2026-0342": [
    "2026-12-10",
