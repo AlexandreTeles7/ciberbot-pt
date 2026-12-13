@@ -35,6 +35,7 @@
   "0fc545917cf25e50": "2026-11-06",
   "10b635c0c5610166": "2026-10-26",
   "10ea65771ed6ab64": "2026-10-23",
+  "111a323a8119a5ff": "2026-12-13",
   "113fa37db14f13b5": "2026-11-16",
   "118737cff62bf256": "2026-11-21",
   "11e2d419eed360ba": "2026-10-30",
@@ -115,6 +116,7 @@
   "35bed86130fbe803": "2026-10-31",
   "35fed1ac088c6566": "2026-12-09",
   "360f703803c359f9": "2026-10-21",
+  "384bec8a25e5474c": "2026-12-13",
   "389c290448f68056": "2026-11-17",
   "38cf60cc6d5ce256": "2026-11-20",
   "392ab4caa5b24152": "2026-11-09",
@@ -579,10 +581,6 @@
   "kev:CVE-2026-97229": "2026-10-30"
  },
  "titulos": {
-  "008485b600979c23": [
-   "2026-12-05",
-   "The State of Cybersecurity in the Age of AI"
-  ],
   "02198efed4fdbfe0": [
    "2026-12-10",
    "Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
@@ -591,10 +589,6 @@
    "2026-12-08",
    "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days"
   ],
-  "0367f5f8c4511990": [
-   "2026-12-05",
-   "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation"
-  ],
   "0a4172f6928c7fae": [
    "2026-12-09",
    "Emperador ransomware uses new SystemKiller tool to disable security"
@@ -602,6 +596,10 @@
   "0f2ea6da674b9b48": [
    "2026-12-12",
    "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline"
+  ],
+  "111a323a8119a5ff": [
+   "2026-12-13",
+   "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200"
   ],
   "1208f0d6057936c2": [
    "2026-12-12",
@@ -639,10 +637,6 @@
    "2026-12-12",
    "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass"
   ],
-  "2cfd968f022708f2": [
-   "2026-12-05",
-   "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin"
-  ],
   "3027ce02534cbfda": [
    "2026-12-06",
    "Monash IVF data breach exposes fertility, patient data"
@@ -655,13 +649,13 @@
    "2026-12-09",
    "Alerta de Vulnerabilidade - Microsoft .NET Framework"
   ],
+  "384bec8a25e5474c": [
+   "2026-12-13",
+   "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2"
+  ],
   "3c0ee159456d2910": [
    "2026-12-12",
    "Logitech Harmony cloud outage leaves TV remotes unusable for days"
-  ],
-  "3c45ecd1ff2c9542": [
-   "2026-12-05",
-   "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns"
   ],
   "3d7350ca9f722351": [
    "2026-12-08",
@@ -710,10 +704,6 @@
   "5a671c7317ceb6d2": [
    "2026-12-12",
    "FL Studio tells users 'please update' to fix code execution flaw"
-  ],
-  "5a839c32a8d0d71c": [
-   "2026-12-05",
-   "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months"
   ],
   "5ee327e87004ad6d": [
    "2026-12-09",
@@ -835,10 +825,6 @@
    "2026-12-07",
    "NRG Energy discloses data breach exposing customer information"
   ],
-  "be2b676019e3b0b5": [
-   "2026-12-05",
-   "GL.iNet admits using reverse shells on routers during breach response"
-  ],
   "c49edece8152a263": [
    "2026-12-12",
    "Police seize Chaos ransomware sites, confirm link to BlackSuit"
@@ -867,10 +853,6 @@
    "2026-12-08",
    "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts"
   ],
-  "dd3616e5841d9904": [
-   "2026-12-05",
-   "CTM360: Fake Google Play and App Store pages push casino scams"
-  ],
   "e0f65d4ecac86194": [
    "2026-12-09",
    "Ivanti warns of max-severity ITSM remote code execution flaw"
@@ -886,18 +868,6 @@
   "e8e7bc9871d44a1e": [
    "2026-12-12",
    "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories"
-  ],
-  "ef9eb7f68252fa9d": [
-   "2026-12-05",
-   "G.SKILL website hacked to distribute malware in software downloads"
-  ],
-  "f4d35cf946affefd": [
-   "2026-12-05",
-   "Critical JetBrains TeamCity flaw exploited to hijack build agents"
-  ],
-  "f94b64d7792b8ff7": [
-   "2026-12-05",
-   "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks"
   ],
   "fa1f19aafef35257": [
    "2026-12-08",
@@ -935,10 +905,6 @@
    "2026-12-10",
    "CVE-2026-136858: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability"
   ],
-  "kev:CVE-2026-139934": [
-   "2026-12-05",
-   "CVE-2026-139934: Microsoft Azure API Management Incorrect Authorization Vulnerability"
-  ],
   "kev:CVE-2026-140097": [
    "2026-12-12",
    "CVE-2026-140097: Vite Improper Encoding or Escaping of Output Vulnerability"
@@ -970,14 +936,6 @@
   "kev:CVE-2026-52910": [
    "2026-12-09",
    "CVE-2026-52910: Linux Kernel BPF Reuseport Race Condition Vulnerability"
-  ],
-  "kev:CVE-2026-80325": [
-   "2026-12-05",
-   "CVE-2026-80325: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability"
-  ],
-  "kev:CVE-2026-80326": [
-   "2026-12-05",
-   "CVE-2026-80326: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability"
   ]
  }
 }
