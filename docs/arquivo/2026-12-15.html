@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CiberBot PT — Resumo diário de cibersegurança — 15 de dezembro de 2026</title>
+<meta name="description" content="Resumo diário de cibersegurança em português de Portugal: ataques, vulnerabilidades e alertas.">
+<style>
+:root{--fundo:#f6f7f9;--cartao:#fff;--texto:#16191d;--suave:#5b6472;--linha:#e3e6ea;--link:#0b5fd6;--chip:#eef1f5;
+--s-portugal:#1f8a4c;--s-exploradas:#d6322f;--s-criticas:#e07a12;--s-noticias:#3a6fd8;--s-outra:#6b7280}
+@media (prefers-color-scheme:dark){:root{--fundo:#0f1216;--cartao:#171b21;--texto:#e8eaed;--suave:#9aa3af;
+--linha:#262c34;--link:#7db4ff;--chip:#222831;--s-portugal:#4cc17f;--s-exploradas:#ff6b66;--s-criticas:#ffa04a;
+--s-noticias:#7aa2ff;--s-outra:#9aa3af}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--link)}
+.caixa{max-width:760px;margin:0 auto;padding:0 16px}
+.topo{padding:28px 0 4px}
+.marca{margin:0;color:var(--suave);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+h1{margin:.25em 0 .15em;font-size:1.7rem;line-height:1.2}
+.data{margin:0;color:var(--suave)}
+h2{font-size:1.1rem;margin:2em 0 .7em}
+.cartao{background:var(--cartao);border:1px solid var(--linha);border-left:4px solid var(--cor);
+border-radius:10px;padding:13px 16px;margin:0 0 12px}
+.s-portugal{--cor:var(--s-portugal)}.s-exploradas{--cor:var(--s-exploradas)}
+.s-criticas{--cor:var(--s-criticas)}.s-noticias{--cor:var(--s-noticias)}.s-outra{--cor:var(--s-outra)}
+.cartao h3{margin:0 0 .3em;font-size:1.02rem;line-height:1.35}
+.cartao h3 a{color:inherit;text-decoration:none}.cartao h3 a:hover{text-decoration:underline}
+.cartao p{margin:.3em 0}
+.meta{color:var(--suave);font-size:.85rem}
+.chip{display:inline-block;background:var(--chip);border-radius:999px;padding:1px 9px;margin:3px 4px 0 0;font-size:.78rem}
+.nota{background:var(--chip);border-radius:10px;padding:10px 14px;font-size:.9rem;color:var(--suave)}
+.arquivo ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px}
+.rodape{color:var(--suave);font-size:.82rem;padding:28px 16px 44px}
+</style>
+</head>
+<body>
+<header class="topo caixa">
+<p class="marca">CiberBot PT</p>
+<h1>CiberBot PT — Resumo diário de cibersegurança</h1>
+<p class="data">15 de dezembro de 2026 · 13 destaques</p>
+</header>
+<main class="caixa">
+<section><h2>🇵🇹 Em Portugal</h2>
+<article class="cartao s-portugal"><h3><a href="https://dyn.cncs.gov.pt/pt/alerta-detalhe/art/136176/alerta-de-vulnerabilidade-teamviewer" rel="noopener noreferrer">Alerta de Vulnerabilidade - TeamViewer</a></h3><p>&lt;div style="width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;"&gt; &lt;table style="width: 100%; min-width: 700px; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px; border-radius: 8px; overflow: hidden;"&gt; &lt;thead&gt; &lt;tr&gt; &lt;th style="padding: 0; border: none;" colspan="3"&gt; &lt;div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; background-color: #1f4e79; color: white; padding…</p><p class="meta">CNCS — Alertas de Segurança · 14/12</p></article>
+<article class="cartao s-portugal"><h3><a href="https://dyn.cncs.gov.pt/pt/alerta-detalhe/art/136174/alerta-de-vulnerabilidades-microsoft-exchange-server" rel="noopener noreferrer">Alerta de Vulnerabilidades - Microsoft Exchange Server</a></h3><p>&lt;div class="alert-detail-title" style="text-align: left;"&gt;Descri&amp;ccedil;&amp;atilde;o&lt;/div&gt; Foram identificadas duas vulnerabilidades cr&amp;iacute;ticas no Microsoft Exchange Server, com os identificadores CVE-2026-145693/EUVD-2026-146968 e CVE-2026-118158/EUVD-2026-148932 [1][2][7][8].&lt;br /&gt;&lt;br /&gt;As vulnerabilidades apresentam as seguintes caracter&amp;iacute;sticas: &lt;ul&gt; &lt;li&gt;CVE-2026-145693: vulnerabilidade de cross-site scripting (XSS, CWE-79) no…</p><p class="meta">CNCS — Alertas de Segurança · 14/12</p></article>
+<article class="cartao s-portugal"><h3><a href="https://dyn.cncs.gov.pt/pt/alerta-detalhe/art/136175/alerta-de-vulnerabilidades-f5-big-ip-apm-ai-guardrails-e-ai-red-team" rel="noopener noreferrer">Alerta de Vulnerabilidades - F5 BIG-IP APM, AI Guardrails e AI Red Team</a></h3><p>&lt;div class="alert-detail-title" style="text-align: left;"&gt;Descri&amp;ccedil;&amp;atilde;o&lt;/div&gt; Foram identificadas duas vulnerabilidades nos produtos F5 BIG-IP Access Policy Manager (APM), F5 AI Guardrails e F5 AI Red Team, com os identificadores CVE-2026-145717/EUVD-2026-151540 e CVE-2026-144435/EUVD-2026-151552. A F5 confirmou a exist&amp;ecirc;ncia de explora&amp;ccedil;&amp;atilde;o ativa de ambas as vulnerabilidades [1][2][3][4][5].&lt;br /&gt;&lt;br /&gt;As…</p><p class="meta">CNCS — Alertas de Segurança · 14/12</p></article></section>
+<section><h2>📰 Ataques e notícias</h2>
+<article class="cartao s-noticias"><h3><a href="https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html" rel="noopener noreferrer">⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More</a></h3><p>A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to</p><p class="meta">The Hacker News · 14/12</p><span class="chip">Em inglês</span></article>
+<article class="cartao s-noticias"><h3><a href="https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html" rel="noopener noreferrer">Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks</a></h3><p>Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of</p><p class="meta">The Hacker News · 14/12</p><span class="chip">Em inglês</span></article>
+<article class="cartao s-noticias"><h3><a href="https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html" rel="noopener noreferrer">Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches</a></h3><p>Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. "Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should</p><p class="meta">The Hacker News · 14/12</p><span class="chip">Em inglês</span></article>
+<article class="cartao s-noticias"><h3><a href="https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html" rel="noopener noreferrer">Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown</a></h3><p>An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a</p><p class="meta">The Hacker News · 14/12</p><span class="chip">Em inglês</span></article>
+<article class="cartao s-noticias"><h3><a href="https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/" rel="noopener noreferrer">Akira ransomware disrupted in global takedown of 300 servers, domains</a></h3><p>An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]</p><p class="meta">BleepingComputer · 14/12</p><span class="chip">Em inglês</span></article>
+<article class="cartao s-noticias"><h3><a href="https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/" rel="noopener noreferrer">Backup is now a security control: Building the 2027 MSP stack</a></h3><p>Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]</p><p class="meta">BleepingComputer · 14/12</p><span class="chip">Em inglês</span></article>
+<article class="cartao s-noticias"><h3><a href="https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html" rel="noopener noreferrer">Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex</a></h3><p>Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability</p><p class="meta">The Hacker News · 14/12</p><span class="chip">Em inglês</span></article>
+<article class="cartao s-noticias"><h3><a href="https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/" rel="noopener noreferrer">Hackers poison Popup Maker plugin feed to backdoor WordPress websites</a></h3><p>Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]</p><p class="meta">BleepingComputer · 14/12</p><span class="chip">Em inglês</span></article>
+<article class="cartao s-noticias"><h3><a href="https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/" rel="noopener noreferrer">Deloitte discloses data breach affecting employee payroll info</a></h3><p>Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]</p><p class="meta">BleepingComputer · 14/12</p><span class="chip">Em inglês</span></article>
+<article class="cartao s-noticias"><h3><a href="https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/" rel="noopener noreferrer">Critical Python fastcore flaw unpatched 5 months after disclosure</a></h3><p>A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]</p><p class="meta">BleepingComputer · 14/12</p><span class="chip">Em inglês</span></article></section>
+<p class="nota">Notas desta edição:</p><ul class="nota"><li>Fonte «NVD — CVE críticos» indisponível: services.nvd.nist.gov: HTTP 403</li><li>Sem ANTHROPIC_API_KEY: os itens em inglês ficam sem tradução.</li></ul>
+<p><a href="../index.html">← Edição mais recente</a></p>
+</main>
+<footer class="rodape caixa">
+Gerado automaticamente em 15/12/2026 às 03:18. Traduzido automaticamente para português de Portugal. Confirme sempre os detalhes na fonte original.
+</footer>
+</body>
+</html>

@@ -33,6 +33,7 @@
   "0efd66dabd596d1b": "2026-11-18",
   "0f2ea6da674b9b48": "2026-12-12",
   "0fc545917cf25e50": "2026-11-06",
+  "10a9b673d48f8e9c": "2026-12-15",
   "10b635c0c5610166": "2026-10-26",
   "10ea65771ed6ab64": "2026-10-23",
   "111a323a8119a5ff": "2026-12-13",
@@ -47,6 +48,7 @@
   "1575490f097dcf8c": "2026-11-27",
   "15d0f1b5fd95c202": "2026-12-06",
   "16375a64e6446de6": "2026-11-27",
+  "1638007d061c22eb": "2026-12-15",
   "172a316af183831e": "2026-12-03",
   "17643fe20700dd0f": "2026-12-12",
   "1779f457631c9925": "2026-11-02",
@@ -56,6 +58,7 @@
   "1b52ce14888974c1": "2026-11-01",
   "1c37f671ab16a5a8": "2026-12-04",
   "1cb4cf5835fd5dc7": "2026-11-24",
+  "1d30ecc91c58e0cb": "2026-12-15",
   "1d9dfaf86dbd4e7b": "2026-10-21",
   "1deae186887a7f2a": "2026-11-17",
   "1e318f7bbe32793b": "2026-11-26",
@@ -103,6 +106,7 @@
   "307b0a3b0a435904": "2026-10-31",
   "30cc53b683374fed": "2026-11-23",
   "30dfb98cd1b9df64": "2026-10-29",
+  "3181f4e5b651bc8f": "2026-12-15",
   "31fd152f9956be6a": "2026-10-31",
   "322116d1bcc16570": "2026-11-05",
   "322cd6145e6d248e": "2026-10-30",
@@ -116,6 +120,7 @@
   "35bed86130fbe803": "2026-10-31",
   "35fed1ac088c6566": "2026-12-09",
   "360f703803c359f9": "2026-10-21",
+  "3631f41b75091f51": "2026-12-15",
   "384bec8a25e5474c": "2026-12-13",
   "389c290448f68056": "2026-11-17",
   "38cf60cc6d5ce256": "2026-11-20",
@@ -182,6 +187,7 @@
   "52d77d4d9f447ca6": "2026-12-07",
   "5310a060d71adf62": "2026-11-21",
   "531efb27f6159372": "2026-11-03",
+  "54244cf6a9e56144": "2026-12-15",
   "5519b00d17063a99": "2026-11-16",
   "555772c6624e3ea3": "2026-11-29",
   "55f0421ade5f07de": "2026-12-10",
@@ -213,11 +219,14 @@
   "671ffa83eaa022ec": "2026-11-13",
   "67950d6e7b41a482": "2026-11-23",
   "6846726129d9734b": "2026-12-12",
+  "68b5f311cec5eecb": "2026-12-15",
   "69291fa01ea4aa36": "2026-12-12",
+  "694560dcdc117cdb": "2026-12-15",
   "69e6e69dbb6ac3e2": "2026-12-12",
   "6a80ec2960bafa3e": "2026-11-25",
   "6ae82e51041b3fbb": "2026-11-15",
   "6b3ec8a8c1c3d948": "2026-11-13",
+  "6b5a1ce92a19e000": "2026-12-15",
   "6b60799be66ee77f": "2026-11-09",
   "6ca509ae80c580a9": "2026-12-10",
   "6cc150bef7e97676": "2026-12-12",
@@ -302,6 +311,7 @@
   "931d1d1fb61725d1": "2026-10-30",
   "93e9c76800069225": "2026-11-07",
   "941e277ba15aa99e": "2026-11-06",
+  "947920e9ccbdc4b4": "2026-12-15",
   "94fcbe2d6210c750": "2026-12-07",
   "950f823bd179d6ca": "2026-11-23",
   "96c8d7eae4a8313e": "2026-11-26",
@@ -334,6 +344,7 @@
   "a212e990851bb9aa": "2026-10-31",
   "a3909c151391b42a": "2026-11-26",
   "a3aa588af9f78bea": "2026-11-28",
+  "a4b3da532cee2c13": "2026-12-15",
   "a5ce66b5295eda36": "2026-11-16",
   "a603c4b69b241f9b": "2026-12-02",
   "a6336c2331f333a5": "2026-11-25",
@@ -396,6 +407,7 @@
   "c5120161a306d6fc": "2026-10-29",
   "c70cd6e7c3a6b696": "2026-12-02",
   "c7b7a6ada50a3023": "2026-11-27",
+  "c7d1ea1a722ed48c": "2026-12-15",
   "c800980ef7a9375e": "2026-11-21",
   "c810bc633db1a039": "2026-12-04",
   "cad803141b1ce59f": "2026-12-12",
@@ -490,6 +502,7 @@
   "f94b64d7792b8ff7": "2026-12-05",
   "fa1f19aafef35257": "2026-12-08",
   "fa33c3084eb89ae1": "2026-11-14",
+  "fa36f47f961d5555": "2026-12-15",
   "fa3e0f60c75f7839": "2026-11-23",
   "fa6478a9df14d955": "2026-10-29",
   "fa8b763755d66281": "2026-12-10",
@@ -597,6 +610,10 @@
    "2026-12-12",
    "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline"
   ],
+  "10a9b673d48f8e9c": [
+   "2026-12-15",
+   "Backup is now a security control: Building the 2027 MSP stack"
+  ],
   "111a323a8119a5ff": [
    "2026-12-13",
    "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200"
@@ -605,21 +622,17 @@
    "2026-12-12",
    "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory"
   ],
-  "12dd0f05fa1d5d9d": [
-   "2026-12-06",
-   "Anthropic, OpenAI confirm flaws in cryptography securing the internet"
-  ],
-  "15d0f1b5fd95c202": [
-   "2026-12-06",
-   "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure"
+  "1638007d061c22eb": [
+   "2026-12-15",
+   "Alerta de Vulnerabilidades - Microsoft Exchange Server"
   ],
   "17643fe20700dd0f": [
    "2026-12-12",
    "Alerta de Vulnerabilidade - Fortinet FortiManager e FortiAnalyzer"
   ],
-  "1834fdfc135f7fc3": [
-   "2026-12-07",
-   "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor"
+  "1d30ecc91c58e0cb": [
+   "2026-12-15",
+   "Alerta de Vulnerabilidades - F5 BIG-IP APM, AI Guardrails e AI Red Team"
   ],
   "1ff0decd1e09e0a4": [
    "2026-12-09",
@@ -637,9 +650,9 @@
    "2026-12-12",
    "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass"
   ],
-  "3027ce02534cbfda": [
-   "2026-12-06",
-   "Monash IVF data breach exposes fertility, patient data"
+  "3181f4e5b651bc8f": [
+   "2026-12-15",
+   "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown"
   ],
   "35aa305423a52578": [
    "2026-12-10",
@@ -648,6 +661,10 @@
   "35fed1ac088c6566": [
    "2026-12-09",
    "Alerta de Vulnerabilidade - Microsoft .NET Framework"
+  ],
+  "3631f41b75091f51": [
+   "2026-12-15",
+   "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches"
   ],
   "384bec8a25e5474c": [
    "2026-12-13",
@@ -664,10 +681,6 @@
   "3e164af8fe903c2e": [
    "2026-12-09",
    "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day"
-  ],
-  "4507139596610344": [
-   "2026-12-06",
-   "Mixpanel discloses new security breach impacting customers"
   ],
   "46668a62ac766d49": [
    "2026-12-08",
@@ -689,17 +702,13 @@
    "2026-12-09",
    "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login"
   ],
-  "52d77d4d9f447ca6": [
-   "2026-12-07",
-   "LG Energy Solution cyberattack disrupts global production"
+  "54244cf6a9e56144": [
+   "2026-12-15",
+   "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex"
   ],
   "55f0421ade5f07de": [
    "2026-12-10",
    "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls"
-  ],
-  "58a0bf09148ef285": [
-   "2026-12-07",
-   "Microsoft warns of Exchange Server zero-day exploited in attacks"
   ],
   "5a671c7317ceb6d2": [
    "2026-12-12",
@@ -721,13 +730,25 @@
    "2026-12-12",
    "Alerta de Vulnerabilidade - Apache HTTP Server"
   ],
+  "68b5f311cec5eecb": [
+   "2026-12-15",
+   "Critical Python fastcore flaw unpatched 5 months after disclosure"
+  ],
   "69291fa01ea4aa36": [
    "2026-12-12",
    "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data"
   ],
+  "694560dcdc117cdb": [
+   "2026-12-15",
+   "Hackers poison Popup Maker plugin feed to backdoor WordPress websites"
+  ],
   "69e6e69dbb6ac3e2": [
    "2026-12-12",
    "Alerta de Vulnerabilidade - Microsoft Windows BitLocker"
+  ],
+  "6b5a1ce92a19e000": [
+   "2026-12-15",
+   "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More"
   ],
   "6ca509ae80c580a9": [
    "2026-12-10",
@@ -745,10 +766,6 @@
    "2026-12-12",
    "Alerta de Vulnerabilidade - Citrix NetScaler ADC, NetScaler Gateway e NetScaler SVM"
   ],
-  "7319bbb3fb2a5f4a": [
-   "2026-12-07",
-   "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More"
-  ],
   "7aa9a96574dc5072": [
    "2026-12-09",
    "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request"
@@ -756,10 +773,6 @@
   "7cc065f3e52380e5": [
    "2026-12-12",
    "Alerta de Vulnerabilidade - Palo Alto Networks PAN-OS"
-  ],
-  "814b5f1db16090c5": [
-   "2026-12-06",
-   "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing"
   ],
   "840c18b3d96ad5d0": [
    "2026-12-08",
@@ -769,21 +782,13 @@
    "2026-12-10",
    "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation"
   ],
-  "8b9591a4fdaf1dc4": [
-   "2026-12-07",
-   "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available"
-  ],
   "911ce88e000fddcf": [
    "2026-12-12",
    "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability"
   ],
-  "94fcbe2d6210c750": [
-   "2026-12-07",
-   "HashiCorp GitHub breach exposes keys used to publish software"
-  ],
-  "9a8f1ecdffc2c358": [
-   "2026-12-07",
-   "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned"
+  "947920e9ccbdc4b4": [
+   "2026-12-15",
+   "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks"
   ],
   "9b89a3803f9e3fc9": [
    "2026-12-12",
@@ -797,13 +802,13 @@
    "2026-12-12",
    "Alerta de Vulnerabilidade - GNU C Library (glibc)"
   ],
+  "a4b3da532cee2c13": [
+   "2026-12-15",
+   "Alerta de Vulnerabilidade - TeamViewer"
+  ],
   "a6e796da5c715917": [
    "2026-12-09",
    "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks"
-  ],
-  "acd8701e9356ea28": [
-   "2026-12-07",
-   "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution"
   ],
   "ace894aa04055617": [
    "2026-12-12",
@@ -821,13 +826,13 @@
    "2026-12-08",
    "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks"
   ],
-  "bd5f2885c5cc0515": [
-   "2026-12-07",
-   "NRG Energy discloses data breach exposing customer information"
-  ],
   "c49edece8152a263": [
    "2026-12-12",
    "Police seize Chaos ransomware sites, confirm link to BlackSuit"
+  ],
+  "c7d1ea1a722ed48c": [
+   "2026-12-15",
+   "Deloitte discloses data breach affecting employee payroll info"
   ],
   "cad803141b1ce59f": [
    "2026-12-12",
@@ -836,10 +841,6 @@
   "cf4f784579c9e325": [
    "2026-12-10",
    "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access"
-  ],
-  "d1058bafed7719eb": [
-   "2026-12-07",
-   "Liberty Mutual investigates data breach after hackers email customers"
   ],
   "d230bd519e5b9403": [
    "2026-12-12",
@@ -872,6 +873,10 @@
   "fa1f19aafef35257": [
    "2026-12-08",
    "Australia Post discloses data breach affecting 5 million customers"
+  ],
+  "fa36f47f961d5555": [
+   "2026-12-15",
+   "Akira ransomware disrupted in global takedown of 300 servers, domains"
   ],
   "fa8b763755d66281": [
    "2026-12-10",
@@ -916,10 +921,6 @@
   "kev:CVE-2026-144435": [
    "2026-12-09",
    "CVE-2026-144435: F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability"
-  ],
-  "kev:CVE-2026-145693": [
-   "2026-12-07",
-   "CVE-2026-145693: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability"
   ],
   "kev:CVE-2026-145717": [
    "2026-12-09",
