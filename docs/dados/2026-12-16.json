@@ -1,0 +1,272 @@
+{
+ "data": "2026-12-16",
+ "gerado_em": "2026-12-16T02:50:42.728515+00:00",
+ "itens": [
+  {
+   "id": "59c3ae56b7d42067",
+   "titulo": "Alerta de Vulnerabilidade - Sungrow Logger1000A",
+   "resumo": "<div class=\"alert-detail-title\" style=\"text-align: left;\">Descri&ccedil;&atilde;o</div> Foram identificadas quatro vulnerabilidades no Sungrow Logger1000A, divulgadas no advisory ICSA-26-344-04 [1]. O Logger1000A &eacute; um data logger utilizado em instala&ccedil;&otilde;es fotovoltaicas, que recolhe os dados dos inversores e os disponibiliza para monitoriza&ccedil;&atilde;o e gest&atilde;o remota. As duas de maior severidade s&atilde;o: <ul> <li>CVE-2026-125936/EUVD-2026-154030 (CVSS - 9.5/10): funcionalidade oculta (CWE-912). Uma conta de servi&ccedil;o privilegiada utiliza um mecanismo…",
+   "url": "https://dyn.cncs.gov.pt/pt/alerta-detalhe/art/136179/alerta-de-vulnerabilidade-sungrow-logger1000a",
+   "fonte": "CNCS — Alertas de Segurança",
+   "idioma": "pt",
+   "categoria": "portugal",
+   "publicado": "2026-12-15T00:00:00+00:00",
+   "pontuacao": 42.5,
+   "cves": [
+    "CVE-2026-125936",
+    "CVE-2026-125938",
+    "CVE-2026-125935",
+    "CVE-2026-125937"
+   ],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "8148a35436aa6e9d",
+   "titulo": "Alerta de Vulnerabilidade - Ivanti IT Service Management",
+   "resumo": "<div style=\"width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;\"> <table style=\"width: 100%; min-width: 700px; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px; border-radius: 8px; overflow: hidden;\"> <thead> <tr> <th style=\"padding: 0; border: none;\" colspan=\"3\"> <div style=\"display: flex; justify-content: space-between; align-items: center; gap: 16px; background-color: #1f4e79; color: white; padding: 12px 16px;\"><span style=\"font-weight: bold; font-size: 14px;\">CVSS v3.1 - Resumo T&eacute;cnico</span> <span style=\"background-color: #ff4d4d; color…",
+   "url": "https://dyn.cncs.gov.pt/pt/alerta-detalhe/art/136178/alerta-de-vulnerabilidade-ivanti-it-service-management",
+   "fonte": "CNCS — Alertas de Segurança",
+   "idioma": "pt",
+   "categoria": "portugal",
+   "publicado": "2026-12-15T00:00:00+00:00",
+   "pontuacao": 42.5,
+   "cves": [
+    "CVE-2026-126124"
+   ],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "07e9146e4cb4bd9f",
+   "titulo": "Alerta de Vulnerabilidade - CyberPower PowerPanel Business",
+   "resumo": "<div class=\"alert-detail-title\" style=\"text-align: left;\">Descri&ccedil;&atilde;o</div> Foram identificadas duas vulnerabilidades no CyberPower PowerPanel Business Edition (PPBE), divulgadas no advisory ICSA-26-344-02 [1]. O PPBE &eacute; o software de monitoriza&ccedil;&atilde;o e gest&atilde;o de unidades de alimenta&ccedil;&atilde;o ininterrupta (UPS) da CyberPower, operado a partir de uma consola web. As vulnerabilidades s&atilde;o:<br /> <ul> <li>CVE-2026-120992/EUVD-2026-153671 (CVSS - 8.2/10): carregamento de ficheiros sem restri&ccedil;&atilde;o. A aplica&ccedil;&atilde;o valida o…",
+   "url": "https://dyn.cncs.gov.pt/pt/alerta-detalhe/art/136180/alerta-de-vulnerabilidade-cyberpower-powerpanel-business",
+   "fonte": "CNCS — Alertas de Segurança",
+   "idioma": "pt",
+   "categoria": "portugal",
+   "publicado": "2026-12-15T00:00:00+00:00",
+   "pontuacao": 42.5,
+   "cves": [
+    "CVE-2026-120992",
+    "CVE-2026-123004"
+   ],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "kev:CVE-2026-142119",
+   "titulo": "CVE-2026-142119: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "resumo": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+   "fonte": "CISA — Vulnerabilidades exploradas (KEV)",
+   "idioma": "en",
+   "categoria": "exploradas",
+   "publicado": "2026-12-15T12:00:00+00:00",
+   "pontuacao": 65.9,
+   "cves": [
+    "CVE-2026-142119"
+   ],
+   "etiquetas": [
+    "Explorada ativamente",
+    "Prazo CISA: 18/12/2026"
+   ],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "kev:CVE-2026-123903",
+   "titulo": "CVE-2026-123903: Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "resumo": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+   "fonte": "CISA — Vulnerabilidades exploradas (KEV)",
+   "idioma": "en",
+   "categoria": "exploradas",
+   "publicado": "2026-12-15T12:00:00+00:00",
+   "pontuacao": 65.9,
+   "cves": [
+    "CVE-2026-123903"
+   ],
+   "etiquetas": [
+    "Explorada ativamente",
+    "Prazo CISA: 18/12/2026"
+   ],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "bc8e7e3d9d109396",
+   "titulo": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+   "resumo": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
+   "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+   "fonte": "The Hacker News",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-15T09:27:30+00:00",
+   "pontuacao": 48.2,
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "34a820480a95692b",
+   "titulo": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "resumo": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub",
+   "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "fonte": "The Hacker News",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-15T16:22:43+00:00",
+   "pontuacao": 44.1,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "cc33095f4d622a81",
+   "titulo": "Trend Micro discloses data breach after NemesIIS attacks",
+   "resumo": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-15T16:00:30+00:00",
+   "pontuacao": 42.0,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "6847590295615bfc",
+   "titulo": "Barnes & Noble discloses data breach exposing customer info",
+   "resumo": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-15T07:29:12+00:00",
+   "pontuacao": 39.6,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "5acff899335cf31a",
+   "titulo": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "resumo": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw",
+   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "fonte": "The Hacker News",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-15T12:35:00+00:00",
+   "pontuacao": 37.0,
+   "cves": [
+    "CVE-2026-141110"
+   ],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "b2990c29482798f3",
+   "titulo": "Hackers automate NemesIIS exploitation with self-spreading malware",
+   "resumo": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-15T08:55:30+00:00",
+   "pontuacao": 36.0,
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "89ea416e12a65677",
+   "titulo": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "resumo": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-15T16:18:25+00:00",
+   "pontuacao": 35.1,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "484d3fa556153221",
+   "titulo": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+   "resumo": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload? ANY.RUN’s 2026 Threat",
+   "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+   "fonte": "The Hacker News",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-15T12:40:00+00:00",
+   "pontuacao": 34.1,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "3b43575063958419",
+   "titulo": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "resumo": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-15T20:53:52+00:00",
+   "pontuacao": 33.3,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "6fd58c4a969f295c",
+   "titulo": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "resumo": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-15T20:00:03+00:00",
+   "pontuacao": 33.1,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  }
+ ]
+}
