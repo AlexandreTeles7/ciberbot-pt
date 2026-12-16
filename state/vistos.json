@@ -30,6 +30,7 @@
   "0c4cb52f67a4b751": "2026-10-23",
   "0ce8ff4f0cc333f3": "2026-12-02",
   "0d1dd88c3dfef7df": "2026-10-24",
+  "0dc6225a73628819": "2026-12-16",
   "0ef1ad50a6b00f8d": "2026-11-07",
   "0efd66dabd596d1b": "2026-11-18",
   "0f2ea6da674b9b48": "2026-12-12",
@@ -215,6 +216,7 @@
   "62ad6e9c5aa1943a": "2026-12-08",
   "62c79980de8e0e24": "2026-11-11",
   "632806c1fd7aa399": "2026-11-18",
+  "6329f85ded5bba96": "2026-12-16",
   "63beded5cc42307c": "2026-11-13",
   "63f1e09ffc573954": "2026-11-19",
   "647ce94048879b72": "2026-10-24",
@@ -224,6 +226,7 @@
   "65516a06ab6385eb": "2026-11-02",
   "671ffa83eaa022ec": "2026-11-13",
   "67950d6e7b41a482": "2026-11-23",
+  "6819c1271e5dac31": "2026-12-16",
   "6846726129d9734b": "2026-12-12",
   "6847590295615bfc": "2026-12-16",
   "68b5f311cec5eecb": "2026-12-15",
@@ -321,6 +324,7 @@
   "931d1d1fb61725d1": "2026-10-30",
   "93e9c76800069225": "2026-11-07",
   "941e277ba15aa99e": "2026-11-06",
+  "9471b00b74c997f5": "2026-12-16",
   "947920e9ccbdc4b4": "2026-12-15",
   "94fcbe2d6210c750": "2026-12-07",
   "950f823bd179d6ca": "2026-11-23",
@@ -358,6 +362,7 @@
   "a5ce66b5295eda36": "2026-11-16",
   "a603c4b69b241f9b": "2026-12-02",
   "a6336c2331f333a5": "2026-11-25",
+  "a6433f63a8cf0f76": "2026-12-16",
   "a6e796da5c715917": "2026-12-09",
   "a706922feef76cbb": "2026-11-06",
   "a80c0f6e050f5726": "2026-11-22",
@@ -446,11 +451,14 @@
   "d191d928d07e9e10": "2026-11-13",
   "d1ec5e3e407810cd": "2026-10-31",
   "d230bd519e5b9403": "2026-12-12",
+  "d3c6e59b507adac7": "2026-12-16",
   "d5e03f0a593720fc": "2026-11-18",
   "d5f0b1981d5c649a": "2026-11-21",
   "d64251b7715a95c1": "2026-12-09",
+  "d67db67abc5e9bbc": "2026-12-16",
   "d6ad234eaf6da46c": "2026-10-31",
   "d6f8afa900d7b7f3": "2026-11-18",
+  "d76a194f53f32dcd": "2026-12-16",
   "d7d0b1ca37bb0612": "2026-10-30",
   "d8bf21c684574d91": "2026-12-08",
   "d9406a657ec1d3c5": "2026-10-23",
@@ -470,6 +478,7 @@
   "de617b151a9ebaf1": "2026-11-25",
   "dea8933201de5391": "2026-11-03",
   "df3181809a908e26": "2026-11-07",
+  "e028c6a79f708c62": "2026-12-16",
   "e039bdf7aff2603b": "2026-11-21",
   "e04b7de2e185fe5e": "2026-11-19",
   "e0ae260b2730b53a": "2026-10-26",
@@ -484,10 +493,12 @@
   "e2f4209aab878930": "2026-10-28",
   "e36f6d90d00b53b1": "2026-11-15",
   "e3c586ca8891fcfe": "2026-10-28",
+  "e4699a8609e94b6f": "2026-12-16",
   "e4b1987000447de5": "2026-11-12",
   "e620af2244ea58f3": "2026-12-09",
   "e6b9ead62bcfd856": "2026-11-28",
   "e70de9158af98971": "2026-11-14",
+  "e7247acf1e871838": "2026-12-16",
   "e72ed61136a9deca": "2026-11-19",
   "e8a2b82b9aacf83b": "2026-12-12",
   "e8c9ad44f915c99d": "2026-10-28",
@@ -504,6 +515,7 @@
   "ee23cc992c42202f": "2026-11-05",
   "ef9eb7f68252fa9d": "2026-12-05",
   "f232f345f2e33b26": "2026-11-30",
+  "f2984fe5d5b652b7": "2026-12-16",
   "f44f79890a66cae0": "2026-11-10",
   "f46872103dd8d250": "2026-10-23",
   "f4d35cf946affefd": "2026-12-05",
@@ -620,6 +632,10 @@
   "0a4172f6928c7fae": [
    "2026-12-09",
    "Emperador ransomware uses new SystemKiller tool to disable security"
+  ],
+  "0dc6225a73628819": [
+   "2026-12-16",
+   "CISA: Ransomware gangs now exploiting VMware auth bypass flaw"
   ],
   "0f2ea6da674b9b48": [
    "2026-12-12",
@@ -745,9 +761,17 @@
    "2026-12-09",
    "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure"
   ],
+  "6329f85ded5bba96": [
+   "2026-12-16",
+   "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images"
+  ],
   "65477464eb8da823": [
    "2026-12-10",
    "Fortinet warns of critical FortiManager flaw exploited in attacks"
+  ],
+  "6819c1271e5dac31": [
+   "2026-12-16",
+   "Alerta de Vulnerabilidade - Oracle Database Server"
   ],
   "6846726129d9734b": [
    "2026-12-12",
@@ -817,6 +841,10 @@
    "2026-12-12",
    "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability"
   ],
+  "9471b00b74c997f5": [
+   "2026-12-16",
+   "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure"
+  ],
   "947920e9ccbdc4b4": [
    "2026-12-15",
    "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks"
@@ -836,6 +864,10 @@
   "a4b3da532cee2c13": [
    "2026-12-15",
    "Alerta de Vulnerabilidade - TeamViewer"
+  ],
+  "a6433f63a8cf0f76": [
+   "2026-12-16",
+   "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks"
   ],
   "a6e796da5c715917": [
    "2026-12-09",
@@ -881,17 +913,41 @@
    "2026-12-12",
    "Alerta de Vulnerabilidade - Cisco Secure Email Gateway"
   ],
+  "d3c6e59b507adac7": [
+   "2026-12-16",
+   "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens"
+  ],
   "d64251b7715a95c1": [
    "2026-12-09",
    "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts"
+  ],
+  "d67db67abc5e9bbc": [
+   "2026-12-16",
+   "CISA warns of critical VMware vCenter Server flaw exploited in attacks"
+  ],
+  "d76a194f53f32dcd": [
+   "2026-12-16",
+   "Alerta de Vulnerabilidade - Keycloak"
+  ],
+  "e028c6a79f708c62": [
+   "2026-12-16",
+   "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives"
   ],
   "e0f65d4ecac86194": [
    "2026-12-09",
    "Ivanti warns of max-severity ITSM remote code execution flaw"
   ],
+  "e4699a8609e94b6f": [
+   "2026-12-16",
+   "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself"
+  ],
   "e620af2244ea58f3": [
    "2026-12-09",
    "ExtendThemes supply chain attack creates rogue WordPress admins"
+  ],
+  "e7247acf1e871838": [
+   "2026-12-16",
+   "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection"
   ],
   "e8a2b82b9aacf83b": [
    "2026-12-12",
@@ -900,6 +956,10 @@
   "e8e7bc9871d44a1e": [
    "2026-12-12",
    "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories"
+  ],
+  "f2984fe5d5b652b7": [
+   "2026-12-16",
+   "AI Attack Tools are Making Margin Calls on Tech Debt"
   ],
   "fa36f47f961d5555": [
    "2026-12-15",

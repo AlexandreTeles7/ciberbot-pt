@@ -1,7 +1,43 @@
 {
  "data": "2026-12-16",
- "gerado_em": "2026-12-16T02:50:42.728515+00:00",
+ "gerado_em": "2026-12-16T17:50:00.510200+00:00",
  "itens": [
+  {
+   "id": "6819c1271e5dac31",
+   "titulo": "Alerta de Vulnerabilidade - Oracle Database Server",
+   "resumo": "<div style=\"width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;\"> <table style=\"width: 100%; min-width: 700px; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px; border-radius: 8px; overflow: hidden;\"> <thead> <tr> <th style=\"padding: 0; border: none;\" colspan=\"3\"> <div style=\"display: flex; justify-content: space-between; align-items: center; gap: 16px; background-color: #1f4e79; color: white; padding: 12px 16px;\"><span style=\"font-weight: bold; font-size: 14px;\">CVSS v3.1 - Resumo T&eacute;cnico</span> <span style=\"background-color: #ff4d4d; color…",
+   "url": "https://dyn.cncs.gov.pt/pt/alerta-detalhe/art/136181/alerta-de-vulnerabilidade-oracle-database-server",
+   "fonte": "CNCS — Alertas de Segurança",
+   "idioma": "pt",
+   "categoria": "portugal",
+   "publicado": "2026-12-16T00:00:00+00:00",
+   "pontuacao": 45.0,
+   "cves": [
+    "CVE-2026-127507"
+   ],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "d76a194f53f32dcd",
+   "titulo": "Alerta de Vulnerabilidade - Keycloak",
+   "resumo": "<div style=\"width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;\"> <table style=\"width: 100%; min-width: 700px; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px; border-radius: 8px; overflow: hidden;\"> <thead> <tr> <th style=\"padding: 0; border: none;\" colspan=\"3\"> <div style=\"display: flex; justify-content: space-between; align-items: center; gap: 16px; background-color: #1f4e79; color: white; padding: 12px 16px;\"><span style=\"font-weight: bold; font-size: 14px;\">CVSS v3.1 - Resumo T&eacute;cnico</span> <span style=\"background-color: #ff4d4d; color…",
+   "url": "https://dyn.cncs.gov.pt/pt/alerta-detalhe/art/136182/alerta-de-vulnerabilidade-keycloak",
+   "fonte": "CNCS — Alertas de Segurança",
+   "idioma": "pt",
+   "categoria": "portugal",
+   "publicado": "2026-12-16T00:00:00+00:00",
+   "pontuacao": 45.0,
+   "cves": [
+    "CVE-2026-127227"
+   ],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
   {
    "id": "59c3ae56b7d42067",
    "titulo": "Alerta de Vulnerabilidade - Sungrow Logger1000A",
@@ -103,6 +139,42 @@
    "traduzido": false
   },
   {
+   "id": "f2984fe5d5b652b7",
+   "titulo": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "resumo": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "fonte": "Krebs on Security",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-16T03:00:29+00:00",
+   "pontuacao": 55.9,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "a6433f63a8cf0f76",
+   "titulo": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+   "resumo": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "fonte": "The Hacker News",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-16T05:46:48+00:00",
+   "pontuacao": 52.7,
+   "cves": [
+    "CVE-2026-123903"
+   ],
+   "etiquetas": [
+    "Na lista KEV da CISA"
+   ],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
    "id": "bc8e7e3d9d109396",
    "titulo": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
    "resumo": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
@@ -121,6 +193,22 @@
    "traduzido": false
   },
   {
+   "id": "0dc6225a73628819",
+   "titulo": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "resumo": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-16T08:29:14+00:00",
+   "pontuacao": 47.4,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
    "id": "34a820480a95692b",
    "titulo": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
    "resumo": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub",
@@ -130,6 +218,38 @@
    "categoria": "noticias",
    "publicado": "2026-12-15T16:22:43+00:00",
    "pontuacao": 44.1,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "e4699a8609e94b6f",
+   "titulo": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "resumo": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "fonte": "The Hacker News",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-16T17:00:55+00:00",
+   "pontuacao": 42.8,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "e7247acf1e871838",
+   "titulo": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "resumo": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+   "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+   "fonte": "The Hacker News",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-16T15:16:11+00:00",
+   "pontuacao": 42.3,
    "cves": [],
    "etiquetas": [],
    "titulo_pt": "",
@@ -153,6 +273,22 @@
    "traduzido": false
   },
   {
+   "id": "d67db67abc5e9bbc",
+   "titulo": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "resumo": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-16T15:28:51+00:00",
+   "pontuacao": 40.3,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
    "id": "6847590295615bfc",
    "titulo": "Barnes & Noble discloses data breach exposing customer info",
    "resumo": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
@@ -163,6 +299,24 @@
    "publicado": "2026-12-15T07:29:12+00:00",
    "pontuacao": 39.6,
    "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "6329f85ded5bba96",
+   "titulo": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+   "resumo": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. \"This release addresses the security issue CVE-2026-151084, a vulnerability",
+   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+   "fonte": "The Hacker News",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-16T11:24:34+00:00",
+   "pontuacao": 39.2,
+   "cves": [
+    "CVE-2026-151084"
+   ],
    "etiquetas": [],
    "titulo_pt": "",
    "resumo_pt": "",
@@ -214,6 +368,54 @@
    "categoria": "noticias",
    "publicado": "2026-12-15T16:18:25+00:00",
    "pontuacao": 35.1,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "d3c6e59b507adac7",
+   "titulo": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "resumo": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "fonte": "The Hacker News",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-16T16:56:17+00:00",
+   "pontuacao": 34.8,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "e028c6a79f708c62",
+   "titulo": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+   "resumo": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-16T16:46:07+00:00",
+   "pontuacao": 34.7,
+   "cves": [],
+   "etiquetas": [],
+   "titulo_pt": "",
+   "resumo_pt": "",
+   "traduzido": false
+  },
+  {
+   "id": "9471b00b74c997f5",
+   "titulo": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+   "resumo": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+   "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+   "fonte": "BleepingComputer",
+   "idioma": "en",
+   "categoria": "noticias",
+   "publicado": "2026-12-16T15:00:10+00:00",
+   "pontuacao": 34.2,
    "cves": [],
    "etiquetas": [],
    "titulo_pt": "",
