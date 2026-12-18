@@ -1,11 +1,13 @@
 {
  "versao": 1,
  "vistos": {
+  "002a495ea66889f6": "2026-12-18",
   "008485b600979c23": "2026-12-05",
   "008b5e9ce7999a09": "2026-11-24",
   "0131084012e5632c": "2026-10-27",
   "01851563d90e715b": "2026-12-03",
   "02198efed4fdbfe0": "2026-12-10",
+  "024dd8a870ff197a": "2026-12-18",
   "029416215ecadb19": "2026-12-04",
   "02b93256c299c551": "2026-12-08",
   "0353b00230211e25": "2026-11-30",
@@ -19,6 +21,7 @@
   "0778766d81ebd40a": "2026-10-28",
   "07ded687620c9a3f": "2026-11-06",
   "07e9146e4cb4bd9f": "2026-12-16",
+  "08078b3b0a23b92a": "2026-12-18",
   "084338550ffaca34": "2026-11-26",
   "08c18890b2a452fd": "2026-11-21",
   "0921eff2d4015698": "2026-11-13",
@@ -60,6 +63,7 @@
   "17bce2559648398d": "2026-12-17",
   "1834fdfc135f7fc3": "2026-12-07",
   "187f0ea815623945": "2026-10-26",
+  "19c4d358e59b5f34": "2026-12-18",
   "1b52ce14888974c1": "2026-11-01",
   "1c37f671ab16a5a8": "2026-12-04",
   "1cb4cf5835fd5dc7": "2026-11-24",
@@ -121,6 +125,7 @@
   "325ff25b77b765bd": "2026-10-31",
   "32e09b3c7ab02f18": "2026-11-12",
   "33a9096f1329449b": "2026-10-27",
+  "340c6689c735c8b3": "2026-12-18",
   "342f053ed7e61040": "2026-11-07",
   "34a820480a95692b": "2026-12-16",
   "34f35a8edb93faeb": "2026-12-17",
@@ -207,6 +212,7 @@
   "58c11ae1ff85094d": "2026-10-21",
   "594d0ea4475e799a": "2026-10-22",
   "59c3ae56b7d42067": "2026-12-16",
+  "5a4ab7410d39fc0a": "2026-12-18",
   "5a4d1c63e61dd391": "2026-11-09",
   "5a671c7317ceb6d2": "2026-12-12",
   "5a839c32a8d0d71c": "2026-12-05",
@@ -238,6 +244,7 @@
   "6846726129d9734b": "2026-12-12",
   "6847590295615bfc": "2026-12-16",
   "68b5f311cec5eecb": "2026-12-15",
+  "690493734a69a2fd": "2026-12-18",
   "69291fa01ea4aa36": "2026-12-12",
   "694560dcdc117cdb": "2026-12-15",
   "69e6e69dbb6ac3e2": "2026-12-12",
@@ -258,6 +265,7 @@
   "71938c4cf24632a1": "2026-11-20",
   "71fc018d64212e1a": "2026-11-10",
   "721f00e4f68d41c4": "2026-11-11",
+  "727c29f41aa1ff6a": "2026-12-18",
   "727e6352e46388de": "2026-12-12",
   "729081d59794c645": "2026-11-12",
   "72c909b1603842c4": "2026-11-12",
@@ -271,6 +279,7 @@
   "76657277c4d711ae": "2026-11-22",
   "77867c1a3e93bbaf": "2026-11-01",
   "77a7ea43c4508720": "2026-11-18",
+  "78935a40fb29f8ec": "2026-12-18",
   "78d086ece7b1b58e": "2026-11-26",
   "78f17183ce2a8c71": "2026-11-07",
   "7a03a70861aa0217": "2026-12-17",
@@ -346,6 +355,7 @@
   "999cde8931123242": "2026-12-02",
   "9a8f1ecdffc2c358": "2026-12-07",
   "9a9c7ae127735754": "2026-11-01",
+  "9b3110c503b8d3f3": "2026-12-18",
   "9b4ff999f1be9798": "2026-12-03",
   "9b89a3803f9e3fc9": "2026-12-12",
   "9bb9f09dc3ac9075": "2026-11-01",
@@ -427,6 +437,7 @@
   "bee8dba76ec7f227": "2026-11-20",
   "bf34b5eb6312f9e1": "2026-10-24",
   "c0522ab1f5b8536d": "2026-11-30",
+  "c1ff3457f7d945aa": "2026-12-18",
   "c2100084b3a6d42d": "2026-11-08",
   "c2a75f5a10e194f7": "2026-11-12",
   "c300c92ac3fd3798": "2026-11-20",
@@ -484,6 +495,7 @@
   "db53400872d72a0d": "2026-10-21",
   "db9a8d50388afdbf": "2026-11-22",
   "dbd63f3f484e39d8": "2026-10-27",
+  "dc6e724fa2b41c8c": "2026-12-18",
   "dd3616e5841d9904": "2026-12-05",
   "ddbf1ba441ad947a": "2026-11-09",
   "dde7ec1efeee8be1": "2026-11-27",
@@ -532,6 +544,7 @@
   "ef9eb7f68252fa9d": "2026-12-05",
   "f232f345f2e33b26": "2026-11-30",
   "f2984fe5d5b652b7": "2026-12-16",
+  "f388d85a3355dd35": "2026-12-18",
   "f44f79890a66cae0": "2026-11-10",
   "f46872103dd8d250": "2026-10-23",
   "f4d35cf946affefd": "2026-12-05",
@@ -602,6 +615,7 @@
   "kev:CVE-2026-131914": "2026-11-24",
   "kev:CVE-2026-132165": "2026-11-24",
   "kev:CVE-2026-132224": "2026-11-24",
+  "kev:CVE-2026-133146": "2026-12-18",
   "kev:CVE-2026-133275": "2026-11-26",
   "kev:CVE-2026-133303": "2026-11-26",
   "kev:CVE-2026-133311": "2026-11-26",
@@ -619,6 +633,8 @@
   "kev:CVE-2026-145693": "2026-12-07",
   "kev:CVE-2026-145717": "2026-12-09",
   "kev:CVE-2026-147577": "2026-12-10",
+  "kev:CVE-2026-151754": "2026-12-18",
+  "kev:CVE-2026-154269": "2026-12-18",
   "kev:CVE-2026-19868": "2026-11-07",
   "kev:CVE-2026-20320": "2026-11-11",
   "kev:CVE-2026-23871": "2026-12-09",
@@ -645,13 +661,21 @@
   "kev:CVE-2026-97229": "2026-10-30"
  },
  "titulos": {
-  "02198efed4fdbfe0": [
-   "2026-12-10",
-   "Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
+  "002a495ea66889f6": [
+   "2026-12-18",
+   "NemesIIS exploitation: From reconnaissance to ransomware"
+  ],
+  "024dd8a870ff197a": [
+   "2026-12-18",
+   "New Barracuda ESG vulnerability exploited in zero-day attacks"
   ],
   "07e9146e4cb4bd9f": [
    "2026-12-16",
    "Alerta de Vulnerabilidade - CyberPower PowerPanel Business"
+  ],
+  "08078b3b0a23b92a": [
+   "2026-12-18",
+   "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft"
   ],
   "0b61211bad21d1a4": [
    "2026-12-17",
@@ -693,6 +717,10 @@
    "2026-12-17",
    "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls"
   ],
+  "19c4d358e59b5f34": [
+   "2026-12-18",
+   "Alerta de Vulnerabilidades - VMware ESX, vCenter, Workstation, Fusion e Remote Console"
+  ],
   "1d30ecc91c58e0cb": [
    "2026-12-15",
    "Alerta de Vulnerabilidades - F5 BIG-IP APM, AI Guardrails e AI Red Team"
@@ -725,6 +753,10 @@
    "2026-12-15",
    "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown"
   ],
+  "340c6689c735c8b3": [
+   "2026-12-18",
+   "Alerta de Vulnerabilidade - PHP"
+  ],
   "34a820480a95692b": [
    "2026-12-16",
    "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs"
@@ -732,10 +764,6 @@
   "34f35a8edb93faeb": [
    "2026-12-17",
    "24-year-old Oracle24Shell database flaw lets remote hackers run commands"
-  ],
-  "35aa305423a52578": [
-   "2026-12-10",
-   "Cisco warns of new Secure Email Gateway zero-day exploited in attacks"
   ],
   "3631f41b75091f51": [
    "2026-12-15",
@@ -761,10 +789,6 @@
    "2026-12-16",
    "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027"
   ],
-  "4ad870ec5bca2604": [
-   "2026-12-10",
-   "Exposed ransomware server reveals 238 compromised FortiGate firewalls"
-  ],
   "4e9cb227117e9547": [
    "2026-12-12",
    "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access"
@@ -773,13 +797,13 @@
    "2026-12-15",
    "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex"
   ],
-  "55f0421ade5f07de": [
-   "2026-12-10",
-   "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls"
-  ],
   "59c3ae56b7d42067": [
    "2026-12-16",
    "Alerta de Vulnerabilidade - Sungrow Logger1000A"
+  ],
+  "5a4ab7410d39fc0a": [
+   "2026-12-18",
+   "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal"
   ],
   "5a671c7317ceb6d2": [
    "2026-12-12",
@@ -797,10 +821,6 @@
    "2026-12-16",
    "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images"
   ],
-  "65477464eb8da823": [
-   "2026-12-10",
-   "Fortinet warns of critical FortiManager flaw exploited in attacks"
-  ],
   "6819c1271e5dac31": [
    "2026-12-16",
    "Alerta de Vulnerabilidade - Oracle Database Server"
@@ -816,6 +836,10 @@
   "68b5f311cec5eecb": [
    "2026-12-15",
    "Critical Python fastcore flaw unpatched 5 months after disclosure"
+  ],
+  "690493734a69a2fd": [
+   "2026-12-18",
+   "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution"
   ],
   "69291fa01ea4aa36": [
    "2026-12-12",
@@ -833,10 +857,6 @@
    "2026-12-15",
    "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More"
   ],
-  "6ca509ae80c580a9": [
-   "2026-12-10",
-   "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups"
-  ],
   "6cc150bef7e97676": [
    "2026-12-12",
    "EVE Online data breach exposes players' real-world identities"
@@ -845,9 +865,17 @@
    "2026-12-16",
    "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer"
   ],
+  "727c29f41aa1ff6a": [
+   "2026-12-18",
+   "SonicWall warns of critical SMA1000 flaw targeted in attacks"
+  ],
   "727e6352e46388de": [
    "2026-12-12",
    "Alerta de Vulnerabilidade - Citrix NetScaler ADC, NetScaler Gateway e NetScaler SVM"
+  ],
+  "78935a40fb29f8ec": [
+   "2026-12-18",
+   "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution"
   ],
   "7a03a70861aa0217": [
    "2026-12-17",
@@ -873,10 +901,6 @@
    "2026-12-16",
    "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks"
   ],
-  "8a962c7e1cdbfb43": [
-   "2026-12-10",
-   "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation"
-  ],
   "8c03948c37b75da1": [
    "2026-12-17",
    "Alerta de Vulnerabilidade - Cisco Secure Firewall ASA e FTD"
@@ -892,6 +916,10 @@
   "947920e9ccbdc4b4": [
    "2026-12-15",
    "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks"
+  ],
+  "9b3110c503b8d3f3": [
+   "2026-12-18",
+   "Deloitte data breach exposed info of nearly 390,000 employees"
   ],
   "9b89a3803f9e3fc9": [
    "2026-12-12",
@@ -933,6 +961,10 @@
    "2026-12-16",
    "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers"
   ],
+  "c1ff3457f7d945aa": [
+   "2026-12-18",
+   "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment"
+  ],
   "c49edece8152a263": [
    "2026-12-12",
    "Police seize Chaos ransomware sites, confirm link to BlackSuit"
@@ -948,10 +980,6 @@
   "cc33095f4d622a81": [
    "2026-12-16",
    "Trend Micro discloses data breach after NemesIIS attacks"
-  ],
-  "cf4f784579c9e325": [
-   "2026-12-10",
-   "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access"
   ],
   "cfe6a30fe7626bde": [
    "2026-12-17",
@@ -972,6 +1000,10 @@
   "d76a194f53f32dcd": [
    "2026-12-16",
    "Alerta de Vulnerabilidade - Keycloak"
+  ],
+  "dc6e724fa2b41c8c": [
+   "2026-12-18",
+   "Booking.com warns of third-party breach exposing ID verification data"
   ],
   "dffe59cd48dad81b": [
    "2026-12-17",
@@ -1005,17 +1037,13 @@
    "2026-12-16",
    "AI Attack Tools are Making Margin Calls on Tech Debt"
   ],
+  "f388d85a3355dd35": [
+   "2026-12-18",
+   "Alerta de Vulnerabilidade - Barracuda Email Security Gateway"
+  ],
   "fa36f47f961d5555": [
    "2026-12-15",
    "Akira ransomware disrupted in global takedown of 300 servers, domains"
-  ],
-  "fa8b763755d66281": [
-   "2026-12-10",
-   "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts"
-  ],
-  "fef824bd413a9c57": [
-   "2026-12-10",
-   "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability"
   ],
   "ffe7d6d32494636e": [
    "2026-12-12",
@@ -1033,14 +1061,6 @@
    "2026-12-17",
    "CVE-2025-29927: Vercel Next.js Improper Authorization Vulnerability"
   ],
-  "kev:CVE-2026-0342": [
-   "2026-12-10",
-   "CVE-2026-0342: Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability"
-  ],
-  "kev:CVE-2026-105519": [
-   "2026-12-10",
-   "CVE-2026-105519: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability"
-  ],
   "kev:CVE-2026-120017": [
    "2026-12-17",
    "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability"
@@ -1049,9 +1069,9 @@
    "2026-12-16",
    "CVE-2026-123903: Broadcom VMware vCenter Server Improper Authentication Vulnerability"
   ],
-  "kev:CVE-2026-136858": [
-   "2026-12-10",
-   "CVE-2026-136858: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability"
+  "kev:CVE-2026-133146": [
+   "2026-12-18",
+   "CVE-2026-133146: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability"
   ],
   "kev:CVE-2026-140097": [
    "2026-12-12",
@@ -1061,9 +1081,13 @@
    "2026-12-16",
    "CVE-2026-142119: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability"
   ],
-  "kev:CVE-2026-147577": [
-   "2026-12-10",
-   "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability"
+  "kev:CVE-2026-151754": [
+   "2026-12-18",
+   "CVE-2026-151754: Barracuda Email Security Gateway OS Command Injection Vulnerability"
+  ],
+  "kev:CVE-2026-154269": [
+   "2026-12-18",
+   "CVE-2026-154269: Drupal Core Missing Authorization Vulnerability"
   ],
   "kev:CVE-2026-41225": [
    "2026-12-17",
