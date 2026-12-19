@@ -72,6 +72,7 @@
   "1deae186887a7f2a": "2026-11-17",
   "1e318f7bbe32793b": "2026-11-26",
   "1e5dc85a47d9f065": "2026-11-26",
+  "1e9238ad41d29110": "2026-12-19",
   "1f9f8e2357b80706": "2026-11-09",
   "1fb3ab061dc5bf28": "2026-10-23",
   "1fc3644013f7b1e9": "2026-10-22",
@@ -235,6 +236,7 @@
   "63f1e09ffc573954": "2026-11-19",
   "647ce94048879b72": "2026-10-24",
   "6483914e8552b14f": "2026-11-04",
+  "64a0b8bd2a2b5136": "2026-12-19",
   "64f10897699a8adb": "2026-11-04",
   "65477464eb8da823": "2026-12-10",
   "65516a06ab6385eb": "2026-11-02",
@@ -256,6 +258,7 @@
   "6ca509ae80c580a9": "2026-12-10",
   "6cc150bef7e97676": "2026-12-12",
   "6d02825c3e96feb7": "2026-12-08",
+  "6d7575a064132506": "2026-12-19",
   "6dc0db6d78c9894d": "2026-11-20",
   "6e34794bc0b4e365": "2026-11-07",
   "6f9df96c2dc64d49": "2026-11-13",
@@ -299,6 +302,7 @@
   "7e660110fc7cc405": "2026-11-20",
   "7e7115603eef4d16": "2026-11-12",
   "7e7e16dcd7b29b4c": "2026-11-02",
+  "7efc055251a7e961": "2026-12-19",
   "7fd2b798034b27c7": "2026-12-17",
   "7ff8a46d80fca6af": "2026-10-28",
   "802274b39a52711a": "2026-12-17",
@@ -317,12 +321,14 @@
   "840c18b3d96ad5d0": "2026-12-08",
   "8493208604e5f691": "2026-11-06",
   "84c33bee635a4d3c": "2026-10-22",
+  "85d75eb3e545bb41": "2026-12-19",
   "86fc80d7d9005f72": "2026-10-29",
   "877faff2da7d007c": "2026-11-02",
   "87a3752a5368cf13": "2026-11-24",
   "893508bab2b3a700": "2026-11-09",
   "89ce79781f943927": "2026-11-15",
   "89ea416e12a65677": "2026-12-16",
+  "8a3cc8465ae2521d": "2026-12-19",
   "8a962c7e1cdbfb43": "2026-12-10",
   "8b118518e6871598": "2026-11-13",
   "8b6e4a5d7233b306": "2026-11-20",
@@ -345,6 +351,7 @@
   "931d1d1fb61725d1": "2026-10-30",
   "93e9c76800069225": "2026-11-07",
   "941e277ba15aa99e": "2026-11-06",
+  "942457b56a5d8975": "2026-12-19",
   "9471b00b74c997f5": "2026-12-16",
   "947920e9ccbdc4b4": "2026-12-15",
   "94fcbe2d6210c750": "2026-12-07",
@@ -394,6 +401,7 @@
   "aa00a83e706f1432": "2026-11-03",
   "aad3248183bffc25": "2026-11-30",
   "ab020fdbb671b250": "2026-11-10",
+  "ac2b4d0e61e2c014": "2026-12-19",
   "ac329967081b8278": "2026-11-20",
   "ac722bf831f5322b": "2026-11-20",
   "acd8701e9356ea28": "2026-12-07",
@@ -410,6 +418,7 @@
   "b15c24dad03d99b1": "2026-11-21",
   "b18cc5e9f3ba64ec": "2026-10-27",
   "b1a3eb939eab3568": "2026-12-08",
+  "b1c44a090c757cf7": "2026-12-19",
   "b1ca625e963205c7": "2026-11-23",
   "b2990c29482798f3": "2026-12-16",
   "b2dcbde111d3bc6c": "2026-11-16",
@@ -476,6 +485,7 @@
   "d191d928d07e9e10": "2026-11-13",
   "d1ec5e3e407810cd": "2026-10-31",
   "d230bd519e5b9403": "2026-12-12",
+  "d2f10c780ed560b6": "2026-12-19",
   "d3c6e59b507adac7": "2026-12-16",
   "d5e03f0a593720fc": "2026-11-18",
   "d5f0b1981d5c649a": "2026-11-21",
@@ -632,9 +642,16 @@
   "kev:CVE-2026-144435": "2026-12-09",
   "kev:CVE-2026-145693": "2026-12-07",
   "kev:CVE-2026-145717": "2026-12-09",
+  "kev:CVE-2026-146859": "2026-12-19",
+  "kev:CVE-2026-146868": "2026-12-19",
+  "kev:CVE-2026-146879": "2026-12-19",
   "kev:CVE-2026-147577": "2026-12-10",
   "kev:CVE-2026-151754": "2026-12-18",
+  "kev:CVE-2026-152070": "2026-12-19",
+  "kev:CVE-2026-152079": "2026-12-19",
   "kev:CVE-2026-154269": "2026-12-18",
+  "kev:CVE-2026-155111": "2026-12-19",
+  "kev:CVE-2026-155117": "2026-12-19",
   "kev:CVE-2026-19868": "2026-11-07",
   "kev:CVE-2026-20320": "2026-11-11",
   "kev:CVE-2026-23871": "2026-12-09",
@@ -724,6 +741,10 @@
   "1d30ecc91c58e0cb": [
    "2026-12-15",
    "Alerta de Vulnerabilidades - F5 BIG-IP APM, AI Guardrails e AI Red Team"
+  ],
+  "1e9238ad41d29110": [
+   "2026-12-19",
+   "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers"
   ],
   "234a3740ac1b43af": [
    "2026-12-12",
@@ -821,6 +842,10 @@
    "2026-12-16",
    "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images"
   ],
+  "64a0b8bd2a2b5136": [
+   "2026-12-19",
+   "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP"
+  ],
   "6819c1271e5dac31": [
    "2026-12-16",
    "Alerta de Vulnerabilidade - Oracle Database Server"
@@ -861,6 +886,10 @@
    "2026-12-12",
    "EVE Online data breach exposes players' real-world identities"
   ],
+  "6d7575a064132506": [
+   "2026-12-19",
+   "Polish energy giants hit by cyberattacks disrupting gas station sales"
+  ],
   "6fd58c4a969f295c": [
    "2026-12-16",
    "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer"
@@ -885,6 +914,10 @@
    "2026-12-12",
    "Alerta de Vulnerabilidade - Palo Alto Networks PAN-OS"
   ],
+  "7efc055251a7e961": [
+   "2026-12-19",
+   "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA"
+  ],
   "7fd2b798034b27c7": [
    "2026-12-17",
    "Alerta de Vulnerabilidade - Vercel Next.js"
@@ -897,9 +930,17 @@
    "2026-12-16",
    "Alerta de Vulnerabilidade - Ivanti IT Service Management"
   ],
+  "85d75eb3e545bb41": [
+   "2026-12-19",
+   "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts"
+  ],
   "89ea416e12a65677": [
    "2026-12-16",
    "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks"
+  ],
+  "8a3cc8465ae2521d": [
+   "2026-12-19",
+   "Quest Diagnostics breach exposes health data of 2.45 million patients"
   ],
   "8c03948c37b75da1": [
    "2026-12-17",
@@ -908,6 +949,10 @@
   "911ce88e000fddcf": [
    "2026-12-12",
    "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability"
+  ],
+  "942457b56a5d8975": [
+   "2026-12-19",
+   "FreshBooks takes accounting platform offline after security threat"
   ],
   "9471b00b74c997f5": [
    "2026-12-16",
@@ -945,9 +990,17 @@
    "2026-12-16",
    "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks"
   ],
+  "ac2b4d0e61e2c014": [
+   "2026-12-19",
+   "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs"
+  ],
   "ace894aa04055617": [
    "2026-12-12",
    "Unpatched critical orjson Python library flaws allow code execution"
+  ],
+  "b1c44a090c757cf7": [
+   "2026-12-19",
+   "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks"
   ],
   "b2990c29482798f3": [
    "2026-12-16",
@@ -988,6 +1041,10 @@
   "d230bd519e5b9403": [
    "2026-12-12",
    "Alerta de Vulnerabilidade - Cisco Secure Email Gateway"
+  ],
+  "d2f10c780ed560b6": [
+   "2026-12-19",
+   "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability"
   ],
   "d3c6e59b507adac7": [
    "2026-12-16",
@@ -1081,13 +1138,41 @@
    "2026-12-16",
    "CVE-2026-142119: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability"
   ],
+  "kev:CVE-2026-146859": [
+   "2026-12-19",
+   "CVE-2026-146859: Mitel MiCollab OS Command Injection Vulnerability"
+  ],
+  "kev:CVE-2026-146868": [
+   "2026-12-19",
+   "CVE-2026-146868: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability"
+  ],
+  "kev:CVE-2026-146879": [
+   "2026-12-19",
+   "CVE-2026-146879: Mitel MiCollab Use of Hard-coded Credentials Vulnerability"
+  ],
   "kev:CVE-2026-151754": [
    "2026-12-18",
    "CVE-2026-151754: Barracuda Email Security Gateway OS Command Injection Vulnerability"
   ],
+  "kev:CVE-2026-152070": [
+   "2026-12-19",
+   "CVE-2026-152070: Acronis Backup Improper Authorization Vulnerability"
+  ],
+  "kev:CVE-2026-152079": [
+   "2026-12-19",
+   "CVE-2026-152079: Acronis Backup OS Command Injection Vulnerability"
+  ],
   "kev:CVE-2026-154269": [
    "2026-12-18",
    "CVE-2026-154269: Drupal Core Missing Authorization Vulnerability"
+  ],
+  "kev:CVE-2026-155111": [
+   "2026-12-19",
+   "CVE-2026-155111: Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability"
+  ],
+  "kev:CVE-2026-155117": [
+   "2026-12-19",
+   "CVE-2026-155117: Mitel MiCollab Untrusted Search Path Vulnerability"
   ],
   "kev:CVE-2026-41225": [
    "2026-12-17",
