@@ -25,6 +25,7 @@
   "084338550ffaca34": "2026-11-26",
   "08c18890b2a452fd": "2026-11-21",
   "0921eff2d4015698": "2026-11-13",
+  "093ef66d8a27957c": "2026-12-21",
   "09a2e93a8419d548": "2026-11-17",
   "0a4172f6928c7fae": "2026-12-09",
   "0aeb9484726119ee": "2026-11-11",
@@ -123,6 +124,7 @@
   "31fd152f9956be6a": "2026-10-31",
   "322116d1bcc16570": "2026-11-05",
   "322cd6145e6d248e": "2026-10-30",
+  "323b33e9b4a2d0f3": "2026-12-21",
   "325ff25b77b765bd": "2026-10-31",
   "32e09b3c7ab02f18": "2026-11-12",
   "33a9096f1329449b": "2026-10-27",
@@ -201,6 +203,7 @@
   "5100b55f7332b4b3": "2026-11-28",
   "5158c17ef38b6f4a": "2026-11-11",
   "5160caee55ecacfd": "2026-11-28",
+  "518898af1dd3c632": "2026-12-21",
   "529a7333254447a4": "2026-11-24",
   "52d77d4d9f447ca6": "2026-12-07",
   "5310a060d71adf62": "2026-11-21",
@@ -320,6 +323,7 @@
   "8408112e1c830387": "2026-11-14",
   "840c18b3d96ad5d0": "2026-12-08",
   "8493208604e5f691": "2026-11-06",
+  "849f8ccf9974b2f7": "2026-12-21",
   "84c33bee635a4d3c": "2026-10-22",
   "85d75eb3e545bb41": "2026-12-19",
   "86fc80d7d9005f72": "2026-10-29",
@@ -331,6 +335,7 @@
   "8a3cc8465ae2521d": "2026-12-19",
   "8a962c7e1cdbfb43": "2026-12-10",
   "8b118518e6871598": "2026-11-13",
+  "8b69e367b119a9a6": "2026-12-21",
   "8b6e4a5d7233b306": "2026-11-20",
   "8b9591a4fdaf1dc4": "2026-12-07",
   "8c03948c37b75da1": "2026-12-17",
@@ -381,8 +386,10 @@
   "9f50905cc90c1341": "2026-12-12",
   "9f751b46e5666032": "2026-11-13",
   "9fddd76c49d6e729": "2026-11-24",
+  "a02813ac9df100ef": "2026-12-21",
   "a0c575edf98590dc": "2026-11-25",
   "a1159e1360bb206e": "2026-12-03",
+  "a125455598c8fed5": "2026-12-21",
   "a16b2754a6c591fd": "2026-10-26",
   "a1dfadb530573d3d": "2026-11-30",
   "a212e990851bb9aa": "2026-10-31",
@@ -440,6 +447,7 @@
   "bc8e7e3d9d109396": "2026-12-16",
   "bd0fe0e079e67b7a": "2026-10-28",
   "bd5f2885c5cc0515": "2026-12-07",
+  "bd65a4cabadb2a6d": "2026-12-21",
   "bd905359b02d86f9": "2026-11-13",
   "be2b676019e3b0b5": "2026-12-05",
   "be72867527b132f3": "2026-11-03",
@@ -553,8 +561,10 @@
   "ed78be2cd2f83ce3": "2026-11-23",
   "ee23cc992c42202f": "2026-11-05",
   "ef9eb7f68252fa9d": "2026-12-05",
+  "f1729db70291c237": "2026-12-21",
   "f232f345f2e33b26": "2026-11-30",
   "f2984fe5d5b652b7": "2026-12-16",
+  "f29a647ce6725ff3": "2026-12-21",
   "f388d85a3355dd35": "2026-12-18",
   "f44f79890a66cae0": "2026-11-10",
   "f46872103dd8d250": "2026-10-23",
@@ -696,6 +706,10 @@
    "2026-12-18",
    "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft"
   ],
+  "093ef66d8a27957c": [
+   "2026-12-21",
+   "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More"
+  ],
   "0b61211bad21d1a4": [
    "2026-12-17",
    "Alerta de Vulnerabilidade - SAP NetWeaver AS ABAP"
@@ -707,10 +721,6 @@
   "10a9b673d48f8e9c": [
    "2026-12-15",
    "Backup is now a security control: Building the 2027 MSP stack"
-  ],
-  "111a323a8119a5ff": [
-   "2026-12-13",
-   "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200"
   ],
   "1638007d061c22eb": [
    "2026-12-15",
@@ -752,6 +762,10 @@
    "2026-12-15",
    "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown"
   ],
+  "323b33e9b4a2d0f3": [
+   "2026-12-21",
+   "Why Infostealer-Stolen Passwords Outlive the Infection"
+  ],
   "340c6689c735c8b3": [
    "2026-12-18",
    "Alerta de Vulnerabilidade - PHP"
@@ -768,10 +782,6 @@
    "2026-12-15",
    "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches"
   ],
-  "384bec8a25e5474c": [
-   "2026-12-13",
-   "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2"
-  ],
   "3b43575063958419": [
    "2026-12-16",
    "Hackers breach Redsys payment gateway, 500,000 credit cards exposed"
@@ -779,6 +789,10 @@
   "484d3fa556153221": [
    "2026-12-16",
    "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027"
+  ],
+  "518898af1dd3c632": [
+   "2026-12-21",
+   "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer"
   ],
   "54244cf6a9e56144": [
    "2026-12-15",
@@ -868,6 +882,10 @@
    "2026-12-16",
    "Alerta de Vulnerabilidade - Ivanti IT Service Management"
   ],
+  "849f8ccf9974b2f7": [
+   "2026-12-21",
+   "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests"
+  ],
   "85d75eb3e545bb41": [
    "2026-12-19",
    "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts"
@@ -879,6 +897,10 @@
   "8a3cc8465ae2521d": [
    "2026-12-19",
    "Quest Diagnostics breach exposes health data of 2.45 million patients"
+  ],
+  "8b69e367b119a9a6": [
+   "2026-12-21",
+   "Critical Keycloak flaw reportedly exploited to hijack accounts"
   ],
   "8c03948c37b75da1": [
    "2026-12-17",
@@ -904,6 +926,14 @@
    "2026-12-17",
    "Alerta de Vulnerabilidade - Drupal Core"
   ],
+  "a02813ac9df100ef": [
+   "2026-12-21",
+   "Coinbase data breach exposes customer KYC verification information"
+  ],
+  "a125455598c8fed5": [
+   "2026-12-21",
+   "LastPass warns of new phishing attacks targeting master passwords"
+  ],
   "a4b3da532cee2c13": [
    "2026-12-15",
    "Alerta de Vulnerabilidade - TeamViewer"
@@ -927,6 +957,10 @@
   "bc8e7e3d9d109396": [
    "2026-12-16",
    "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers"
+  ],
+  "bd65a4cabadb2a6d": [
+   "2026-12-21",
+   "European railway operator Eurostar discloses data breach"
   ],
   "c1ff3457f7d945aa": [
    "2026-12-18",
@@ -988,9 +1022,17 @@
    "2026-12-17",
    "Luxury watchmaker OMEGA discloses data breach impacting customers"
   ],
+  "f1729db70291c237": [
+   "2026-12-21",
+   "Nestlé data breach exposed information of 1 million accounts"
+  ],
   "f2984fe5d5b652b7": [
    "2026-12-16",
    "AI Attack Tools are Making Margin Calls on Tech Debt"
+  ],
+  "f29a647ce6725ff3": [
+   "2026-12-21",
+   "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps"
   ],
   "f388d85a3355dd35": [
    "2026-12-18",
