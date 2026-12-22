@@ -34,6 +34,7 @@
   "0b61211bad21d1a4": "2026-12-17",
   "0c4cb52f67a4b751": "2026-10-23",
   "0ce8ff4f0cc333f3": "2026-12-02",
+  "0d11c05519e748c7": "2026-12-22",
   "0d1dd88c3dfef7df": "2026-10-24",
   "0dc6225a73628819": "2026-12-16",
   "0ef1ad50a6b00f8d": "2026-11-07",
@@ -74,6 +75,7 @@
   "1e318f7bbe32793b": "2026-11-26",
   "1e5dc85a47d9f065": "2026-11-26",
   "1e9238ad41d29110": "2026-12-19",
+  "1f78e925aef3fda8": "2026-12-22",
   "1f9f8e2357b80706": "2026-11-09",
   "1fb3ab061dc5bf28": "2026-10-23",
   "1fc3644013f7b1e9": "2026-10-22",
@@ -121,6 +123,7 @@
   "30cc53b683374fed": "2026-11-23",
   "30dfb98cd1b9df64": "2026-10-29",
   "3181f4e5b651bc8f": "2026-12-15",
+  "319620db7c024298": "2026-12-22",
   "31fd152f9956be6a": "2026-10-31",
   "322116d1bcc16570": "2026-11-05",
   "322cd6145e6d248e": "2026-10-30",
@@ -177,6 +180,7 @@
   "46a31f32bc4a8d7c": "2026-12-12",
   "47209968a5bd49e4": "2026-10-31",
   "475c39df4ec690c2": "2026-11-01",
+  "479006d2bfb9cf63": "2026-12-22",
   "484d3fa556153221": "2026-12-16",
   "48b3e301f687a9d4": "2026-11-27",
   "48f4a4fb8ae4d85c": "2026-10-24",
@@ -189,6 +193,7 @@
   "4c6e679bd0f6cb9f": "2026-12-03",
   "4c7ac59e25565bd3": "2026-10-23",
   "4cf6d8665d7bdcac": "2026-10-24",
+  "4db7e3056a2578aa": "2026-12-22",
   "4ddbdd08cfee5824": "2026-11-24",
   "4e197ce9171682ba": "2026-11-02",
   "4e2637192f058b54": "2026-11-14",
@@ -367,6 +372,7 @@
   "999cde8931123242": "2026-12-02",
   "9a8f1ecdffc2c358": "2026-12-07",
   "9a9c7ae127735754": "2026-11-01",
+  "9b25b1cb85cfdbbd": "2026-12-22",
   "9b3110c503b8d3f3": "2026-12-18",
   "9b4ff999f1be9798": "2026-12-03",
   "9b89a3803f9e3fc9": "2026-12-12",
@@ -377,6 +383,7 @@
   "9c7dbd668911c763": "2026-10-27",
   "9c7fdeaf3b4ceabc": "2026-11-28",
   "9c8a2348b395f8b5": "2026-11-10",
+  "9cadf017bff198e1": "2026-12-22",
   "9ce352bb866f95d4": "2026-12-17",
   "9d29ca801c5758a9": "2026-11-11",
   "9d9cc3e98b3a5f0f": "2026-11-19",
@@ -427,6 +434,7 @@
   "b1a3eb939eab3568": "2026-12-08",
   "b1c44a090c757cf7": "2026-12-19",
   "b1ca625e963205c7": "2026-11-23",
+  "b1f9615ba35cb2fa": "2026-12-22",
   "b2990c29482798f3": "2026-12-16",
   "b2dcbde111d3bc6c": "2026-11-16",
   "b2f670a6b52ee680": "2026-11-11",
@@ -464,6 +472,7 @@
   "c4cb48d228e6eeef": "2026-11-20",
   "c5120161a306d6fc": "2026-10-29",
   "c70cd6e7c3a6b696": "2026-12-02",
+  "c74434c470712408": "2026-12-22",
   "c7b7a6ada50a3023": "2026-11-27",
   "c7d1ea1a722ed48c": "2026-12-15",
   "c800980ef7a9375e": "2026-11-21",
@@ -546,6 +555,7 @@
   "e70de9158af98971": "2026-11-14",
   "e7247acf1e871838": "2026-12-16",
   "e72ed61136a9deca": "2026-11-19",
+  "e7ed553b2abfe70e": "2026-12-22",
   "e82dc3690eabe917": "2026-12-17",
   "e8a2b82b9aacf83b": "2026-12-12",
   "e8c9ad44f915c99d": "2026-10-28",
@@ -714,6 +724,10 @@
    "2026-12-17",
    "Alerta de Vulnerabilidade - SAP NetWeaver AS ABAP"
   ],
+  "0d11c05519e748c7": [
+   "2026-12-22",
+   "Archetyp dark web marketplace admin gets nine years in prison"
+  ],
   "0dc6225a73628819": [
    "2026-12-16",
    "CISA: Ransomware gangs now exploiting VMware auth bypass flaw"
@@ -746,6 +760,10 @@
    "2026-12-19",
    "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers"
   ],
+  "1f78e925aef3fda8": [
+   "2026-12-22",
+   "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks"
+  ],
   "26726360630f936d": [
    "2026-12-17",
    "Hostelworld data breach exposes guest bookings, contact details"
@@ -761,6 +779,10 @@
   "3181f4e5b651bc8f": [
    "2026-12-15",
    "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown"
+  ],
+  "319620db7c024298": [
+   "2026-12-22",
+   "US charges ShinyHunters members with operating BreachForums hacker forum"
   ],
   "323b33e9b4a2d0f3": [
    "2026-12-21",
@@ -786,9 +808,17 @@
    "2026-12-16",
    "Hackers breach Redsys payment gateway, 500,000 credit cards exposed"
   ],
+  "479006d2bfb9cf63": [
+   "2026-12-22",
+   "Yazio data breach exposes personal data of 26.5 million users"
+  ],
   "484d3fa556153221": [
    "2026-12-16",
    "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027"
+  ],
+  "4db7e3056a2578aa": [
+   "2026-12-22",
+   "Coinbase discloses vendor data breach exposing KYC verification info"
   ],
   "518898af1dd3c632": [
    "2026-12-21",
@@ -918,9 +948,17 @@
    "2026-12-15",
    "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks"
   ],
+  "9b25b1cb85cfdbbd": [
+   "2026-12-22",
+   "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities"
+  ],
   "9b3110c503b8d3f3": [
    "2026-12-18",
    "Deloitte data breach exposed info of nearly 390,000 employees"
+  ],
+  "9cadf017bff198e1": [
+   "2026-12-22",
+   "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access"
   ],
   "9ce352bb866f95d4": [
    "2026-12-17",
@@ -950,6 +988,10 @@
    "2026-12-19",
    "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks"
   ],
+  "b1f9615ba35cb2fa": [
+   "2026-12-22",
+   "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym"
+  ],
   "b2990c29482798f3": [
    "2026-12-16",
    "Hackers automate NemesIIS exploitation with self-spreading malware"
@@ -965,6 +1007,10 @@
   "c1ff3457f7d945aa": [
    "2026-12-18",
    "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment"
+  ],
+  "c74434c470712408": [
+   "2026-12-22",
+   "Apple patches MobileBackup zero-day flaw exploited in attacks"
   ],
   "c7d1ea1a722ed48c": [
    "2026-12-15",
@@ -1017,6 +1063,10 @@
   "e7247acf1e871838": [
    "2026-12-16",
    "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection"
+  ],
+  "e7ed553b2abfe70e": [
+   "2026-12-22",
+   "Ivanti shuts down ITSM cloud services after AI-driven cyberattack"
   ],
   "e82dc3690eabe917": [
    "2026-12-17",
