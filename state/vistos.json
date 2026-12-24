@@ -20,6 +20,7 @@
   "05a43acc03a5bf1f": "2026-11-10",
   "0706d993935be7b7": "2026-11-06",
   "0778766d81ebd40a": "2026-10-28",
+  "077fcfb2f7a58819": "2026-12-24",
   "07ded687620c9a3f": "2026-11-06",
   "07e9146e4cb4bd9f": "2026-12-16",
   "08078b3b0a23b92a": "2026-12-18",
@@ -36,6 +37,7 @@
   "0b61211bad21d1a4": "2026-12-17",
   "0c4cb52f67a4b751": "2026-10-23",
   "0ce8ff4f0cc333f3": "2026-12-02",
+  "0d0356342df65e65": "2026-12-24",
   "0d11c05519e748c7": "2026-12-22",
   "0d1dd88c3dfef7df": "2026-10-24",
   "0dc6225a73628819": "2026-12-16",
@@ -124,6 +126,7 @@
   "307b0a3b0a435904": "2026-10-31",
   "30cc53b683374fed": "2026-11-23",
   "30dfb98cd1b9df64": "2026-10-29",
+  "314ac4aae6908489": "2026-12-24",
   "3181f4e5b651bc8f": "2026-12-15",
   "319620db7c024298": "2026-12-22",
   "31fd152f9956be6a": "2026-10-31",
@@ -233,6 +236,7 @@
   "5b83a33e8a1a6f8f": "2026-10-26",
   "5b9c56a374491fc0": "2026-11-17",
   "5bf09c8e07379452": "2026-12-17",
+  "5c9fb732e32d567e": "2026-12-24",
   "5e5d7bd79d9a90d4": "2026-10-21",
   "5edbf5bef3585b1f": "2026-11-26",
   "5ee327e87004ad6d": "2026-12-09",
@@ -472,6 +476,7 @@
   "be72867527b132f3": "2026-11-03",
   "bee8dba76ec7f227": "2026-11-20",
   "bf34b5eb6312f9e1": "2026-10-24",
+  "c00fa002bc803875": "2026-12-24",
   "c0522ab1f5b8536d": "2026-11-30",
   "c1ff3457f7d945aa": "2026-12-18",
   "c2100084b3a6d42d": "2026-11-08",
@@ -482,6 +487,7 @@
   "c49edece8152a263": "2026-12-12",
   "c4cb48d228e6eeef": "2026-11-20",
   "c5120161a306d6fc": "2026-10-29",
+  "c60af6dfcea709c3": "2026-12-24",
   "c70cd6e7c3a6b696": "2026-12-02",
   "c74434c470712408": "2026-12-22",
   "c7b7a6ada50a3023": "2026-11-27",
@@ -554,11 +560,13 @@
   "e0f65d4ecac86194": "2026-12-09",
   "e1156f28bbe6c29b": "2026-11-14",
   "e13aa3e0536d58cf": "2026-10-23",
+  "e194a8c45e855ee5": "2026-12-24",
   "e25f989985f90657": "2026-11-12",
   "e2c7cfd35f159391": "2026-11-19",
   "e2f4209aab878930": "2026-10-28",
   "e36f6d90d00b53b1": "2026-11-15",
   "e3c586ca8891fcfe": "2026-10-28",
+  "e4494f047a0ebf93": "2026-12-24",
   "e4699a8609e94b6f": "2026-12-16",
   "e4b1987000447de5": "2026-11-12",
   "e60311dee052dfda": "2026-12-23",
@@ -601,6 +609,7 @@
   "f7bf9df273ff8097": "2026-11-19",
   "f8a39bedcd47188b": "2026-12-23",
   "f94b64d7792b8ff7": "2026-12-05",
+  "f9ac073ce09ec333": "2026-12-24",
   "fa1f19aafef35257": "2026-12-08",
   "fa33c3084eb89ae1": "2026-11-14",
   "fa36f47f961d5555": "2026-12-15",
@@ -612,6 +621,7 @@
   "fb125dfbf57c6a20": "2026-12-03",
   "fb57baf84a2b9098": "2026-12-09",
   "fc1cc0da08c51ce0": "2026-12-20",
+  "fcc0ad43d96974c0": "2026-12-24",
   "fe01a99f0fcd80fe": "2026-11-19",
   "fe9941e75ee77835": "2026-11-16",
   "fef824bd413a9c57": "2026-12-10",
@@ -657,6 +667,7 @@
   "kev:CVE-2026-124194": "2026-11-11",
   "kev:CVE-2026-125160": "2026-12-02",
   "kev:CVE-2026-125350": "2026-11-11",
+  "kev:CVE-2026-125615": "2026-12-24",
   "kev:CVE-2026-129243": "2026-11-28",
   "kev:CVE-2026-129448": "2026-11-21",
   "kev:CVE-2026-131530": "2026-12-09",
@@ -679,6 +690,7 @@
   "kev:CVE-2026-142119": "2026-12-16",
   "kev:CVE-2026-142748": "2026-12-09",
   "kev:CVE-2026-144435": "2026-12-09",
+  "kev:CVE-2026-144980": "2026-12-24",
   "kev:CVE-2026-145459": "2026-12-23",
   "kev:CVE-2026-145693": "2026-12-07",
   "kev:CVE-2026-145717": "2026-12-09",
@@ -692,6 +704,8 @@
   "kev:CVE-2026-154269": "2026-12-18",
   "kev:CVE-2026-155111": "2026-12-19",
   "kev:CVE-2026-155117": "2026-12-19",
+  "kev:CVE-2026-156441": "2026-12-24",
+  "kev:CVE-2026-156442": "2026-12-24",
   "kev:CVE-2026-19868": "2026-11-07",
   "kev:CVE-2026-20320": "2026-11-11",
   "kev:CVE-2026-23871": "2026-12-09",
@@ -730,9 +744,9 @@
    "2026-12-18",
    "New Barracuda ESG vulnerability exploited in zero-day attacks"
   ],
-  "07e9146e4cb4bd9f": [
-   "2026-12-16",
-   "Alerta de Vulnerabilidade - CyberPower PowerPanel Business"
+  "077fcfb2f7a58819": [
+   "2026-12-24",
+   "Casio says Yotpo breach exposed 1.35 million customer records"
   ],
   "08078b3b0a23b92a": [
    "2026-12-18",
@@ -750,13 +764,13 @@
    "2026-12-17",
    "Alerta de Vulnerabilidade - SAP NetWeaver AS ABAP"
   ],
+  "0d0356342df65e65": [
+   "2026-12-24",
+   "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code"
+  ],
   "0d11c05519e748c7": [
    "2026-12-22",
    "Archetyp dark web marketplace admin gets nine years in prison"
-  ],
-  "0dc6225a73628819": [
-   "2026-12-16",
-   "CISA: Ransomware gangs now exploiting VMware auth bypass flaw"
   ],
   "1638ab160b51d81d": [
    "2026-12-17",
@@ -790,6 +804,10 @@
    "2026-12-17",
    "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks"
   ],
+  "314ac4aae6908489": [
+   "2026-12-24",
+   "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories"
+  ],
   "319620db7c024298": [
    "2026-12-22",
    "US charges ShinyHunters members with operating BreachForums hacker forum"
@@ -802,17 +820,9 @@
    "2026-12-18",
    "Alerta de Vulnerabilidade - PHP"
   ],
-  "34a820480a95692b": [
-   "2026-12-16",
-   "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs"
-  ],
   "34f35a8edb93faeb": [
    "2026-12-17",
    "24-year-old Oracle24Shell database flaw lets remote hackers run commands"
-  ],
-  "3b43575063958419": [
-   "2026-12-16",
-   "Hackers breach Redsys payment gateway, 500,000 credit cards exposed"
   ],
   "40c5586cb754aa8a": [
    "2026-12-23",
@@ -822,10 +832,6 @@
    "2026-12-22",
    "Yazio data breach exposes personal data of 26.5 million users"
   ],
-  "484d3fa556153221": [
-   "2026-12-16",
-   "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027"
-  ],
   "4db7e3056a2578aa": [
    "2026-12-22",
    "Coinbase discloses vendor data breach exposing KYC verification info"
@@ -834,37 +840,21 @@
    "2026-12-21",
    "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer"
   ],
-  "59c3ae56b7d42067": [
-   "2026-12-16",
-   "Alerta de Vulnerabilidade - Sungrow Logger1000A"
-  ],
   "5a4ab7410d39fc0a": [
    "2026-12-18",
    "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal"
-  ],
-  "5acff899335cf31a": [
-   "2026-12-16",
-   "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack"
   ],
   "5bf09c8e07379452": [
    "2026-12-17",
    "Hackers exploit critical FortiWeb flaw to create rogue admin accounts"
   ],
-  "6329f85ded5bba96": [
-   "2026-12-16",
-   "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images"
+  "5c9fb732e32d567e": [
+   "2026-12-24",
+   "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw"
   ],
   "64a0b8bd2a2b5136": [
    "2026-12-19",
    "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP"
-  ],
-  "6819c1271e5dac31": [
-   "2026-12-16",
-   "Alerta de Vulnerabilidade - Oracle Database Server"
-  ],
-  "6847590295615bfc": [
-   "2026-12-16",
-   "Barnes & Noble discloses data breach exposing customer info"
   ],
   "690493734a69a2fd": [
    "2026-12-18",
@@ -877,10 +867,6 @@
   "6d7575a064132506": [
    "2026-12-19",
    "Polish energy giants hit by cyberattacks disrupting gas station sales"
-  ],
-  "6fd58c4a969f295c": [
-   "2026-12-16",
-   "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer"
   ],
   "727c29f41aa1ff6a": [
    "2026-12-18",
@@ -914,10 +900,6 @@
    "2026-12-17",
    "US Justice Department confirms cyberattack amid AI hacking wave"
   ],
-  "8148a35436aa6e9d": [
-   "2026-12-16",
-   "Alerta de Vulnerabilidade - Ivanti IT Service Management"
-  ],
   "849f8ccf9974b2f7": [
    "2026-12-21",
    "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests"
@@ -929,10 +911,6 @@
   "8746b836ed31bf6c": [
    "2026-12-23",
    "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach"
-  ],
-  "89ea416e12a65677": [
-   "2026-12-16",
-   "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks"
   ],
   "8a3cc8465ae2521d": [
    "2026-12-19",
@@ -949,10 +927,6 @@
   "942457b56a5d8975": [
    "2026-12-19",
    "FreshBooks takes accounting platform offline after security threat"
-  ],
-  "9471b00b74c997f5": [
-   "2026-12-16",
-   "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure"
   ],
   "95d5e0c46069cb9e": [
    "2026-12-23",
@@ -990,10 +964,6 @@
    "2026-12-23",
    "Game marketplace itch.io discloses data breach affecting early users"
   ],
-  "a6433f63a8cf0f76": [
-   "2026-12-16",
-   "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks"
-  ],
   "ac2b4d0e61e2c014": [
    "2026-12-19",
    "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs"
@@ -1006,33 +976,29 @@
    "2026-12-22",
    "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym"
   ],
-  "b2990c29482798f3": [
-   "2026-12-16",
-   "Hackers automate NemesIIS exploitation with self-spreading malware"
-  ],
   "b4f67108959167bf": [
    "2026-12-23",
    "Alerta de Vulnerabilidade - Google Chrome"
-  ],
-  "bc8e7e3d9d109396": [
-   "2026-12-16",
-   "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers"
   ],
   "bd65a4cabadb2a6d": [
    "2026-12-21",
    "European railway operator Eurostar discloses data breach"
   ],
+  "c00fa002bc803875": [
+   "2026-12-24",
+   "MongoDB warns of critical flaw enabling admin password resets"
+  ],
   "c1ff3457f7d945aa": [
    "2026-12-18",
    "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment"
   ],
+  "c60af6dfcea709c3": [
+   "2026-12-24",
+   "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks"
+  ],
   "c74434c470712408": [
    "2026-12-22",
    "Apple patches MobileBackup zero-day flaw exploited in attacks"
-  ],
-  "cc33095f4d622a81": [
-   "2026-12-16",
-   "Trend Micro discloses data breach after NemesIIS attacks"
   ],
   "cfe6a30fe7626bde": [
    "2026-12-17",
@@ -1046,18 +1012,6 @@
    "2026-12-19",
    "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability"
   ],
-  "d3c6e59b507adac7": [
-   "2026-12-16",
-   "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens"
-  ],
-  "d67db67abc5e9bbc": [
-   "2026-12-16",
-   "CISA warns of critical VMware vCenter Server flaw exploited in attacks"
-  ],
-  "d76a194f53f32dcd": [
-   "2026-12-16",
-   "Alerta de Vulnerabilidade - Keycloak"
-  ],
   "dc6e724fa2b41c8c": [
    "2026-12-18",
    "Booking.com warns of third-party breach exposing ID verification data"
@@ -1066,13 +1020,13 @@
    "2026-12-17",
    "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts"
   ],
-  "e028c6a79f708c62": [
-   "2026-12-16",
-   "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives"
+  "e194a8c45e855ee5": [
+   "2026-12-24",
+   "KFC Japan warns of data breach affecting up to 17.45 million customers"
   ],
-  "e4699a8609e94b6f": [
-   "2026-12-16",
-   "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself"
+  "e4494f047a0ebf93": [
+   "2026-12-24",
+   "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords"
   ],
   "e60311dee052dfda": [
    "2026-12-23",
@@ -1081,10 +1035,6 @@
   "e6abdf6c0c7cfdb8": [
    "2026-12-20",
    "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware"
-  ],
-  "e7247acf1e871838": [
-   "2026-12-16",
-   "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection"
   ],
   "e7ed553b2abfe70e": [
    "2026-12-22",
@@ -1102,10 +1052,6 @@
    "2026-12-21",
    "Nestlé data breach exposed information of 1 million accounts"
   ],
-  "f2984fe5d5b652b7": [
-   "2026-12-16",
-   "AI Attack Tools are Making Margin Calls on Tech Debt"
-  ],
   "f29a647ce6725ff3": [
    "2026-12-21",
    "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps"
@@ -1122,9 +1068,17 @@
    "2026-12-23",
    "Why Helpdesk Verification Has to Work Both Ways"
   ],
+  "f9ac073ce09ec333": [
+   "2026-12-24",
+   "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files"
+  ],
   "fc1cc0da08c51ce0": [
    "2026-12-20",
    "Konami breach impacts up to 2.24 million accounts dating back to 2003"
+  ],
+  "fcc0ad43d96974c0": [
+   "2026-12-24",
+   "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals"
   ],
   "kev:CVE-2022-32793": [
    "2026-12-17",
@@ -1142,9 +1096,9 @@
    "2026-12-17",
    "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability"
   ],
-  "kev:CVE-2026-123903": [
-   "2026-12-16",
-   "CVE-2026-123903: Broadcom VMware vCenter Server Improper Authentication Vulnerability"
+  "kev:CVE-2026-125615": [
+   "2026-12-24",
+   "CVE-2026-125615: Six Apart Movable Type OS Command Injection Vulnerability"
   ],
   "kev:CVE-2026-133146": [
    "2026-12-18",
@@ -1154,9 +1108,9 @@
    "2026-12-23",
    "CVE-2026-138442: ServiceNow AI Platform Unsafe Reflection Vulnerability"
   ],
-  "kev:CVE-2026-142119": [
-   "2026-12-16",
-   "CVE-2026-142119: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability"
+  "kev:CVE-2026-144980": [
+   "2026-12-24",
+   "CVE-2026-144980: Six Apart Movable Type Observable Discrepancy Vulnerability"
   ],
   "kev:CVE-2026-145459": [
    "2026-12-23",
@@ -1197,6 +1151,14 @@
   "kev:CVE-2026-155117": [
    "2026-12-19",
    "CVE-2026-155117: Mitel MiCollab Untrusted Search Path Vulnerability"
+  ],
+  "kev:CVE-2026-156441": [
+   "2026-12-24",
+   "CVE-2026-156441: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability"
+  ],
+  "kev:CVE-2026-156442": [
+   "2026-12-24",
+   "CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability"
   ],
   "kev:CVE-2026-41225": [
    "2026-12-17",
