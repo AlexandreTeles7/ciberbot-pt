@@ -174,12 +174,15 @@
   "413a4cec3b66051c": "2026-12-03",
   "4158b0ba6f233728": "2026-11-21",
   "41674b4ed2c9b5b3": "2026-11-17",
+  "42320a8078ab49b5": "2026-12-25",
   "424f7b3d92660cd3": "2026-11-25",
   "42f5da3d18205a2e": "2026-11-06",
   "431cf39547d883d3": "2026-11-17",
   "43a45abe0c3f3e56": "2026-11-02",
+  "444ce8573b77a5e9": "2026-12-25",
   "44b2a0c7412388f2": "2026-11-21",
   "4507139596610344": "2026-12-06",
+  "45e44357b5f42e3b": "2026-12-25",
   "463333f518ca3cb2": "2026-12-03",
   "46668a62ac766d49": "2026-12-08",
   "4676b7cb174c9d54": "2026-11-20",
@@ -243,6 +246,7 @@
   "615cfb43db4be193": "2026-11-25",
   "622754d280c91bdf": "2026-10-21",
   "626a9341f83dc60b": "2026-11-05",
+  "627e87c1f872c546": "2026-12-25",
   "62ad6e9c5aa1943a": "2026-12-08",
   "62c79980de8e0e24": "2026-11-11",
   "632806c1fd7aa399": "2026-11-18",
@@ -333,6 +337,7 @@
   "822832e72b4a1bb1": "2026-11-25",
   "82a816cde2e534ea": "2026-11-25",
   "82e0032b3a0a1f7a": "2026-11-07",
+  "82f16dbb2f4ba610": "2026-12-25",
   "8312b7e4bcf8250d": "2026-10-29",
   "83e20ac1a8db5b74": "2026-12-04",
   "8408112e1c830387": "2026-11-14",
@@ -341,6 +346,7 @@
   "849f8ccf9974b2f7": "2026-12-21",
   "84c33bee635a4d3c": "2026-10-22",
   "85d75eb3e545bb41": "2026-12-19",
+  "8622a592b698373e": "2026-12-25",
   "86fc80d7d9005f72": "2026-10-29",
   "8746b836ed31bf6c": "2026-12-23",
   "877faff2da7d007c": "2026-11-02",
@@ -428,6 +434,7 @@
   "a8e8e24e097c89fb": "2026-11-25",
   "aa00a83e706f1432": "2026-11-03",
   "aad3248183bffc25": "2026-11-30",
+  "aae5fda57d30ac3c": "2026-12-25",
   "ab020fdbb671b250": "2026-11-10",
   "ac2b4d0e61e2c014": "2026-12-19",
   "ac329967081b8278": "2026-11-20",
@@ -487,6 +494,7 @@
   "c49edece8152a263": "2026-12-12",
   "c4cb48d228e6eeef": "2026-11-20",
   "c5120161a306d6fc": "2026-10-29",
+  "c53de3faf460e124": "2026-12-25",
   "c60af6dfcea709c3": "2026-12-24",
   "c70cd6e7c3a6b696": "2026-12-02",
   "c74434c470712408": "2026-12-22",
@@ -521,6 +529,7 @@
   "d230bd519e5b9403": "2026-12-12",
   "d254c0cdbf33e94b": "2026-12-23",
   "d2f10c780ed560b6": "2026-12-19",
+  "d30ff27a904b27d1": "2026-12-25",
   "d3c6e59b507adac7": "2026-12-16",
   "d5e03f0a593720fc": "2026-11-18",
   "d5f0b1981d5c649a": "2026-11-21",
@@ -558,6 +567,7 @@
   "e0e4f12e08d7e6e5": "2026-11-15",
   "e0f0bac86d45ea83": "2026-10-29",
   "e0f65d4ecac86194": "2026-12-09",
+  "e1032e102010f6f3": "2026-12-25",
   "e1156f28bbe6c29b": "2026-11-14",
   "e13aa3e0536d58cf": "2026-10-23",
   "e194a8c45e855ee5": "2026-12-24",
@@ -760,10 +770,6 @@
    "2026-12-21",
    "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More"
   ],
-  "0b61211bad21d1a4": [
-   "2026-12-17",
-   "Alerta de Vulnerabilidade - SAP NetWeaver AS ABAP"
-  ],
   "0d0356342df65e65": [
    "2026-12-24",
    "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code"
@@ -771,14 +777,6 @@
   "0d11c05519e748c7": [
    "2026-12-22",
    "Archetyp dark web marketplace admin gets nine years in prison"
-  ],
-  "1638ab160b51d81d": [
-   "2026-12-17",
-   "Alerta de Vulnerabilidade - Veeam Service Provider Console"
-  ],
-  "17bce2559648398d": [
-   "2026-12-17",
-   "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls"
   ],
   "19c4d358e59b5f34": [
    "2026-12-18",
@@ -791,18 +789,6 @@
   "1f78e925aef3fda8": [
    "2026-12-22",
    "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks"
-  ],
-  "26726360630f936d": [
-   "2026-12-17",
-   "Hostelworld data breach exposes guest bookings, contact details"
-  ],
-  "2b14671096eefe9e": [
-   "2026-12-17",
-   "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching"
-  ],
-  "2fc6a768c50c3e99": [
-   "2026-12-17",
-   "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks"
   ],
   "314ac4aae6908489": [
    "2026-12-24",
@@ -820,13 +806,21 @@
    "2026-12-18",
    "Alerta de Vulnerabilidade - PHP"
   ],
-  "34f35a8edb93faeb": [
-   "2026-12-17",
-   "24-year-old Oracle24Shell database flaw lets remote hackers run commands"
-  ],
   "40c5586cb754aa8a": [
    "2026-12-23",
    "Alerta de Vulnerabilidade - ServiceNow AI Platform"
+  ],
+  "42320a8078ab49b5": [
+   "2026-12-25",
+   "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords"
+  ],
+  "444ce8573b77a5e9": [
+   "2026-12-25",
+   "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian"
+  ],
+  "45e44357b5f42e3b": [
+   "2026-12-25",
+   "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL"
   ],
   "479006d2bfb9cf63": [
    "2026-12-22",
@@ -844,13 +838,13 @@
    "2026-12-18",
    "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal"
   ],
-  "5bf09c8e07379452": [
-   "2026-12-17",
-   "Hackers exploit critical FortiWeb flaw to create rogue admin accounts"
-  ],
   "5c9fb732e32d567e": [
    "2026-12-24",
    "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw"
+  ],
+  "627e87c1f872c546": [
+   "2026-12-25",
+   "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server"
   ],
   "64a0b8bd2a2b5136": [
    "2026-12-19",
@@ -876,10 +870,6 @@
    "2026-12-18",
    "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution"
   ],
-  "7a03a70861aa0217": [
-   "2026-12-17",
-   "Alerta de Vulnerabilidade - Fortinet FortiWeb"
-  ],
   "7a1c8a4373d70d36": [
    "2026-12-23",
    "ServiceNow warns of AI Platform zero-day exploited in attacks"
@@ -892,13 +882,9 @@
    "2026-12-19",
    "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA"
   ],
-  "7fd2b798034b27c7": [
-   "2026-12-17",
-   "Alerta de Vulnerabilidade - Vercel Next.js"
-  ],
-  "802274b39a52711a": [
-   "2026-12-17",
-   "US Justice Department confirms cyberattack amid AI hacking wave"
+  "82f16dbb2f4ba610": [
+   "2026-12-25",
+   "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure"
   ],
   "849f8ccf9974b2f7": [
    "2026-12-21",
@@ -907,6 +893,10 @@
   "85d75eb3e545bb41": [
    "2026-12-19",
    "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts"
+  ],
+  "8622a592b698373e": [
+   "2026-12-25",
+   "Singapore healthcare data breach impacts 1.1 million people"
   ],
   "8746b836ed31bf6c": [
    "2026-12-23",
@@ -919,10 +909,6 @@
   "8b69e367b119a9a6": [
    "2026-12-21",
    "Critical Keycloak flaw reportedly exploited to hijack accounts"
-  ],
-  "8c03948c37b75da1": [
-   "2026-12-17",
-   "Alerta de Vulnerabilidade - Cisco Secure Firewall ASA e FTD"
   ],
   "942457b56a5d8975": [
    "2026-12-19",
@@ -948,10 +934,6 @@
    "2026-12-22",
    "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access"
   ],
-  "9ce352bb866f95d4": [
-   "2026-12-17",
-   "Alerta de Vulnerabilidade - Drupal Core"
-  ],
   "a02813ac9df100ef": [
    "2026-12-21",
    "Coinbase data breach exposes customer KYC verification information"
@@ -963,6 +945,10 @@
   "a53016d5c567d6a1": [
    "2026-12-23",
    "Game marketplace itch.io discloses data breach affecting early users"
+  ],
+  "aae5fda57d30ac3c": [
+   "2026-12-25",
+   "Microsoft shares mitigations for unpatched Windows SMB flaw"
   ],
   "ac2b4d0e61e2c014": [
    "2026-12-19",
@@ -992,6 +978,10 @@
    "2026-12-18",
    "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment"
   ],
+  "c53de3faf460e124": [
+   "2026-12-25",
+   "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track"
+  ],
   "c60af6dfcea709c3": [
    "2026-12-24",
    "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks"
@@ -999,10 +989,6 @@
   "c74434c470712408": [
    "2026-12-22",
    "Apple patches MobileBackup zero-day flaw exploited in attacks"
-  ],
-  "cfe6a30fe7626bde": [
-   "2026-12-17",
-   "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data"
   ],
   "d254c0cdbf33e94b": [
    "2026-12-23",
@@ -1012,13 +998,17 @@
    "2026-12-19",
    "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability"
   ],
+  "d30ff27a904b27d1": [
+   "2026-12-25",
+   "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap"
+  ],
   "dc6e724fa2b41c8c": [
    "2026-12-18",
    "Booking.com warns of third-party breach exposing ID verification data"
   ],
-  "dffe59cd48dad81b": [
-   "2026-12-17",
-   "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts"
+  "e1032e102010f6f3": [
+   "2026-12-25",
+   "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers"
   ],
   "e194a8c45e855ee5": [
    "2026-12-24",
@@ -1039,10 +1029,6 @@
   "e7ed553b2abfe70e": [
    "2026-12-22",
    "Ivanti shuts down ITSM cloud services after AI-driven cyberattack"
-  ],
-  "e82dc3690eabe917": [
-   "2026-12-17",
-   "Luxury watchmaker OMEGA discloses data breach impacting customers"
   ],
   "ee069dd5cedb236d": [
    "2026-12-23",
@@ -1079,22 +1065,6 @@
   "fcc0ad43d96974c0": [
    "2026-12-24",
    "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals"
-  ],
-  "kev:CVE-2022-32793": [
-   "2026-12-17",
-   "CVE-2022-32793: Apple Multiple Products Out-of-Bounds Write Vulnerability"
-  ],
-  "kev:CVE-2024-3157": [
-   "2026-12-17",
-   "CVE-2024-3157: Google Chromium Out-of-Bounds Write Vulnerability"
-  ],
-  "kev:CVE-2025-29927": [
-   "2026-12-17",
-   "CVE-2025-29927: Vercel Next.js Improper Authorization Vulnerability"
-  ],
-  "kev:CVE-2026-120017": [
-   "2026-12-17",
-   "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability"
   ],
   "kev:CVE-2026-125615": [
    "2026-12-24",
@@ -1159,22 +1129,6 @@
   "kev:CVE-2026-156442": [
    "2026-12-24",
    "CVE-2026-156442: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability"
-  ],
-  "kev:CVE-2026-41225": [
-   "2026-12-17",
-   "CVE-2026-41225: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability"
-  ],
-  "kev:CVE-2026-58072": [
-   "2026-12-17",
-   "CVE-2026-58072: Veeam Service Provider Console Path Traversal Vulnerability"
-  ],
-  "kev:CVE-2026-58073": [
-   "2026-12-17",
-   "CVE-2026-58073: Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability"
-  ],
-  "kev:CVE-2026-86934": [
-   "2026-12-17",
-   "CVE-2026-86934: Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability"
   ]
  }
 }
